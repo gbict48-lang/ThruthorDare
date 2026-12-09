@@ -330,6 +330,218 @@ C = {
 ]},
 }
 
+# ---- Expansion pack 1 (themes inspired by popular truth-or-dare lists, own wording) ----
+EXTRA = {
+"chill": {
+"t": [
+"What's the most embarrassing thing your parents have caught you doing?",
+"What's one thing you'd do if you were invisible for a day?",
+"Which app do you waste the most time on?",
+"What's the most embarrassing nickname a family member calls you?",
+"If you could only eat one food forever, what would it be?",
+"What's a movie that made you cry, even if you won't admit it?",
+"What's the weirdest thing you've done when you thought nobody was watching?",
+"Have you ever walked into a glass door or wall?",
+"What's the worst fashion trend you took part in?",
+"Which teacher did you have a secret crush on?",
+"What's your most-used emoji and what does it say about you?",
+"What's the most embarrassing thing you've said to a crush?",
+"If you had to delete all apps but three, which would you keep?",
+"What's something everyone loves that you secretly hate?",
+"Have you ever sent a text about someone to that same person?"
+],
+"d": [
+"Let the group give you a dramatic new hairstyle using only your hands.",
+"Do your best impression of a famous singer until someone guesses who.",
+"Walk like a model to the door and back while everyone cheers.",
+"Let {partner} choose a word you must use in every sentence until your next turn.",
+"Pretend to be a waiter and take everyone's 'order'.",
+"Try to juggle three random objects for 15 seconds.",
+"Do a cartwheel, or your best attempt at one.",
+"Speak like a sports commentator describing {partner} for 30 seconds.",
+"Show the oldest photo of yourself on your phone.",
+"Do 10 jumping jacks while saying a compliment for each person.",
+"Draw a portrait of {partner} in 30 seconds with your eyes closed.",
+"Read the last message in your group chat in a baby voice.",
+"Invent a secret handshake with {partner} and perform it.",
+"Do your best beatbox for 20 seconds.",
+"Act out your morning routine in 30 seconds without speaking."
+]},
+"party": {
+"t": [
+"What's the most embarrassing thing you've done to get someone's attention?",
+"Who in this room would you trust the least with a secret?",
+"What's the worst thing you've said about a friend behind their back?",
+"Have you ever had a crush on your best friend's partner?",
+"What's the biggest lie you've told in this group?",
+"What's your most embarrassing drunk or sleepy text?",
+"Who here would you swap phones with for a day, and why?",
+"Have you ever pretended to be someone else online?",
+"What's the most embarrassing thing you've done on a first date?",
+"What's a secret you've never told anyone in this room?",
+"Have you ever been dumped by text? Or dumped someone by text?",
+"Who is the last person you stalked on social media?",
+"What's the most jealous you've ever been?",
+"Which person here would you want to be stranded on an island with?",
+"What's something you did that you hope your future kids never find out?"
+],
+"d": [
+"Let the group pick someone you have to send a heart emoji to, no context.",
+"Do your best impression of how {partner} acts at a party.",
+"Show everyone your last five Google searches.",
+"Let {partner} post anything they want on your story (you can delete it after 1 hour).",
+"Call someone and tell them you just won the lottery.",
+"Swap seats with {partner} and act like them for one round.",
+"Let the group look through your camera roll for 20 seconds, no swiping back.",
+"Do an awkward slow-motion run across the room.",
+"Like a random old photo on your ex's or crush's profile (or take a penalty).",
+"Let {partner} speak for you until your next turn.",
+"Send a selfie with the ugliest face you can make to the last person you texted.",
+"Read your notes app out loud for 30 seconds.",
+"Sing everything you say until your next turn.",
+"Let the group rename one of your contacts for a week.",
+"Do your best catwalk while everyone films it, then watch it back together."
+]},
+"flirty": {
+"t": [
+"Who was the last person who made your heart race?",
+"What's your favorite way to flirt over text?",
+"Have you ever flirted with someone just to get something?",
+"What's the most attractive accent to you?",
+"What part of your own body do you like the most?",
+"Have you ever been attracted to a stranger in public? What did you do?",
+"What's your go-to move to show someone you're interested?",
+"Who here has the most kissable lips?",
+"What kind of message from a crush makes you melt?",
+"What's the most daring outfit you've worn to impress someone?",
+"Have you ever had a crush on a colleague or classmate you never told?",
+"What's the longest you've flirted with someone without making a move?",
+"Have you ever written a love letter or poem? To who?",
+"What song reminds you of a crush?",
+"Have you ever kissed someone you just met that same night?",
+"Would you rather receive a love letter or a surprise date?",
+"What's the most romantic message you've ever sent?",
+"What's something small that someone did that made you fall for them?",
+"Which celebrity would you leave everything for, just for one date?",
+"Who in this room do you think is secretly the most romantic?"
+],
+"d": [
+"Send a flirty message to {partner} from across the room and let them read it out loud.",
+"Give {partner} a forehead kiss.",
+"Play with {partner}'s hair for 30 seconds.",
+"Tell {partner} three things you find attractive about them.",
+"Put your arm around {partner} until your next turn.",
+"Do your best 'come here' wink at {partner}.",
+"Slow dance with {partner} to a song the group hums.",
+"Let {partner} pick a song for you to sing to them, looking into their eyes.",
+"Write {partner}'s name on your hand with a heart around it.",
+"Give {partner} a 30-second foot or hand massage, their choice.",
+"Whisper to {partner} what your perfect date with them would look like.",
+"Hold {partner}'s face in your hands and tell them a compliment.",
+"Recreate a famous movie kiss pose with {partner} (no actual kiss needed).",
+"Let {partner} draw something on your arm with a pen.",
+"Give {partner} an Eskimo kiss (nose rub).",
+"Spend the next round with your legs over {partner}'s lap.",
+"Share a single piece of candy or snack with {partner}, one bite each.",
+"Look {partner} in the eyes and say 'I've been thinking about you' as seriously as possible.",
+"Let {partner} choose a flirty nickname for you for the rest of the game.",
+"Take a cute couple-style selfie with {partner}."
+]},
+"spicy": {
+"t": [
+"Which fantasy would you most like to explore, if nobody judged?",
+"Have you ever sent or received a sext? How did it go?",
+"What's the most embarrassing intimate moment you've had?",
+"Have you ever tried a blindfold? Would you?",
+"What's the most daring place you've kissed someone?",
+"Have you ever had feelings for a friend's partner, a colleague or a boss?",
+"What kind of music puts you in the mood?",
+"What's the most intense attraction you've felt for a total stranger?",
+"Have you ever played strip poker or a similar game?",
+"What's the sexiest outfit you own, and who has seen it?",
+"Have you ever done something spicy on a vacation?",
+"Which role-play would you secretly like to try?",
+"What's your favorite type of foreplay?",
+"Have you ever fallen for someone just because of their voice?",
+"What's the boldest message you've sent at 2 a.m.?",
+"Would you ever try something new in bed if your partner asked?",
+"Have you ever had a crush on two people in this room at the same time?",
+"What's a compliment about your body that you've never forgotten?",
+"What's the longest make-out session you've ever had?",
+"Where on your body are you most sensitive to touch?"
+],
+"d": [
+"Give {partner} a slow kiss on the shoulder.",
+"Whisper something naughty in {partner}'s ear.",
+"Run an ice cube along {partner}'s arm or neck.",
+"Let {partner} blindfold you and feed you something of their choice.",
+"Give {partner} a sensual neck massage for 1 minute.",
+"Do a mini striptease of one accessory or jacket for {partner}.",
+"Play one round of 'strip rock-paper-scissors' with {partner} (accessories first).",
+"Describe your ideal steamy evening with {partner} in three sentences.",
+"Kiss {partner}'s hand, wrist and inner arm, slowly.",
+"Show {partner} your most flirty selfie on your phone.",
+"Let {partner} guide your hands to where they want a massage (above the waist).",
+"Pretend {partner} is a stranger at a bar and try to seduce them in 30 seconds.",
+"Hold {partner} close and breathe on their neck for 10 seconds.",
+"Write a flirty text you would send {partner} at midnight, and read it out loud.",
+"Let {partner} sit on your lap and whisper a secret.",
+"Trace {partner}'s lips with your finger.",
+"Take off {partner}'s jacket, sweater or shoes in the most seductive way possible.",
+"Give {partner} a kiss somewhere they choose on the face or neck.",
+"Dance as if you're in a music video, just for {partner}.",
+"Let {partner} take control: they give you three flirty commands you must follow."
+]},
+"extreme": {
+"t": [
+"What's the wildest thing you've ever done with a partner?",
+"What's a fantasy you've never admitted to any partner?",
+"Have you ever been with someone at a party, in a place you could have been caught?",
+"Have you ever sent a photo you would die if it leaked?",
+"What's the kinkiest thing you've done or wanted to do?",
+"Have you ever been tied up or tied someone up?",
+"What role-play scenario have you actually tried?",
+"Have you ever used food in the bedroom? What was it?",
+"What's the most risky place you've ever been intimate?",
+"Have you ever had a secret relationship nobody knew about?",
+"What's your number one turn-on that people would never expect?",
+"Have you ever been with two people in one day?",
+"What's the dirtiest thing someone has whispered to you?",
+"What's the best night of your life in the bedroom, in one sentence?",
+"Would you ever try a 'no-touching' challenge for a whole night?",
+"Which person here do you think would be the wildest in bed?",
+"Have you ever had a crush that turned into a secret hookup?",
+"What's one thing you'd love to try with {partner}, if nobody would ever know?",
+"Have you ever been caught by a roommate, parent or neighbor?",
+"What's the boldest thing you've done to seduce someone?"
+],
+"d": [
+"Let {partner} blindfold you and kiss you somewhere unexpected (above the waist).",
+"Give {partner} a 2-minute sensual back massage under their shirt.",
+"Do a striptease for {partner} down to the layer you're comfortable with.",
+"Play strip poker with {partner} for 3 hands.",
+"Kiss {partner} with an ice cube in your mouth.",
+"Let {partner} whisper a command, and do it (they can't ask for anything below the waist).",
+"Sit on {partner}'s lap facing them and stare into their eyes for 30 seconds without laughing.",
+"Kiss {partner} passionately for 15 seconds.",
+"Let {partner} take off one piece of your clothing.",
+"Put whipped cream or chocolate on {partner}'s neck and kiss it off.",
+"Role-play a scene of {partner}'s choice for 1 minute.",
+"Give {partner} a kiss along their collarbone.",
+"Let {partner} tie your hands with a scarf for the next round.",
+"Whisper your dirtiest secret to {partner}.",
+"Recreate the most passionate movie kiss you know with {partner}.",
+"Let {partner} decide where on your body (above the waist) you get three kisses.",
+"Do a body-roll dance pressed against {partner} for 20 seconds.",
+"Go somewhere private with {partner} for 2 minutes and come back with a story — true or not.",
+"Let {partner} slowly unbutton or remove your top layer.",
+"Kiss {partner} without using your hands, as long as they let you."
+]},
+}
+for _lvl, _kinds in EXTRA.items():
+    for _k, _items in _kinds.items():
+        C[_lvl][_k] = C[_lvl][_k] + _items
+
 PENALTIES = [
 "Do 20 squats while everyone counts.",
 "Let the group post a story from your phone.",
@@ -362,6 +574,12 @@ def main(out):
             for i, text in enumerate(items, 1):
                 cards.append({"id": f"{prefix[level]}-{k}-{i:02d}", "l": level, "k": k, "x": text})
     pens = [{"id": f"pen-{i:02d}", "x": t} for i, t in enumerate(PENALTIES, 1)]
+    # Keep imported packs (e.g. Mad Party Games, ids mp-...) that live only in the JSON.
+    try:
+        old = json.load(open(out, encoding="utf-8"))
+        cards += [c for c in old["cards"] if c["id"].startswith("mp-")]
+    except (OSError, ValueError, KeyError):
+        pass
     with open(out, "w", encoding="utf-8") as f:
         json.dump({"cards": cards, "penalties": pens}, f, ensure_ascii=False, indent=1)
     print(len(cards), "cards,", len(pens), "penalties ->", out)

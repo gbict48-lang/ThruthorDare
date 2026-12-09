@@ -26,7 +26,10 @@ final class ContentStore {
 
         let lang = Self.contentLanguage()
         if lang != "en", let local = Self.loadFile(lang) {
+            // Only show cards that exist in the device language: never mix languages.
+            let localIds = Set(local.cards.map(\.id))
             for c in local.cards where cardsById[c.id] != nil { cardsById[c.id] = c }
+            order = order.filter { localIds.contains($0) }
             for p in local.penalties where penaltyById[p.id] != nil { penaltyById[p.id] = p }
         }
         cards = order.compactMap { cardsById[$0] }

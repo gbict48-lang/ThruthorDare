@@ -59,8 +59,11 @@ for lang in langs:
         try:
             c = json.load(open(cp, encoding="utf-8"))
             ids = {x["id"]: x for x in c["cards"]}
+            untranslated = [i for i in en_cards if i not in ids]
+            if untranslated:
+                print(f"[{lang}] note: {len(untranslated)} card(s) not translated yet (hidden in that language)")
             for i, ec in en_cards.items():
-                if i not in ids: p.append(f"missing card {i}"); continue
+                if i not in ids: continue
                 tc = ids[i]
                 if tc.get("l") != ec["l"] or tc.get("k") != ec["k"]: p.append(f"level/kind changed {i}")
                 if ("{partner}" in ec["x"]) != ("{partner}" in tc.get("x", "")): p.append(f"{{partner}} mismatch {i}")

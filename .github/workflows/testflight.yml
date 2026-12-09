@@ -16,13 +16,12 @@ concurrency:
   cancel-in-progress: true
 
 # Secrets / variables (Settings → Secrets and variables → Actions).
-# Several common names are accepted so existing secrets keep working.
 env:
-  TEAM_ID: ${{ secrets.APPLE_TEAM_ID || vars.APPLE_TEAM_ID || secrets.TEAM_ID || vars.TEAM_ID }}
-  BUNDLE_ID: ${{ secrets.APP_BUNDLE_ID || vars.APP_BUNDLE_ID || secrets.BUNDLE_ID || vars.BUNDLE_ID || 'com.gbict48.truthordare' }}
-  ASC_KEY_ID: ${{ secrets.ASC_KEY_ID || secrets.APP_STORE_CONNECT_KEY_ID || secrets.APP_STORE_CONNECT_API_KEY_ID || secrets.API_KEY_ID }}
-  ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID || secrets.APP_STORE_CONNECT_ISSUER_ID || secrets.API_ISSUER_ID || secrets.ISSUER_ID }}
-  ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY || secrets.APP_STORE_CONNECT_PRIVATE_KEY || secrets.APP_STORE_CONNECT_API_KEY || secrets.API_PRIVATE_KEY || secrets.P8_KEY }}
+  TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+  ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}
+  ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+  ASC_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_API_KEY }}
+  BUNDLE_ID: ${{ vars.APP_BUNDLE_ID || 'com.gbict48.truthordare' }}
   BUILD_OFFSET: ${{ vars.BUILD_NUMBER_OFFSET || '0' }}
 
 jobs:

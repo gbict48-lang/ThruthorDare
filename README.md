@@ -43,14 +43,14 @@ Every push to `main` builds the app and uploads it to TestFlight. You can also s
 
 ### Secrets (Settings → Secrets and variables → Actions)
 
-| Secret | What | Also accepted as |
-|---|---|---|
-| `APPLE_TEAM_ID` | 10-character Team ID (developer.apple.com → Membership) | `TEAM_ID` |
-| `ASC_KEY_ID` | App Store Connect API Key ID | `APP_STORE_CONNECT_KEY_ID`, `APP_STORE_CONNECT_API_KEY_ID`, `API_KEY_ID` |
-| `ASC_ISSUER_ID` | Issuer ID (UUID) | `APP_STORE_CONNECT_ISSUER_ID`, `API_ISSUER_ID`, `ISSUER_ID` |
-| `ASC_PRIVATE_KEY` | Contents of the `.p8` file (raw text **or** base64) | `APP_STORE_CONNECT_PRIVATE_KEY`, `APP_STORE_CONNECT_API_KEY`, `API_PRIVATE_KEY`, `P8_KEY` |
-| `APP_BUNDLE_ID` *(optional)* | e.g. `com.yourname.truthordare`. Default: `com.gbict48.truthordare` | `BUNDLE_ID` |
+| Secret | What |
+|---|---|
+| `APPLE_TEAM_ID` | 10-character Team ID (developer.apple.com → Membership) |
+| `APP_STORE_CONNECT_API_KEY_ID` | Key ID of the API key |
+| `APP_STORE_CONNECT_ISSUER_ID` | Issuer ID (UUID) |
+| `APP_STORE_CONNECT_API_KEY` | Contents of the `.p8` file (raw text **or** base64) |
 
+Optional repository variable `APP_BUNDLE_ID` (default `com.gbict48.truthordare`).
 Optional variable `BUILD_NUMBER_OFFSET`: use it if you've already uploaded builds with higher numbers.
 
 > The API key needs the **Admin** role (App Store Connect → Users and Access → Integrations → Keys) so Xcode can create the distribution certificate and profiles itself ("cloud signing"). No certificates or match repo needed.
