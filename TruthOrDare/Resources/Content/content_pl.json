@@ -2879,6 +2879,5632 @@
    "l": "extreme",
    "k": "d",
    "x": "Całuj bez użycia rąk, tak długo, jak pozwoli ci {partner}."
+  },
+  {
+   "id": "mp-t-001",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zdarzył ci się kiedyś seks na jedną noc?"
+  },
+  {
+   "id": "mp-t-002",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest twoja najdziksza fantazja seksualna?"
+  },
+  {
+   "id": "mp-t-003",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks we trójkę?"
+  },
+  {
+   "id": "mp-t-004",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jakie jest twoje najbardziej żenujące doświadczenie seksualne?"
+  },
+  {
+   "id": "mp-t-005",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-006",
+   "l": "extreme",
+   "k": "t",
+   "x": "Ile miałeś/aś lat, kiedy straciłeś/aś dziewictwo?"
+  },
+  {
+   "id": "mp-t-007",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najbardziej szalonym miejscu uprawiałeś/aś seks?"
+  },
+  {
+   "id": "mp-t-008",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz świntuszenie w łóżku?"
+  },
+  {
+   "id": "mp-t-009",
+   "l": "extreme",
+   "k": "t",
+   "x": "Nagrałeś/aś się kiedyś podczas seksu?"
+  },
+  {
+   "id": "mp-t-010",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Jaki jest twój ulubiony rodzaj porno?"
+  },
+  {
+   "id": "mp-t-011",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Używałeś/aś kiedyś erotycznych zabawek?"
+  },
+  {
+   "id": "mp-t-012",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Ile najwięcej orgazmów miałeś/aś jednego dnia?"
+  },
+  {
+   "id": "mp-t-013",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Udawałeś/aś kiedyś orgazm?"
+  },
+  {
+   "id": "mp-t-014",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest twoja ulubiona pozycja?"
+  },
+  {
+   "id": "mp-t-015",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wolisz dominować czy się podporządkować?"
+  },
+  {
+   "id": "mp-t-016",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z kimś dużo starszym albo młodszym od siebie?"
+  },
+  {
+   "id": "mp-t-017",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś erotyczny sen o kimś, o kim nie powinno ci się śnić?"
+  },
+  {
+   "id": "mp-t-018",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak długo najdłużej wytrzymałeś/aś bez seksu?"
+  },
+  {
+   "id": "mp-t-019",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przyłapano cię kiedyś na gorącym uczynku?"
+  },
+  {
+   "id": "mp-t-020",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w nauczycielu albo szefie?"
+  },
+  {
+   "id": "mp-t-021",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaką część ciała twojej drugiej połówki lubisz najbardziej?"
+  },
+  {
+   "id": "mp-t-022",
+   "l": "spicy",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w klubie ze striptizem?"
+  },
+  {
+   "id": "mp-t-023",
+   "l": "spicy",
+   "k": "t",
+   "x": "Co sądzisz o odgrywaniu ról w łóżku?"
+  },
+  {
+   "id": "mp-t-024",
+   "l": "extreme",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami uprawiałeś/aś seks w ciągu jednego tygodnia?"
+  },
+  {
+   "id": "mp-t-025",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na imprezie seksualnej?"
+  },
+  {
+   "id": "mp-t-026",
+   "l": "flirty",
+   "k": "t",
+   "x": "Należysz do klubu mile-high (seks w samolocie)?"
+  },
+  {
+   "id": "mp-t-027",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w basenie albo jacuzzi?"
+  },
+  {
+   "id": "mp-t-028",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś skuty/a kajdankami albo związany/a podczas seksu?"
+  },
+  {
+   "id": "mp-t-029",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaki jest twój ulubiony rodzaj gry wstępnej?"
+  },
+  {
+   "id": "mp-t-030",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z partnerem lub partnerką kogoś z przyjaciół?"
+  },
+  {
+   "id": "mp-t-031",
+   "l": "spicy",
+   "k": "t",
+   "x": "Robiłeś/aś komuś albo dostałeś/aś kiedyś lap dance?"
+  },
+  {
+   "id": "mp-t-032",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka była twoja najbrudniejsza myśl o kimś zupełnie obcym?"
+  },
+  {
+   "id": "mp-t-033",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wysłałeś/aś kiedyś komuś nagie selfie?"
+  },
+  {
+   "id": "mp-t-034",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zdradziłeś/aś kiedyś partnera lub partnerkę?"
+  },
+  {
+   "id": "mp-t-035",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz przygodny seks czy związek?"
+  },
+  {
+   "id": "mp-t-036",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najbardziej sprośny SMS, który wysłałeś/aś albo dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-037",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z więcej niż jedną osobą jednego dnia?"
+  },
+  {
+   "id": "mp-t-038",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz w sferze seksu, jaką zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-039",
+   "l": "extreme",
+   "k": "t",
+   "x": "Próbowałeś/aś kiedyś seksu analnego?"
+  },
+  {
+   "id": "mp-t-040",
+   "l": "flirty",
+   "k": "t",
+   "x": "Co sądzisz o otwartych związkach?"
+  },
+  {
+   "id": "mp-t-041",
+   "l": "flirty",
+   "k": "t",
+   "x": "Brałeś/aś kiedyś udział w orgii?"
+  },
+  {
+   "id": "mp-t-042",
+   "l": "spicy",
+   "k": "t",
+   "x": "Co cię najbardziej podnieca?"
+  },
+  {
+   "id": "mp-t-043",
+   "l": "extreme",
+   "k": "t",
+   "x": "Czego najbardziej żałujesz w swoim życiu seksualnym?"
+  },
+  {
+   "id": "mp-t-044",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Masturbowałeś/aś się kiedyś w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-045",
+   "l": "flirty",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś sexting?"
+  },
+  {
+   "id": "mp-t-046",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najdziwniejsza rzecz, która cię podnieca?"
+  },
+  {
+   "id": "mp-t-047",
+   "l": "extreme",
+   "k": "t",
+   "x": "Odgrywałeś/aś kiedyś role podczas seksu?"
+  },
+  {
+   "id": "mp-t-048",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej perwersyjna rzecz, jaką kiedykolwiek zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-049",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę erotyczną, której żałujesz?"
+  },
+  {
+   "id": "mp-t-050",
+   "l": "spicy",
+   "k": "t",
+   "x": "Gdzie najbardziej lubisz być całowany/a?"
+  },
+  {
+   "id": "mp-t-051",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w kimś z pracy?"
+  },
+  {
+   "id": "mp-t-052",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "W jakim najbardziej nietypowym miejscu się masturbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-053",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Wolisz dawać czy dostawać seks oralny?"
+  },
+  {
+   "id": "mp-t-054",
+   "l": "extreme",
+   "k": "t",
+   "x": "Używałeś/aś kiedyś jedzenia podczas gry wstępnej?"
+  },
+  {
+   "id": "mp-t-055",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był twój najbardziej seksowny sen?"
+  },
+  {
+   "id": "mp-t-056",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na imprezie swingersów?"
+  },
+  {
+   "id": "mp-t-057",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w samochodzie?"
+  },
+  {
+   "id": "mp-t-058",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz używać lubrykantów?"
+  },
+  {
+   "id": "mp-t-059",
+   "l": "flirty",
+   "k": "t",
+   "x": "Płaciłeś/aś kiedyś za subskrypcję treści dla dorosłych?"
+  },
+  {
+   "id": "mp-t-060",
+   "l": "extreme",
+   "k": "t",
+   "x": "Kto był twoim najlepszym partnerem lub partnerką w łóżku i dlaczego?"
+  },
+  {
+   "id": "mp-t-061",
+   "l": "extreme",
+   "k": "t",
+   "x": "Próbowałeś/aś kiedyś BDSM?"
+  },
+  {
+   "id": "mp-t-062",
+   "l": "flirty",
+   "k": "t",
+   "x": "Ile najwięcej rund zaliczyłeś/aś w ciągu jednej nocy?"
+  },
+  {
+   "id": "mp-t-063",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś zupełnie niespodziewana osoba?"
+  },
+  {
+   "id": "mp-t-064",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz patrzeć, jak twoja druga połówka sama sobie dogadza?"
+  },
+  {
+   "id": "mp-t-065",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w celebrycie?"
+  },
+  {
+   "id": "mp-t-066",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Oglądasz czasem porno razem ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-067",
+   "l": "flirty",
+   "k": "t",
+   "x": "Rozważałeś/aś kiedyś skorzystanie z usług escort?"
+  },
+  {
+   "id": "mp-t-068",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaki jest twój największy lęk związany z seksem?"
+  },
+  {
+   "id": "mp-t-069",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks po pijaku?"
+  },
+  {
+   "id": "mp-t-070",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka była najbardziej niezręczna pozycja, którą próbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-071",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Ktoś kiedyś wszedł, kiedy się masturbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-072",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki rodzaj bielizny uważasz za najbardziej pociągający?"
+  },
+  {
+   "id": "mp-t-073",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zakochałeś/aś się kiedyś w kimś, w kim nie powinieneś/powinnaś?"
+  },
+  {
+   "id": "mp-t-074",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz głośny czy cichy seks?"
+  },
+  {
+   "id": "mp-t-075",
+   "l": "extreme",
+   "k": "t",
+   "x": "Eksperymentowałeś/aś kiedyś z osobą tej samej płci?"
+  },
+  {
+   "id": "mp-t-076",
+   "l": "spicy",
+   "k": "t",
+   "x": "O jakiej najbrudniejszej rzeczy fantazjowałeś/aś?"
+  },
+  {
+   "id": "mp-t-077",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w rodzeństwie przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-078",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w pracy?"
+  },
+  {
+   "id": "mp-t-079",
+   "l": "flirty",
+   "k": "t",
+   "x": "Brałeś/aś kiedyś udział w bondage?"
+  },
+  {
+   "id": "mp-t-080",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej zmysłowy masaż, jaki dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-081",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zlizywałeś/aś kiedyś jedzenie z czyjegoś ciała?"
+  },
+  {
+   "id": "mp-t-082",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks przez telefon?"
+  },
+  {
+   "id": "mp-t-083",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki rodzaj świntuszenia lubisz najbardziej?"
+  },
+  {
+   "id": "mp-t-084",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o sąsiedzie lub sąsiadce?"
+  },
+  {
+   "id": "mp-t-085",
+   "l": "extreme",
+   "k": "t",
+   "x": "Przebrałeś/aś się kiedyś w kostium do seksu?"
+  },
+  {
+   "id": "mp-t-086",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim wieku zacząłeś/zaczęłaś eksperymentować seksualnie?"
+  },
+  {
+   "id": "mp-t-087",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w więcej niż jednym miejscu jednego dnia?"
+  },
+  {
+   "id": "mp-t-088",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Jak długo najdłużej wytrzymałeś/aś bez masturbacji?"
+  },
+  {
+   "id": "mp-t-089",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś zawiązane oczy podczas seksu?"
+  },
+  {
+   "id": "mp-t-090",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz spontaniczny czy zaplanowany seks?"
+  },
+  {
+   "id": "mp-t-091",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki jest twój ulubiony świński film?"
+  },
+  {
+   "id": "mp-t-092",
+   "l": "spicy",
+   "k": "t",
+   "x": "Grałeś/aś kiedyś w rozbieranego pokera?"
+  },
+  {
+   "id": "mp-t-093",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę z kimś zupełnie nie w twoim „typie”?"
+  },
+  {
+   "id": "mp-t-094",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najbardziej ryzykownym miejscu uprawiałeś/aś seks?"
+  },
+  {
+   "id": "mp-t-095",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na plaży dla nudystów?"
+  },
+  {
+   "id": "mp-t-096",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Wolisz porno amatorskie czy profesjonalne?"
+  },
+  {
+   "id": "mp-t-097",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w układzie „przyjaciele z korzyściami”?"
+  },
+  {
+   "id": "mp-t-098",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę erotyczną, która zaczęła się od wyzwania?"
+  },
+  {
+   "id": "mp-t-099",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Jaki był najbardziej przypadkowy przedmiot, którego użyłeś/aś jako erotycznej zabawki?"
+  },
+  {
+   "id": "mp-t-100",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka muzyka cię podnieca?"
+  },
+  {
+   "id": "mp-t-101",
+   "l": "spicy",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w intymnej relacji z kimś, kto miał nad tobą władzę?"
+  },
+  {
+   "id": "mp-t-102",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jakiej rzeczy w łóżku zawsze chciałeś/aś spróbować, ale jeszcze nie spróbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-103",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks, kiedy inni byli w pobliżu (i nic nie wiedzieli)?"
+  },
+  {
+   "id": "mp-t-104",
+   "l": "extreme",
+   "k": "t",
+   "x": "Nagrałeś/aś kiedyś seks taśmę?"
+  },
+  {
+   "id": "mp-t-105",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Lubisz, kiedy ktoś patrzy, jak się masturbujesz?"
+  },
+  {
+   "id": "mp-t-106",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zaliczyłeś/aś kiedyś wpadkę podczas seksu?"
+  },
+  {
+   "id": "mp-t-107",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest twoja grzeszna przyjemność w łóżku?"
+  },
+  {
+   "id": "mp-t-108",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę erotyczną z kimś dużo starszym od siebie?"
+  },
+  {
+   "id": "mp-t-109",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najbardziej nieodpowiednim miejscu się podnieciłeś/aś?"
+  },
+  {
+   "id": "mp-t-110",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z osobą tej samej płci?"
+  },
+  {
+   "id": "mp-t-111",
+   "l": "spicy",
+   "k": "t",
+   "x": "Masz ulubioną erotyczną książkę albo opowiadanie?"
+  },
+  {
+   "id": "mp-t-112",
+   "l": "extreme",
+   "k": "t",
+   "x": "Przyłapano cię kiedyś nago w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-113",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Masz swoją ulubioną fantazję do masturbacji?"
+  },
+  {
+   "id": "mp-t-114",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najkrótszym czasie udało ci się dojść?"
+  },
+  {
+   "id": "mp-t-115",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks ze swoją drugą połówką przed lustrem?"
+  },
+  {
+   "id": "mp-t-116",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podglądałeś/aś kiedyś kogoś w intymnej sytuacji?"
+  },
+  {
+   "id": "mp-t-117",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najdziksza rzecz, jaką zrobiłeś/aś po pijaku?"
+  },
+  {
+   "id": "mp-t-118",
+   "l": "flirty",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś mokry sen?"
+  },
+  {
+   "id": "mp-t-119",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jak długo najdłużej się powstrzymywałeś/aś, zanim doszedłeś/doszłaś?"
+  },
+  {
+   "id": "mp-t-120",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś sam czyjś głos?"
+  },
+  {
+   "id": "mp-t-121",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jakie jest najodważniejsze zdjęcie, jakie sobie zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-122",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks na imprezie?"
+  },
+  {
+   "id": "mp-t-123",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz seks rano czy w nocy?"
+  },
+  {
+   "id": "mp-t-124",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej szalona rzecz, jaką zrobiłeś/aś, żeby kogoś uwieść?"
+  },
+  {
+   "id": "mp-t-125",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks na plaży?"
+  },
+  {
+   "id": "mp-t-126",
+   "l": "spicy",
+   "k": "t",
+   "x": "Pisałeś/aś kiedyś erotyczne wiersze albo opowiadania?"
+  },
+  {
+   "id": "mp-t-127",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki najsurowszy dress code złamałeś/aś dla fantazji?"
+  },
+  {
+   "id": "mp-t-128",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś erotyczny sen o kimś, kogo znasz?"
+  },
+  {
+   "id": "mp-t-129",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz seks w całkowitej ciemności czy przy odrobinie światła?"
+  },
+  {
+   "id": "mp-t-130",
+   "l": "extreme",
+   "k": "t",
+   "x": "Próbowałeś/aś kiedyś seksu tantrycznego?"
+  },
+  {
+   "id": "mp-t-131",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaką rzecz w łóżku udawałeś/aś, że lubisz?"
+  },
+  {
+   "id": "mp-t-132",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecała cię kiedyś postać fikcyjna?"
+  },
+  {
+   "id": "mp-t-133",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najseksowniejszy strój, jaki miałeś/aś na sobie?"
+  },
+  {
+   "id": "mp-t-134",
+   "l": "flirty",
+   "k": "t",
+   "x": "Całowałeś/aś się kiedyś namiętnie z osobą tej samej płci?"
+  },
+  {
+   "id": "mp-t-135",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "W jakim najbardziej ryzykownym miejscu się masturbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-136",
+   "l": "flirty",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę na jedną noc, z której wyszło coś więcej?"
+  },
+  {
+   "id": "mp-t-137",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest twoja ulubiona część twojego ciała?"
+  },
+  {
+   "id": "mp-t-138",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w gejowskim barze?"
+  },
+  {
+   "id": "mp-t-139",
+   "l": "flirty",
+   "k": "t",
+   "x": "Poszedłeś/poszłaś kiedyś do łóżka z kimś poznanym w internecie?"
+  },
+  {
+   "id": "mp-t-140",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Ile najwięcej wydałeś/aś na bieliznę albo erotyczne zabawki?"
+  },
+  {
+   "id": "mp-t-141",
+   "l": "flirty",
+   "k": "t",
+   "x": "Co cię podnieca, a nikomu jeszcze o tym nie mówiłeś/aś?"
+  },
+  {
+   "id": "mp-t-142",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś rodzic przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-143",
+   "l": "flirty",
+   "k": "t",
+   "x": "Kąpałeś/aś się kiedyś nago?"
+  },
+  {
+   "id": "mp-t-144",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka była najbardziej erotyczna książka, jaką przeczytałeś/aś?"
+  },
+  {
+   "id": "mp-t-145",
+   "l": "flirty",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś sexting w pracy?"
+  },
+  {
+   "id": "mp-t-146",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz ostry czy delikatny seks?"
+  },
+  {
+   "id": "mp-t-147",
+   "l": "spicy",
+   "k": "t",
+   "x": "Dostałeś/aś kiedyś wyzwanie, żeby pocałować osobę tej samej płci?"
+  },
+  {
+   "id": "mp-t-148",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najbardziej publicznym miejscu zaliczyłeś/aś numerek?"
+  },
+  {
+   "id": "mp-t-149",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z kimś, kogo dopiero co poznałeś/aś?"
+  },
+  {
+   "id": "mp-t-150",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz przebieranki i odgrywanie ról w sypialni?"
+  },
+  {
+   "id": "mp-t-151",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej pikantna rzecz, jaką zrobiłeś/aś w samochodzie?"
+  },
+  {
+   "id": "mp-t-152",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w partnerze lub partnerce kogoś z przyjaciół?"
+  },
+  {
+   "id": "mp-t-153",
+   "l": "spicy",
+   "k": "t",
+   "x": "Wolisz prowadzić czy dać się prowadzić w łóżku?"
+  },
+  {
+   "id": "mp-t-154",
+   "l": "extreme",
+   "k": "t",
+   "x": "Używałeś/aś kiedyś lodu albo gorącego wosku podczas seksu?"
+  },
+  {
+   "id": "mp-t-155",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza bielizna, jaką masz?"
+  },
+  {
+   "id": "mp-t-157",
+   "l": "extreme",
+   "k": "t",
+   "x": "Co cię ciekawi w seksie, ale jeszcze tego nie próbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-158",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podglądałeś/aś kiedyś kogoś, kto się przebierał?"
+  },
+  {
+   "id": "mp-t-159",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najbardziej nieoczekiwanym miejscu zaliczyłeś/aś numerek?"
+  },
+  {
+   "id": "mp-t-160",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wolisz robić czy dostawać malinki?"
+  },
+  {
+   "id": "mp-t-161",
+   "l": "flirty",
+   "k": "t",
+   "x": "Brałeś/aś kiedyś prysznic z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-162",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Przyłapano cię kiedyś na oglądaniu porno?"
+  },
+  {
+   "id": "mp-t-163",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak długo trwał twój najdłuższy seks?"
+  },
+  {
+   "id": "mp-t-164",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz dostawać klapsy?"
+  },
+  {
+   "id": "mp-t-165",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś erotyczny sen o kimś z pracy?"
+  },
+  {
+   "id": "mp-t-166",
+   "l": "spicy",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami całowałeś/aś się jednej nocy?"
+  },
+  {
+   "id": "mp-t-167",
+   "l": "extreme",
+   "k": "t",
+   "x": "Eksperymentowałeś/aś kiedyś z partnerem lub partnerką tej samej płci?"
+  },
+  {
+   "id": "mp-t-168",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Lubisz wspólną masturbację?"
+  },
+  {
+   "id": "mp-t-169",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "W jakim najdziwniejszym miejscu się masturbowałeś/aś?"
+  },
+  {
+   "id": "mp-t-170",
+   "l": "extreme",
+   "k": "t",
+   "x": "Ktoś kiedyś wszedł, kiedy uprawiałeś/aś seks?"
+  },
+  {
+   "id": "mp-t-171",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki rodzaj bielizny najbardziej lubisz nosić?"
+  },
+  {
+   "id": "mp-t-172",
+   "l": "spicy",
+   "k": "t",
+   "x": "Całowałeś/aś się kiedyś z rodzeństwem przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-173",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś cię erotycznie drażni?"
+  },
+  {
+   "id": "mp-t-174",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaką rzecz w łóżku zrobiłeś/aś i teraz tego żałujesz?"
+  },
+  {
+   "id": "mp-t-175",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zrobiłeś/aś sobie kiedyś nagie zdjęcie?"
+  },
+  {
+   "id": "mp-t-176",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najkrótszym czasie doszedłeś/doszłaś?"
+  },
+  {
+   "id": "mp-t-177",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o partnerze lub partnerce kogoś z przyjaciół?"
+  },
+  {
+   "id": "mp-t-178",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz zmysłowy, ocierający się taniec?"
+  },
+  {
+   "id": "mp-t-179",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najseksowniejsza rzecz, jaką zrobiłeś/aś bez uprawiania seksu?"
+  },
+  {
+   "id": "mp-t-180",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś erotyczny sen o kimś, o kim nie powinien/powinna ci się śnić?"
+  },
+  {
+   "id": "mp-t-181",
+   "l": "spicy",
+   "k": "t",
+   "x": "O jakiej fantazji najbardziej lubisz myśleć?"
+  },
+  {
+   "id": "mp-t-182",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w klubie dla swingersów?"
+  },
+  {
+   "id": "mp-t-183",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz seks powolny czy szybki?"
+  },
+  {
+   "id": "mp-t-184",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbrudniejsza wiadomość, jaką kiedykolwiek wysłałeś/aś?"
+  },
+  {
+   "id": "mp-t-185",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w kimś z rodziny?"
+  },
+  {
+   "id": "mp-t-186",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz patrzeć, jak twoja druga połówka się rozbiera?"
+  },
+  {
+   "id": "mp-t-187",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najbardziej nieodpowiednim miejscu naszła cię erotyczna myśl?"
+  },
+  {
+   "id": "mp-t-188",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś zupełnie nieodpowiednia osoba?"
+  },
+  {
+   "id": "mp-t-189",
+   "l": "extreme",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami naraz uprawiałeś/aś seks?"
+  },
+  {
+   "id": "mp-t-190",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przyłapano cię kiedyś na kąpieli nago?"
+  },
+  {
+   "id": "mp-t-191",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz seks przy muzyce czy w ciszy?"
+  },
+  {
+   "id": "mp-t-192",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakiej najbardziej kompromitującej sytuacji cię przyłapano?"
+  },
+  {
+   "id": "mp-t-193",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś obcym?"
+  },
+  {
+   "id": "mp-t-194",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś szepcze ci do ucha podczas seksu?"
+  },
+  {
+   "id": "mp-t-195",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z byłym lub byłą kogoś z przyjaciół?"
+  },
+  {
+   "id": "mp-t-196",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki seksowny komplement najbardziej lubisz słyszeć?"
+  },
+  {
+   "id": "mp-t-197",
+   "l": "flirty",
+   "k": "t",
+   "x": "Ubrałeś/aś się kiedyś prowokacyjnie tylko po to, żeby zwrócić na siebie uwagę?"
+  },
+  {
+   "id": "mp-t-198",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się z osobą tej samej płci?"
+  },
+  {
+   "id": "mp-t-199",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z kimś innej rasy lub pochodzenia?"
+  },
+  {
+   "id": "mp-t-200",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz oglądać erotyczne filmy albo seriale?"
+  },
+  {
+   "id": "mp-t-201",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej niegrzeczna rzecz, jaką zrobiłeś/aś, kiedy rodzice byli w domu?"
+  },
+  {
+   "id": "mp-t-202",
+   "l": "extreme",
+   "k": "t",
+   "x": "Pociągał cię kiedyś seksualnie sam czyjś głos?"
+  },
+  {
+   "id": "mp-t-203",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej intymna rzecz, jaką zrobiłeś/aś poza seksem?"
+  },
+  {
+   "id": "mp-t-204",
+   "l": "flirty",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przyjaciela lub przyjaciółkę z korzyściami?"
+  },
+  {
+   "id": "mp-t-205",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś ciągnie cię za włosy podczas seksu?"
+  },
+  {
+   "id": "mp-t-206",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jak najseksowniej nazwał cię kiedyś partner lub partnerka?"
+  },
+  {
+   "id": "mp-t-207",
+   "l": "flirty",
+   "k": "t",
+   "x": "Założyłeś/aś kiedyś coś odsłaniającego, żeby kogoś podniecić?"
+  },
+  {
+   "id": "mp-t-208",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak blisko byłeś/aś seksu w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-209",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zmieniłeś/aś kiedyś swój wygląd, żeby kogoś przyciągnąć?"
+  },
+  {
+   "id": "mp-t-210",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś cię drapie albo zostawia ślady podczas seksu?"
+  },
+  {
+   "id": "mp-t-211",
+   "l": "spicy",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś sprośną myśl o kimś obcym w komunikacji miejskiej?"
+  },
+  {
+   "id": "mp-t-212",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się z kimś zaraz po poznaniu?"
+  },
+  {
+   "id": "mp-t-213",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na imprezie albo wydarzeniu dla nagich?"
+  },
+  {
+   "id": "mp-t-214",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaką rzecz w łóżku zrobiłeś/aś z czystej ciekawości?"
+  },
+  {
+   "id": "mp-t-215",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks z kimś z innego kraju?"
+  },
+  {
+   "id": "mp-t-216",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z seksem w różnych miejscach?"
+  },
+  {
+   "id": "mp-t-217",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najdziksza rzecz, jaką zrobiłeś/aś pod wpływem?"
+  },
+  {
+   "id": "mp-t-218",
+   "l": "flirty",
+   "k": "t",
+   "x": "Całowałeś/aś się kiedyś z kilkoma osobami jednej nocy?"
+  },
+  {
+   "id": "mp-t-219",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz, kiedy twoja druga połówka robi ci masaż?"
+  },
+  {
+   "id": "mp-t-220",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był twój najbardziej perwersyjny sen?"
+  },
+  {
+   "id": "mp-t-221",
+   "l": "flirty",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę na jedną noc, której potem żałowałeś/aś?"
+  },
+  {
+   "id": "mp-t-222",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś mówi do ciebie czułym albo sprośnym przezwiskiem?"
+  },
+  {
+   "id": "mp-t-223",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby komuś zaimponować?"
+  },
+  {
+   "id": "mp-t-224",
+   "l": "flirty",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś sexting z kimś z pracy?"
+  },
+  {
+   "id": "mp-t-225",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak długo trwał najdłuższy seks w twoim życiu?"
+  },
+  {
+   "id": "mp-t-226",
+   "l": "flirty",
+   "k": "t",
+   "x": "Założyłeś/aś kiedyś coś tylko po to, żeby kogoś podniecić?"
+  },
+  {
+   "id": "mp-t-227",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz być uwodzony/a?"
+  },
+  {
+   "id": "mp-t-228",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu uprawiałeś/aś seks?"
+  },
+  {
+   "id": "mp-t-229",
+   "l": "extreme",
+   "k": "t",
+   "x": "Odgrywałeś/aś kiedyś swoją fantazję podczas seksu?"
+  },
+  {
+   "id": "mp-t-230",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka najbardziej żenująca rzecz przydarzyła ci się podczas seksu?"
+  },
+  {
+   "id": "mp-t-231",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Ktoś kiedyś wszedł, kiedy oglądałeś/aś porno?"
+  },
+  {
+   "id": "mp-t-232",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz jęczeć albo słyszeć, jak jęczy twoja druga połówka?"
+  },
+  {
+   "id": "mp-t-233",
+   "l": "flirty",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami zaliczyłeś/aś coś jednej nocy?"
+  },
+  {
+   "id": "mp-t-234",
+   "l": "flirty",
+   "k": "t",
+   "x": "Spałeś/aś kiedyś z kimś z innego kontynentu?"
+  },
+  {
+   "id": "mp-t-235",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jakie najbardziej dwuznaczne zdjęcie komuś wysłałeś/aś?"
+  },
+  {
+   "id": "mp-t-236",
+   "l": "extreme",
+   "k": "t",
+   "x": "Robiłeś/aś kiedyś coś erotycznego w klubie?"
+  },
+  {
+   "id": "mp-t-237",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz gry w rozbieranego?"
+  },
+  {
+   "id": "mp-t-238",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był twój najbrudniejszy sen?"
+  },
+  {
+   "id": "mp-t-239",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś, kogo nie możesz mieć?"
+  },
+  {
+   "id": "mp-t-240",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz używać gadżetów podczas seksu?"
+  },
+  {
+   "id": "mp-t-241",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najbardziej skandalicznym stroju pokazałeś/aś się publicznie?"
+  },
+  {
+   "id": "mp-t-242",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w domu kogoś obcego?"
+  },
+  {
+   "id": "mp-t-243",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najbardziej niegrzeczny prezent, jaki dałeś/aś albo dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-244",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś przygodę erotyczną na wakacjach?"
+  },
+  {
+   "id": "mp-t-245",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najbardziej ryzykownym miejscu się podnieciłeś/aś?"
+  },
+  {
+   "id": "mp-t-246",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wylądowałeś/aś kiedyś z kimś w łóżku zupełnie niespodziewanie?"
+  },
+  {
+   "id": "mp-t-247",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wolisz szybkie numerki czy długie sesje?"
+  },
+  {
+   "id": "mp-t-248",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najodważniejszy SMS, jaki wysłałeś/aś?"
+  },
+  {
+   "id": "mp-t-249",
+   "l": "extreme",
+   "k": "t",
+   "x": "Pociągał cię kiedyś seksualnie ktoś, kto miał nad tobą władzę?"
+  },
+  {
+   "id": "mp-t-250",
+   "l": "spicy",
+   "k": "t",
+   "x": "Dostałeś/aś kiedyś niegrzeczne zdjęcia?"
+  },
+  {
+   "id": "mp-t-251",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy twoja druga połówka cię rozbiera?"
+  },
+  {
+   "id": "mp-t-252",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej intymna rzecz, którą wymieniłeś/aś z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-253",
+   "l": "flirty",
+   "k": "t",
+   "x": "Oszalałeś/aś kiedyś na punkcie czyjegoś zapachu?"
+  },
+  {
+   "id": "mp-t-254",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jak długo najdłużej spędziłeś/aś z kimś w łóżku?"
+  },
+  {
+   "id": "mp-t-255",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś, żeby wzbudzić czyjąś zazdrość?"
+  },
+  {
+   "id": "mp-t-256",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najbrudniejszy sext, jaki dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-257",
+   "l": "flirty",
+   "k": "t",
+   "x": "Ktoś kiedyś wszedł, kiedy byłeś/aś z kimś w intymnej sytuacji?"
+  },
+  {
+   "id": "mp-t-258",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz spontaniczny seks?"
+  },
+  {
+   "id": "mp-t-259",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jakie było najbardziej żenujące pytanie o seks, jakie zadałeś/aś?"
+  },
+  {
+   "id": "mp-t-260",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zatrzymałeś/aś kiedyś czyjąś bieliznę na pamiątkę?"
+  },
+  {
+   "id": "mp-t-261",
+   "l": "extreme",
+   "k": "t",
+   "x": "Z kim było między wami największe napięcie seksualne?"
+  },
+  {
+   "id": "mp-t-262",
+   "l": "extreme",
+   "k": "t",
+   "x": "Współlokator lub współlokatorka przyłapał(a) cię kiedyś nago?"
+  },
+  {
+   "id": "mp-t-263",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz niegrzeczne szepty?"
+  },
+  {
+   "id": "mp-t-264",
+   "l": "flirty",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami zabawiałeś/aś się w grupie?"
+  },
+  {
+   "id": "mp-t-265",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zaskoczył cię kiedyś pocałunkiem ktoś, w kim się podkochiwałeś/aś?"
+  },
+  {
+   "id": "mp-t-266",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jak najdzikszy sposób ktoś cię uwiódł?"
+  },
+  {
+   "id": "mp-t-267",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks na łonie natury?"
+  },
+  {
+   "id": "mp-t-268",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z jedzeniem podczas seksu?"
+  },
+  {
+   "id": "mp-t-269",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka była najseksowniejsza rzecz, jaką widziałeś/aś na kimś?"
+  },
+  {
+   "id": "mp-t-270",
+   "l": "flirty",
+   "k": "t",
+   "x": "Dotykałeś/aś się kiedyś, myśląc o konkretnej osobie?"
+  },
+  {
+   "id": "mp-t-271",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej ryzykowna rzecz, jaką zrobiłeś/aś sam/a w domu?"
+  },
+  {
+   "id": "mp-t-272",
+   "l": "extreme",
+   "k": "t",
+   "x": "Oglądałeś/aś kiedyś na żywo, jak ktoś uprawia seks?"
+  },
+  {
+   "id": "mp-t-273",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz wymieniać się fantazjami ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-274",
+   "l": "extreme",
+   "k": "t",
+   "x": "Kiedy byłeś/aś najbardziej sfrustrowany/a seksualnie?"
+  },
+  {
+   "id": "mp-t-275",
+   "l": "spicy",
+   "k": "t",
+   "x": "Odgrywałeś/aś kiedyś role w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-276",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz słuchać świntuszenia podczas seksu?"
+  },
+  {
+   "id": "mp-t-277",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak blisko byłeś/aś przygody erotycznej w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-278",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zrobiłeś/aś kiedyś seksowne zdjęcie dla kogoś wyjątkowego?"
+  },
+  {
+   "id": "mp-t-279",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki najbardziej intymny sekret zdradziłeś/aś partnerowi lub partnerce?"
+  },
+  {
+   "id": "mp-t-280",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zakochałeś/aś się kiedyś w kimś tylko przez wygląd?"
+  },
+  {
+   "id": "mp-t-281",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz komplementy na temat twojej zmysłowości?"
+  },
+  {
+   "id": "mp-t-282",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej niegrzeczna rzecz, jaką zrobiłeś/aś w ramach wyzwania?"
+  },
+  {
+   "id": "mp-t-283",
+   "l": "spicy",
+   "k": "t",
+   "x": "Uwiódł cię ktoś kiedyś w nietypowym miejscu?"
+  },
+  {
+   "id": "mp-t-284",
+   "l": "extreme",
+   "k": "t",
+   "x": "Z kim czułeś/aś największe napięcie seksualne?"
+  },
+  {
+   "id": "mp-t-285",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podkochiwałeś/aś się kiedyś w drugiej połówce przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-286",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz dreszczyk emocji w seksie, ale bez zbędnego ryzyka?"
+  },
+  {
+   "id": "mp-t-288",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś rodzic twojego przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-289",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej szalony zakład, jaki zawarłeś/aś o pocałunek?"
+  },
+  {
+   "id": "mp-t-290",
+   "l": "flirty",
+   "k": "t",
+   "x": "Zaskoczyło cię kiedyś, że przyciąganie było obustronne?"
+  },
+  {
+   "id": "mp-t-291",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz opowiadać znajomym intymne historie?"
+  },
+  {
+   "id": "mp-t-292",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś w łóżku?"
+  },
+  {
+   "id": "mp-t-293",
+   "l": "spicy",
+   "k": "t",
+   "x": "Pocałowałeś/aś kiedyś kogoś zupełnie spontanicznie?"
+  },
+  {
+   "id": "mp-t-294",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najseksowniejsza rzecz, jaką komuś powiedziałeś/aś?"
+  },
+  {
+   "id": "mp-t-295",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zaskoczyły cię kiedyś czyjeś umiejętności w łóżku?"
+  },
+  {
+   "id": "mp-t-296",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz romantyczne gry z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-297",
+   "l": "spicy",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami całowałeś/aś się naraz?"
+  },
+  {
+   "id": "mp-t-298",
+   "l": "flirty",
+   "k": "t",
+   "x": "Czy intensywne spojrzenie w oczy doprowadziło cię kiedyś do czegoś więcej?"
+  },
+  {
+   "id": "mp-t-299",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz budować nastrój muzyką albo świecami?"
+  },
+  {
+   "id": "mp-t-300",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej zmysłowa rzecz, jakiej doświadczyłeś/aś z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-301",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest twoja najdziksza historia z seksem w roli głównej?"
+  },
+  {
+   "id": "mp-t-302",
+   "l": "flirty",
+   "k": "t",
+   "x": "Flirtowałeś/aś kiedyś z kimś, żeby coś załatwić?"
+  },
+  {
+   "id": "mp-t-303",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej erotyczna scena, jaką przeczytałeś/aś albo zobaczyłeś/aś?"
+  },
+  {
+   "id": "mp-t-304",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś w podróży?"
+  },
+  {
+   "id": "mp-t-305",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi fetyszami?"
+  },
+  {
+   "id": "mp-t-306",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak długo trwała twoja najdłuższa gra wstępna?"
+  },
+  {
+   "id": "mp-t-307",
+   "l": "spicy",
+   "k": "t",
+   "x": "Uwiodłeś/aś kogoś albo zostałeś/aś uwiedziony/a w miejscu kultu religijnego?"
+  },
+  {
+   "id": "mp-t-308",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej prowokacyjna rzecz w twojej szafie?"
+  },
+  {
+   "id": "mp-t-309",
+   "l": "extreme",
+   "k": "t",
+   "x": "Myślałeś/aś kiedyś o kimś innym podczas seksu?"
+  },
+  {
+   "id": "mp-t-310",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz korzystać z aplikacji randkowych albo do szukania seksu?"
+  },
+  {
+   "id": "mp-t-311",
+   "l": "spicy",
+   "k": "t",
+   "x": "Wyjęczałeś/aś kiedyś przez przypadek imię innej osoby?"
+  },
+  {
+   "id": "mp-t-312",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś nago?"
+  },
+  {
+   "id": "mp-t-313",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś dziwny zapach albo dźwięk?"
+  },
+  {
+   "id": "mp-t-314",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz przesuwać granice w seksie?"
+  },
+  {
+   "id": "mp-t-315",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej zmysłowy taniec, jaki zatańczyłeś/aś albo widziałeś/aś?"
+  },
+  {
+   "id": "mp-t-316",
+   "l": "extreme",
+   "k": "t",
+   "x": "Przyłapano cię kiedyś na sextingu albo wysyłaniu nagich zdjęć?"
+  },
+  {
+   "id": "mp-t-317",
+   "l": "flirty",
+   "k": "t",
+   "x": "Gdzie najbardziej lubisz być dotykany/a?"
+  },
+  {
+   "id": "mp-t-318",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś innej narodowości?"
+  },
+  {
+   "id": "mp-t-319",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz zaskakiwać swoją drugą połówkę w łóżku?"
+  },
+  {
+   "id": "mp-t-320",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się w łóżku w ramach wyzwania?"
+  },
+  {
+   "id": "mp-t-321",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś kostium albo mundur?"
+  },
+  {
+   "id": "mp-t-323",
+   "l": "flirty",
+   "k": "t",
+   "x": "Ktoś kiedyś wszedł, kiedy się przebierałeś/aś?"
+  },
+  {
+   "id": "mp-t-324",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz szybkie numerki czy długie sesje?"
+  },
+  {
+   "id": "mp-t-325",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu się obściskiwałeś/aś?"
+  },
+  {
+   "id": "mp-t-326",
+   "l": "flirty",
+   "k": "t",
+   "x": "Myślałeś/aś kiedyś o tym, żeby przespać się z byłym lub byłą?"
+  },
+  {
+   "id": "mp-t-327",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi pozycjami?"
+  },
+  {
+   "id": "mp-t-328",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najseksowniejsza bielizna, jaką masz?"
+  },
+  {
+   "id": "mp-t-329",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zignorowałeś/aś kiedyś telefon, żeby nie przerywać czegoś gorącego?"
+  },
+  {
+   "id": "mp-t-330",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz odkrywać nowe obszary w seksie ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-331",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej pikantna rzecz, jaką zrobiłeś/aś w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-332",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś lektura książki?"
+  },
+  {
+   "id": "mp-t-333",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wolisz powolny, namiętny seks czy szybki i ostry?"
+  },
+  {
+   "id": "mp-t-334",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakiej sytuacji czułeś/aś największe napięcie seksualne?"
+  },
+  {
+   "id": "mp-t-335",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecała cię kiedyś czyjaś inteligencja?"
+  },
+  {
+   "id": "mp-t-336",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz przymierzać różne rodzaje bielizny?"
+  },
+  {
+   "id": "mp-t-337",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby kogoś przyciągnąć?"
+  },
+  {
+   "id": "mp-t-338",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na plaży albo w ośrodku dla nudystów?"
+  },
+  {
+   "id": "mp-t-339",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz się całować i obściskiwać, nawet jeśli nie kończy się to seksem?"
+  },
+  {
+   "id": "mp-t-340",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka scena filmowa najbardziej cię podnieciła?"
+  },
+  {
+   "id": "mp-t-341",
+   "l": "extreme",
+   "k": "t",
+   "x": "Uprawiałeś/aś kiedyś seks w zakazanym miejscu?"
+  },
+  {
+   "id": "mp-t-342",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś cię drażni, czy wolisz drażnić swoją drugą połówkę?"
+  },
+  {
+   "id": "mp-t-343",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jakie było twoje najbardziej śmiałe przeżycie seksualne?"
+  },
+  {
+   "id": "mp-t-344",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zdradziłeś/aś kiedyś przyjacielowi lub przyjaciółce intymne szczegóły?"
+  },
+  {
+   "id": "mp-t-345",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś na ciebie patrzy, czy wolisz patrzeć na innych?"
+  },
+  {
+   "id": "mp-t-346",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się w łóżku na wakacjach?"
+  },
+  {
+   "id": "mp-t-347",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś mąż lub żona przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-348",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi rodzajami gry wstępnej?"
+  },
+  {
+   "id": "mp-t-349",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się w łóżku dla zakładu?"
+  },
+  {
+   "id": "mp-t-350",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś czyjś akcent?"
+  },
+  {
+   "id": "mp-t-351",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz próbować nowych rzeczy w sypialni?"
+  },
+  {
+   "id": "mp-t-352",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najbardziej pikantny SMS, jaki dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-353",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na pikantnej imprezie albo spotkaniu?"
+  },
+  {
+   "id": "mp-t-354",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi rodzajami dotyku?"
+  },
+  {
+   "id": "mp-t-355",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej intymny moment, który przeżyłeś/aś z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-356",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś w nowym mieście?"
+  },
+  {
+   "id": "mp-t-357",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz rozmawiać ze znajomymi o swoich przeżyciach seksualnych?"
+  },
+  {
+   "id": "mp-t-358",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się na pierwszej randce?"
+  },
+  {
+   "id": "mp-t-359",
+   "l": "extreme",
+   "k": "t",
+   "x": "Zaskoczyła cię kiedyś czyjaś otwartość w sprawach seksu?"
+  },
+  {
+   "id": "mp-t-360",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz używać opasek na oczy albo kajdanek?"
+  },
+  {
+   "id": "mp-t-361",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej erotyczny prezent, jaki dałeś/aś albo dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-362",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o celebrycie?"
+  },
+  {
+   "id": "mp-t-363",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz dzielić się fantazjami ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-364",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś po pijaku?"
+  },
+  {
+   "id": "mp-t-365",
+   "l": "extreme",
+   "k": "t",
+   "x": "Podnieciło cię kiedyś oglądanie sceny erotycznej razem z innymi?"
+  },
+  {
+   "id": "mp-t-366",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z nowymi układami w łóżku?"
+  },
+  {
+   "id": "mp-t-367",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu byłeś/aś bez bielizny?"
+  },
+  {
+   "id": "mp-t-368",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś czyjś taniec?"
+  },
+  {
+   "id": "mp-t-369",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz próbować nowych rzeczy czy trzymasz się tego, co znasz?"
+  },
+  {
+   "id": "mp-t-370",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej intymny komplement, jaki usłyszałeś/aś?"
+  },
+  {
+   "id": "mp-t-371",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w muzeum seksu albo na wystawie erotycznej?"
+  },
+  {
+   "id": "mp-t-372",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz budować nastrój światłem i muzyką?"
+  },
+  {
+   "id": "mp-t-373",
+   "l": "flirty",
+   "k": "t",
+   "x": "Z iloma najwięcej osobami flirtowałeś/aś naraz?"
+  },
+  {
+   "id": "mp-t-374",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś ktoś dużo młodszy albo starszy?"
+  },
+  {
+   "id": "mp-t-375",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz realizować swoje fantazje podczas seksu?"
+  },
+  {
+   "id": "mp-t-376",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej zmysłowy masaż, który zrobiłeś/aś albo dostałeś/aś?"
+  },
+  {
+   "id": "mp-t-377",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś obcym poznanym na imprezie?"
+  },
+  {
+   "id": "mp-t-378",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz świntuszyć podczas seksu?"
+  },
+  {
+   "id": "mp-t-379",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najodważniejszym stroju pokazałeś/aś się publicznie?"
+  },
+  {
+   "id": "mp-t-380",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wylądowałeś/aś kiedyś w łóżku z kimś poznanym przez wspólnego znajomego?"
+  },
+  {
+   "id": "mp-t-381",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz spontaniczne przygody erotyczne?"
+  },
+  {
+   "id": "mp-t-382",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej intymna rzecz, jaką zrobiłeś/aś poza sypialnią?"
+  },
+  {
+   "id": "mp-t-383",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecała cię kiedyś czyjaś osobowość?"
+  },
+  {
+   "id": "mp-t-384",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi rodzajami pocałunków?"
+  },
+  {
+   "id": "mp-t-385",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najseksowniejsza rzecz, jaką z kimś zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-386",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś, o kim nie powinieneś/powinnaś?"
+  },
+  {
+   "id": "mp-t-387",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz komplementy na temat twoich umiejętności w łóżku?"
+  },
+  {
+   "id": "mp-t-388",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu dotykałeś/aś kogoś intymnie?"
+  },
+  {
+   "id": "mp-t-389",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś na pikantnym występie albo pokazie?"
+  },
+  {
+   "id": "mp-t-390",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz próbować nowych pozycji ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-391",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najseksowniejszy strój, jaki widziałeś/aś na kimś?"
+  },
+  {
+   "id": "mp-t-392",
+   "l": "flirty",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś w ośrodku albo na wydarzeniu dla nudystów?"
+  },
+  {
+   "id": "mp-t-393",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz dzielić intymne chwile ze znajomymi?"
+  },
+  {
+   "id": "mp-t-394",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby komuś zaimponować w łóżku?"
+  },
+  {
+   "id": "mp-t-395",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś niebezpieczna sytuacja?"
+  },
+  {
+   "id": "mp-t-396",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś mówi do ciebie czułymi przezwiskami podczas seksu?"
+  },
+  {
+   "id": "mp-t-397",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najdziksza rzecz, jaką zrobiłeś/aś w ramach wyzwania?"
+  },
+  {
+   "id": "mp-t-398",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś znacznie młodszym albo starszym?"
+  },
+  {
+   "id": "mp-t-399",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz robić albo dostawać malinki?"
+  },
+  {
+   "id": "mp-t-400",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej zmysłowa rzecz, jaką z kimś zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-401",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecało cię kiedyś zakazane spotkanie?"
+  },
+  {
+   "id": "mp-t-402",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś szepcze ci do ucha w intymnych chwilach?"
+  },
+  {
+   "id": "mp-t-403",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu byłeś/aś z kimś blisko?"
+  },
+  {
+   "id": "mp-t-404",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś, kto ma władzę?"
+  },
+  {
+   "id": "mp-t-405",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz próbować różnych rodzajów masażu podczas gry wstępnej?"
+  },
+  {
+   "id": "mp-t-406",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jak daleko posunąłeś/posunęłaś się w łóżku z przyjacielem lub przyjaciółką?"
+  },
+  {
+   "id": "mp-t-407",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś sam czyjś zapach?"
+  },
+  {
+   "id": "mp-t-408",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz intymne rozmowy podczas seksu?"
+  },
+  {
+   "id": "mp-t-409",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najbardziej nieoczekiwanym miejscu się podnieciłeś/aś?"
+  },
+  {
+   "id": "mp-t-411",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz odkrywać nowe erotyczne ścieżki ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-413",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecała cię kiedyś czyjaś pewność siebie?"
+  },
+  {
+   "id": "mp-t-414",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz próbować nowych rzeczy, żeby seks był ekscytujący?"
+  },
+  {
+   "id": "mp-t-415",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś sam/a w domu?"
+  },
+  {
+   "id": "mp-t-416",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś czyjś umysł?"
+  },
+  {
+   "id": "mp-t-417",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz komplementy na temat twojego wyglądu podczas seksu?"
+  },
+  {
+   "id": "mp-t-418",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najodważniejszym przebraniu wystąpiłeś/aś dla kogoś?"
+  },
+  {
+   "id": "mp-t-419",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś poznanym na wyjeździe?"
+  },
+  {
+   "id": "mp-t-420",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz intymne chwile ze swoją drugą połówką w miejscach publicznych?"
+  },
+  {
+   "id": "mp-t-421",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej pikantna rzecz, jaką zrobiłeś/aś, żeby zwrócić czyjąś uwagę?"
+  },
+  {
+   "id": "mp-t-423",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz intymne pieszczoty?"
+  },
+  {
+   "id": "mp-t-424",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu byłeś/aś topless albo nago?"
+  },
+  {
+   "id": "mp-t-425",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś obcym, kogo widziałeś/aś tylko przez chwilę?"
+  },
+  {
+   "id": "mp-t-426",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz bawić się w różne rodzaje odgrywania ról?"
+  },
+  {
+   "id": "mp-t-427",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najseksowniejsza rzecz, jaką ktoś dla ciebie zrobił?"
+  },
+  {
+   "id": "mp-t-428",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś sama rozmowa?"
+  },
+  {
+   "id": "mp-t-429",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz intymne chwile, które rozkręcają się powoli?"
+  },
+  {
+   "id": "mp-t-430",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką wysłałeś/aś w wiadomości?"
+  },
+  {
+   "id": "mp-t-431",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś z pracy?"
+  },
+  {
+   "id": "mp-t-433",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka była twoja najbardziej rozbudowana fantazja seksualna?"
+  },
+  {
+   "id": "mp-t-434",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś czyjś talent albo umiejętność?"
+  },
+  {
+   "id": "mp-t-435",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz razem ze swoją drugą połówką odkrywać swoje ciała?"
+  },
+  {
+   "id": "mp-t-436",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby zaimponować swojemu crushowi?"
+  },
+  {
+   "id": "mp-t-437",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o zakazanym pocałunku?"
+  },
+  {
+   "id": "mp-t-438",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz erotycznie drażnić swoją drugą połówkę?"
+  },
+  {
+   "id": "mp-t-439",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najbardziej ryzykownym miejscu ktoś cię intymnie dotykał?"
+  },
+  {
+   "id": "mp-t-440",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś jakiś przejaw sztuki?"
+  },
+  {
+   "id": "mp-t-441",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz komplementy na temat twojej kreatywności w łóżku?"
+  },
+  {
+   "id": "mp-t-442",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką ktoś zrobił, żeby cię zdobyć?"
+  },
+  {
+   "id": "mp-t-443",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z rodzeństwem przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "mp-t-444",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz eksperymentować z nowymi doznaniami w łóżku?"
+  },
+  {
+   "id": "mp-t-445",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej intymny gest, jaki ktoś ci okazał?"
+  },
+  {
+   "id": "mp-t-447",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz dzielić się swoimi fantazjami seksualnymi ze swoją drugą połówką?"
+  },
+  {
+   "id": "mp-t-448",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-449",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągała cię kiedyś zakazana miłość?"
+  },
+  {
+   "id": "mp-t-450",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś obrzuca cię sprośnymi słówkami podczas seksu?"
+  },
+  {
+   "id": "mp-t-451",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki był najseksowniejszy komplement, jaki usłyszałeś/aś?"
+  },
+  {
+   "id": "mp-t-452",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o zakazanym romansie?"
+  },
+  {
+   "id": "mp-t-453",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz próbować nowych sposobów, żeby sprawić przyjemność swojej drugiej połówce?"
+  },
+  {
+   "id": "mp-t-454",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej pikantna rzecz, jaką zrobiłeś/aś, żeby wpaść komuś w oko?"
+  },
+  {
+   "id": "mp-t-455",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podnieciła cię kiedyś intensywna sytuacja?"
+  },
+  {
+   "id": "mp-t-456",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz być blisko ze swoją drugą połówką w miejscach publicznych?"
+  },
+  {
+   "id": "mp-t-457",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś z ciekawości?"
+  },
+  {
+   "id": "mp-t-458",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś tylko po to, żeby zobaczyć, jak to jest?"
+  },
+  {
+   "id": "mp-t-459",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz eksperymentować z różnymi scenariuszami odgrywania ról?"
+  },
+  {
+   "id": "mp-t-460",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej zmysłowa rzecz, jaką dla kogoś zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-462",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz próbować nowych pozycji podczas seksu?"
+  },
+  {
+   "id": "mp-t-463",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś na imprezie?"
+  },
+  {
+   "id": "mp-t-464",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś ktoś, z kim nie powinieneś/powinnaś być?"
+  },
+  {
+   "id": "mp-t-465",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz, kiedy ktoś całuje cię po całym ciele?"
+  },
+  {
+   "id": "mp-t-466",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jakie było twoje najbardziej intymne przeżycie w podróży?"
+  },
+  {
+   "id": "mp-t-467",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś, kto czuł do ciebie to samo przyciąganie?"
+  },
+  {
+   "id": "mp-t-468",
+   "l": "spicy",
+   "k": "t",
+   "x": "Wolisz w łóżku dominować czy być zdominowany/a?"
+  },
+  {
+   "id": "mp-t-469",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś na randce?"
+  },
+  {
+   "id": "mp-t-470",
+   "l": "flirty",
+   "k": "t",
+   "x": "Pociągał cię kiedyś ktoś, kiedy byłeś/aś w związku?"
+  },
+  {
+   "id": "mp-t-471",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz używać jedzenia albo innych gadżetów podczas seksu?"
+  },
+  {
+   "id": "mp-t-472",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był najbardziej zmysłowy komplement, jaki komuś powiedziałeś/aś?"
+  },
+  {
+   "id": "mp-t-473",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecało cię kiedyś zakazane przyciąganie?"
+  },
+  {
+   "id": "mp-t-474",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz namiętnie się z kimś całować w miejscu publicznym?"
+  },
+  {
+   "id": "mp-t-475",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej erotyczna rzecz, jaką dla kogoś zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-476",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś z innej kultury?"
+  },
+  {
+   "id": "mp-t-477",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz zbliżenia w innych miejscach niż sypialnia?"
+  },
+  {
+   "id": "mp-t-478",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby zaspokoić ciekawość?"
+  },
+  {
+   "id": "mp-t-479",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś sam czyjś dotyk?"
+  },
+  {
+   "id": "mp-t-480",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lubisz próbować nowych rzeczy w łóżku, żeby było ekscytująco?"
+  },
+  {
+   "id": "mp-t-481",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej intymna rzecz, jaką zrobiłeś/aś bez seksu?"
+  },
+  {
+   "id": "mp-t-482",
+   "l": "flirty",
+   "k": "t",
+   "x": "Przespałeś/aś się kiedyś z kimś pod wpływem chwili?"
+  },
+  {
+   "id": "mp-t-484",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś, żeby kogoś podniecić?"
+  },
+  {
+   "id": "mp-t-485",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś czyjś styl?"
+  },
+  {
+   "id": "mp-t-486",
+   "l": "flirty",
+   "k": "t",
+   "x": "Lubisz próbować nowych sposobów, żeby sprawić sobie przyjemność?"
+  },
+  {
+   "id": "mp-t-487",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka jest najbardziej zmysłowa rzecz, jaką zrobiłeś/aś z partnerem lub partnerką?"
+  },
+  {
+   "id": "mp-t-488",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś, kto ma władzę?"
+  },
+  {
+   "id": "mp-t-489",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz próbować nowych technik gry wstępnej?"
+  },
+  {
+   "id": "mp-t-490",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką zrobiłeś/aś z seksualnej ciekawości?"
+  },
+  {
+   "id": "mp-t-491",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecił cię kiedyś artystyczny wyraz emocji?"
+  },
+  {
+   "id": "mp-t-492",
+   "l": "extreme",
+   "k": "t",
+   "e": 1,
+   "x": "Lubisz eksperymentować z nowymi zabawkami albo gadżetami erotycznymi?"
+  },
+  {
+   "id": "mp-t-493",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, jaką z kimś zrobiłeś/aś?"
+  },
+  {
+   "id": "mp-t-494",
+   "l": "spicy",
+   "k": "t",
+   "x": "Fantazjowałeś/aś kiedyś o kimś, kogo nie powinieneś/powinnaś pragnąć?"
+  },
+  {
+   "id": "mp-t-495",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz odkrywać fantazje swojej drugiej połówki podczas seksu?"
+  },
+  {
+   "id": "mp-t-496",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej pikantna rzecz, jaką zrobiłeś/aś, żeby rozkręcić zbliżenie?"
+  },
+  {
+   "id": "mp-t-497",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podniecała cię kiedyś cecha wyglądu, która normalnie ci się nie podoba?"
+  },
+  {
+   "id": "mp-t-498",
+   "l": "extreme",
+   "k": "t",
+   "x": "Lubisz budować napięcie seksualne przez SMS-y albo rozmowy telefoniczne?"
+  },
+  {
+   "id": "mp-t-499",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jaki najodważniejszy sposób podszedłeś/podeszłaś do kogoś, kto ci się podobał?"
+  },
+  {
+   "id": "mp-t-500",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zbliżyłeś/aś się kiedyś z kimś w sposób, który zaskoczył was oboje?"
+  },
+  {
+   "id": "mp-d-001",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij sprośnego SMS-a. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-002",
+   "l": "spicy",
+   "k": "d",
+   "x": "Jutro nie zakładaj bielizny."
+  },
+  {
+   "id": "mp-d-003",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz lap dance. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-004",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zrób sobie nagie zdjęcie."
+  },
+  {
+   "id": "mp-d-005",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zdradź swoją fantazję seksualną. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-006",
+   "l": "spicy",
+   "k": "d",
+   "x": "Obejrzyjcie razem film erotyczny."
+  },
+  {
+   "id": "mp-d-007",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób striptiz. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-008",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} całujecie się namiętnie przez pięć minut bez przerwy."
+  },
+  {
+   "id": "mp-d-009",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbujcie dziś w nocy nową pozycję."
+  },
+  {
+   "id": "mp-d-010",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij zmysłową wiadomość głosową. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-011",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie kostek lodu podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-012",
+   "l": "spicy",
+   "k": "d",
+   "x": "Szepnij coś sprośnego do ucha. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-013",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy i podrażnij się trochę. Z kim? {partner}."
+  },
+  {
+   "id": "mp-d-014",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zmysłowy masaż. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-015",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} próbujecie odgrywania ról."
+  },
+  {
+   "id": "mp-d-016",
+   "l": "flirty",
+   "k": "d",
+   "x": "Załóż pod ubranie coś bardzo odsłaniającego."
+  },
+  {
+   "id": "mp-d-017",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Opowiedz o swojej żenującej wpadce w łóżku."
+  },
+  {
+   "id": "mp-d-018",
+   "l": "flirty",
+   "k": "d",
+   "x": "Błyśnij nagim ciałem. Przed kim? {partner}."
+  },
+  {
+   "id": "mp-d-019",
+   "l": "flirty",
+   "k": "d",
+   "x": "Szybki numerek w nietypowym miejscu."
+  },
+  {
+   "id": "mp-d-020",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie jedzenia podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-021",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź następną godzinę bez ubrań."
+  },
+  {
+   "id": "mp-d-022",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Seks oralny. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-023",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz sprośny liścik i wsuń go do kieszeni. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-024",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} próbujecie sextingu."
+  },
+  {
+   "id": "mp-d-025",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij pikantne zdjęcie. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-026",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż seksowny kostium. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-027",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbuj nowy fetysz albo perwersyjną zabawę."
+  },
+  {
+   "id": "mp-d-028",
+   "l": "spicy",
+   "k": "d",
+   "x": "Weźcie razem prysznic."
+  },
+  {
+   "id": "mp-d-029",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks w innym pokoju niż zwykle."
+  },
+  {
+   "id": "mp-d-030",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyj zabawki erotycznej. Na kim? {partner}."
+  },
+  {
+   "id": "mp-d-031",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Świntusz podczas seksu. Do kogo? {partner}."
+  },
+  {
+   "id": "mp-d-032",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie niegrzeczny scenariusz."
+  },
+  {
+   "id": "mp-d-033",
+   "l": "spicy",
+   "k": "d",
+   "x": "Namiętny pocałunek. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-034",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} cię zwiąże."
+  },
+  {
+   "id": "mp-d-035",
+   "l": "spicy",
+   "k": "d",
+   "x": "Rozbierz się do samej bielizny."
+  },
+  {
+   "id": "mp-d-036",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbujcie wspólnej masturbacji."
+  },
+  {
+   "id": "mp-d-037",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zagrajcie w rozbieranego pokera."
+  },
+  {
+   "id": "mp-d-038",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zabawcie się temperaturą: lód albo gorący wosk."
+  },
+  {
+   "id": "mp-d-039",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz sprośne opowiadanie. Bohater: {partner}."
+  },
+  {
+   "id": "mp-d-040",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wyszeptaj swoje fantazje seksualne. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-041",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie noc bez dotykania się."
+  },
+  {
+   "id": "mp-d-042",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spróbujcie scenariusza dominacji i uległości."
+  },
+  {
+   "id": "mp-d-043",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowną wiadomość, będąc w miejscu publicznym. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-044",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób śniadanie do łóżka, mając na sobie tylko fartuch. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-045",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz uwodzicielsko. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-046",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie smakowego lubrykantu podczas seksu."
+  },
+  {
+   "id": "mp-d-047",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks przy zapalonym świetle."
+  },
+  {
+   "id": "mp-d-048",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wplećcie w grę wstępną wzajemne pieszczoty dłońmi."
+  },
+  {
+   "id": "mp-d-049",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj każdą część ciała. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-050",
+   "l": "spicy",
+   "k": "d",
+   "x": "Podziel się erotyczną książką albo opowiadaniem. Z kim? {partner}."
+  },
+  {
+   "id": "mp-d-051",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} wybierze ci strój."
+  },
+  {
+   "id": "mp-d-052",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zrób sobie nagie selfie."
+  },
+  {
+   "id": "mp-d-053",
+   "l": "spicy",
+   "k": "d",
+   "x": "Szepnij coś sprośnego w miejscu publicznym. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-054",
+   "l": "flirty",
+   "k": "d",
+   "x": "Odegrajcie scenę z romansu."
+  },
+  {
+   "id": "mp-d-055",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbuj pozycję, której nigdy wcześniej nie próbowałeś/aś."
+  },
+  {
+   "id": "mp-d-056",
+   "l": "spicy",
+   "k": "d",
+   "x": "Uwodzicielsko ssij palce. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-057",
+   "l": "flirty",
+   "k": "d",
+   "x": "Chodź cały dzień bez bielizny."
+  },
+  {
+   "id": "mp-d-058",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zaplanuj seksowną randkę-niespodziankę."
+  },
+  {
+   "id": "mp-d-059",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całujcie się przez pełne pięć minut bez przerwy."
+  },
+  {
+   "id": "mp-d-060",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij ciało piórkiem. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-061",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie w prawdę czy wyzwanie w wersji erotycznej."
+  },
+  {
+   "id": "mp-d-062",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy i poprowadź przez erotyczne doznania. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-063",
+   "l": "flirty",
+   "k": "d",
+   "x": "Possij płatek ucha. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-064",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spraw, żeby {partner} jęczał(a) twoje imię."
+  },
+  {
+   "id": "mp-d-065",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zwiąż ręce za plecami i drażnij. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-066",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} patrzy, jak sam/a sobie dogadzasz."
+  },
+  {
+   "id": "mp-d-067",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz szminką sprośną wiadomość na lustrze. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-068",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj namiętnie, jakby to był ostatni raz. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-069",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowny filmik. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-070",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Seks pod prysznicem."
+  },
+  {
+   "id": "mp-d-071",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób powolny striptiz. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-072",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz lap dance do ulubionej piosenki tej osoby. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-073",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj swoje najbardziej intymne pragnienia. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-074",
+   "l": "flirty",
+   "k": "d",
+   "x": "Pieść wewnętrzną stronę ud. Czyich? {partner}."
+  },
+  {
+   "id": "mp-d-075",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} przejmie kontrolę na całą noc."
+  },
+  {
+   "id": "mp-d-076",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz erotyczny taniec. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-077",
+   "l": "spicy",
+   "k": "d",
+   "x": "Delikatnie całuj szyję. Czyją? {partner}."
+  },
+  {
+   "id": "mp-d-078",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbujcie seksu przed lustrem."
+  },
+  {
+   "id": "mp-d-079",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Głośno jęcz podczas seksu, żeby podniecić. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-080",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie intymną scenę z filmu."
+  },
+  {
+   "id": "mp-d-081",
+   "l": "flirty",
+   "k": "d",
+   "x": "Skub zębami ucho. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-082",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz zmysłowo, mając na sobie tylko bieliznę."
+  },
+  {
+   "id": "mp-d-083",
+   "l": "flirty",
+   "k": "d",
+   "x": "Udawajcie nieznajomych, którzy spotykają się pierwszy raz."
+  },
+  {
+   "id": "mp-d-084",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zagrajcie w seksowną wersję chowanego."
+  },
+  {
+   "id": "mp-d-085",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz erotyczny wiersz. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-086",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj seksowne komplementy. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-087",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zwiąż ręce jedwabną apaszką. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-088",
+   "l": "flirty",
+   "k": "d",
+   "x": "Powiedz komplement o każdej części ciała. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-089",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wymyśl seksowne przezwisko. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-090",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Kreśl językiem litery na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-091",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wypróbuj w sypialni coś, czego nigdy wcześniej nie robiłeś/aś."
+  },
+  {
+   "id": "mp-d-092",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij sprośnego SMS-a, kiedy ta osoba jest w pracy. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-093",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Niech {partner} powoli cię rozbierze."
+  },
+  {
+   "id": "mp-d-094",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie bitej śmietany podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-095",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks przed otwartym oknem."
+  },
+  {
+   "id": "mp-d-096",
+   "l": "flirty",
+   "k": "d",
+   "x": "Doprowadź do orgazmu tylko ustami. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-097",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowne zdjęcie, kiedy ta osoba jest daleko. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-098",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zorganizuj pokaz mody w bieliźnie. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-099",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj od palców stóp aż do ust. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-100",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zróbcie w domu dzień „ubranie opcjonalne”."
+  },
+  {
+   "id": "mp-d-101",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Patrzcie na siebie w lustrze podczas seksu."
+  },
+  {
+   "id": "mp-d-102",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Poszukajcie i wybierzcie razem nową zabawkę erotyczną."
+  },
+  {
+   "id": "mp-d-103",
+   "l": "spicy",
+   "k": "d",
+   "x": "Nagraj zmysłową wiadomość głosową. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-104",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie nago w Twistera."
+  },
+  {
+   "id": "mp-d-105",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} pomaluje twoje ciało."
+  },
+  {
+   "id": "mp-d-106",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż opaskę na oczy i niech {partner} robi, co tylko chce."
+  },
+  {
+   "id": "mp-d-107",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj całe ciało osoby z zawiązanymi oczami. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-108",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} cię nagrywa, kiedy sam/a sobie dogadzasz."
+  },
+  {
+   "id": "mp-d-109",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz erotyczny list miłosny. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-110",
+   "l": "spicy",
+   "k": "d",
+   "x": "Stwórzcie zmysłową playlistę i posłuchajcie jej razem."
+  },
+  {
+   "id": "mp-d-111",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij dwuznaczną wiadomość z samych emoji."
+  },
+  {
+   "id": "mp-d-112",
+   "l": "flirty",
+   "k": "d",
+   "x": "Usiądź na kolanach, nie dotykając tej osoby. Na czyich? {partner}."
+  },
+  {
+   "id": "mp-d-113",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spróbujcie odegrać scenariusz nauczyciel–uczeń."
+  },
+  {
+   "id": "mp-d-114",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób listę rzeczy, których chcesz spróbować w łóżku, i omów ją. Z kim? {partner}."
+  },
+  {
+   "id": "mp-d-115",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy apaszką i przejmij kontrolę. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-116",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj brzuch. Czyj? {partner}."
+  },
+  {
+   "id": "mp-d-117",
+   "l": "spicy",
+   "k": "d",
+   "x": "Świntusz w obcym języku."
+  },
+  {
+   "id": "mp-d-118",
+   "l": "flirty",
+   "k": "d",
+   "x": "Obściskujcie się w samochodzie."
+  },
+  {
+   "id": "mp-d-119",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj ciało bez używania rąk. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-120",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Doprowadź do orgazmu bez seksu. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-121",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zatańcz nago do swojej ulubionej piosenki."
+  },
+  {
+   "id": "mp-d-122",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zróbcie nagą bitwę na poduszki."
+  },
+  {
+   "id": "mp-d-123",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Rozbierajcie się nawzajem na zmianę, po jednej rzeczy."
+  },
+  {
+   "id": "mp-d-124",
+   "l": "spicy",
+   "k": "d",
+   "x": "Poeksperymentujcie z lekkimi klapsami."
+  },
+  {
+   "id": "mp-d-125",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zróbcie rundkę jogi nago."
+  },
+  {
+   "id": "mp-d-126",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} usiądzie ci na twarzy."
+  },
+  {
+   "id": "mp-d-127",
+   "l": "flirty",
+   "k": "d",
+   "x": "Dotykaj się, a {partner} niech patrzy."
+  },
+  {
+   "id": "mp-d-128",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbujcie pozycji 69."
+  },
+  {
+   "id": "mp-d-129",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spisz swoje fantazje seksualne i pokaż je. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-130",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przez następną godzinę porozumiewajcie się tylko zmysłowym dotykiem."
+  },
+  {
+   "id": "mp-d-131",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie miodu albo syropu podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-132",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj stopy. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-133",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} odgrywacie twoją ulubioną fantazję."
+  },
+  {
+   "id": "mp-d-134",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks w kuchni."
+  },
+  {
+   "id": "mp-d-135",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnijcie się nawzajem piórkiem."
+  },
+  {
+   "id": "mp-d-136",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Szeptem wydawaj erotyczne polecenia. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-137",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wypróbuj nową technikę masażu erotycznego."
+  },
+  {
+   "id": "mp-d-138",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy i zaskocz nowym doznaniem. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-140",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na odkrywaniu swoich ciał."
+  },
+  {
+   "id": "mp-d-141",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksownego SMS-a, kiedy jesteście w tym samym pokoju. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-143",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przygotuj zmysłowe śniadanie i zjedzcie je w łóżku. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-144",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotny filmik. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-145",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie scenariusz, w którym jesteście nieznajomymi i spotykacie się pierwszy raz."
+  },
+  {
+   "id": "mp-d-146",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj z lodem w ustach. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-147",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} wybierze ci strój na wieczór."
+  },
+  {
+   "id": "mp-d-148",
+   "l": "spicy",
+   "k": "d",
+   "x": "Namiętnie pocałuj i powiedz, co chcesz z tą osobą zrobić. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-149",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie noc na całowaniu i dotykaniu, ale bez pójścia na całość."
+  },
+  {
+   "id": "mp-d-150",
+   "l": "flirty",
+   "k": "d",
+   "x": "Doprowadź do orgazmu samymi palcami. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-151",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie role swoich ulubionych postaci z seriali."
+  },
+  {
+   "id": "mp-d-152",
+   "l": "spicy",
+   "k": "d",
+   "x": "Szeptem mów sprośne rzeczy do ucha w miejscu publicznym. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-153",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy jedwabną apaszką. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-154",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie w prawdę czy wyzwanie w wersji erotycznej."
+  },
+  {
+   "id": "mp-d-155",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij, aż ta osoba zacznie błagać o więcej. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-156",
+   "l": "flirty",
+   "k": "d",
+   "x": "Przez następną godzinę dotykajcie się wyłącznie ustami."
+  },
+  {
+   "id": "mp-d-157",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} całujecie się namiętnie przez dziesięć minut."
+  },
+  {
+   "id": "mp-d-158",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie erotyczną scenę z filmu."
+  },
+  {
+   "id": "mp-d-187",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks na świeżym powietrzu."
+  },
+  {
+   "id": "mp-d-188",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zagrajcie w rozbieranego pokera."
+  },
+  {
+   "id": "mp-d-189",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} ogoli ci jakąś część ciała."
+  },
+  {
+   "id": "mp-d-190",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Ty i {partner} tańczycie nago."
+  },
+  {
+   "id": "mp-d-191",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zlizuj bitą śmietanę z ciała. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-192",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbujcie seksu w każdym pokoju w domu."
+  },
+  {
+   "id": "mp-d-193",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie rundę prawdy czy wyzwania tylko z pytaniami o seks."
+  },
+  {
+   "id": "mp-d-194",
+   "l": "spicy",
+   "k": "d",
+   "x": "Rób playback do seksownej piosenki, robiąc przy tym striptiz."
+  },
+  {
+   "id": "mp-d-195",
+   "l": "spicy",
+   "k": "d",
+   "x": "Nagraj, jak jęczysz imię. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-196",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Pokaż swoją ulubioną scenę seksu z filmu. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-197",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks na stojąco."
+  },
+  {
+   "id": "mp-d-198",
+   "l": "spicy",
+   "k": "d",
+   "x": "Masaż karku, który zmienia się w coś zmysłowego. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-199",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie listę fantazji do wspólnego spełnienia."
+  },
+  {
+   "id": "mp-d-200",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż opaskę na oczy i niech {partner} dotyka cię, gdzie tylko chce."
+  },
+  {
+   "id": "mp-d-202",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj różne części ciała bez używania rąk. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-203",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie scenę z powieści erotycznej."
+  },
+  {
+   "id": "mp-d-204",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} przejmie kontrolę na całą noc."
+  },
+  {
+   "id": "mp-d-205",
+   "l": "flirty",
+   "k": "d",
+   "x": "Opowiedz swoje najseksowniejsze marzenie na jawie. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-206",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spisz trzy swoje fantazje seksualne i pokaż je. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-207",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotną wiadomość głosową. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-208",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób taniec ze striptizem. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-209",
+   "l": "spicy",
+   "k": "d",
+   "x": "Chodź po domu w samej bieliźnie."
+  },
+  {
+   "id": "mp-d-210",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wciel się w postać z filmu i odegraj scenę."
+  },
+  {
+   "id": "mp-d-211",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie kajdanek podczas seksu."
+  },
+  {
+   "id": "mp-d-212",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj od stóp do głów. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-213",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowną wiadomość, kiedy ta osoba jest w pracy. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-215",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spędź cały dzień nago w domu."
+  },
+  {
+   "id": "mp-d-216",
+   "l": "flirty",
+   "k": "d",
+   "x": "Całujcie się namiętnie, jakby to był wasz pierwszy raz."
+  },
+  {
+   "id": "mp-d-217",
+   "l": "spicy",
+   "k": "d",
+   "x": "Łaskocz i drażnij ciało piórkiem. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-219",
+   "l": "flirty",
+   "k": "d",
+   "x": "Doprowadź do orgazmu bez używania rąk. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-220",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wyślij nagie selfie, kiedy ta osoba jest daleko. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-221",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spędźcie wieczór skuci ze sobą kajdankami."
+  },
+  {
+   "id": "mp-d-222",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie wibratora podczas seksu."
+  },
+  {
+   "id": "mp-d-223",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zagrajcie w „Szymon mówi” z intymnymi poleceniami."
+  },
+  {
+   "id": "mp-d-224",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Ty i {partner} masturbujecie się nawzajem."
+  },
+  {
+   "id": "mp-d-225",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wykąp się nago."
+  },
+  {
+   "id": "mp-d-226",
+   "l": "flirty",
+   "k": "d",
+   "x": "Gorące obściskiwanie w samochodzie."
+  },
+  {
+   "id": "mp-d-227",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wplećcie erotyczne zabawki w grę wstępną."
+  },
+  {
+   "id": "mp-d-229",
+   "l": "spicy",
+   "k": "d",
+   "x": "Intymny masaż całego ciała. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-231",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie seksowne podchody po całym domu."
+  },
+  {
+   "id": "mp-d-232",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj swoje najbardziej intymne fantazje. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-233",
+   "l": "spicy",
+   "k": "d",
+   "x": "Nakręćcie razem niegrzeczny filmik."
+  },
+  {
+   "id": "mp-d-234",
+   "l": "spicy",
+   "k": "d",
+   "x": "Użyj bitej śmietany w nieoczekiwany sposób na ciele. Czyim? {partner}."
+  },
+  {
+   "id": "mp-d-235",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór, udając nieznajomych w barze."
+  },
+  {
+   "id": "mp-d-236",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spróbujcie odgrywania ról w scenariuszu, którego jeszcze nie znacie."
+  },
+  {
+   "id": "mp-d-237",
+   "l": "flirty",
+   "k": "d",
+   "x": "Patrzcie sobie w oczy, całując się namiętnie."
+  },
+  {
+   "id": "mp-d-238",
+   "l": "flirty",
+   "k": "d",
+   "x": "Odtwórzcie swoją ulubioną romantyczną scenę z filmu."
+  },
+  {
+   "id": "mp-d-239",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} cię zwiąże i drażni."
+  },
+  {
+   "id": "mp-d-240",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotny filmik. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-241",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spisz trzy sprośne sekrety i zdradź je. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-242",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób powolny, zmysłowy striptiz. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-244",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zwiąż ręce za plecami jedwabną apaszką. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-245",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij ustami, aż ta osoba nie będzie mogła wytrzymać. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-246",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zmysłowy masaż z pachnącymi olejkami. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-247",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędź dzień bez bielizny."
+  },
+  {
+   "id": "mp-d-248",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wplećcie nową zabawkę w grę wstępną."
+  },
+  {
+   "id": "mp-d-249",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyszeptaj swoje najbardziej niegrzeczne myśli. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-250",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Opowiedz swoje ulubione wspomnienie z łóżka. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-251",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Kreśl językiem wzory na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-252",
+   "l": "spicy",
+   "k": "d",
+   "x": "Weź prysznic ze swoją drugą połówką i zrób z tego zmysłowe przeżycie."
+  },
+  {
+   "id": "mp-d-253",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędź noc w samej bieliźnie."
+  },
+  {
+   "id": "mp-d-255",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż ulubioną bieliznę tej osoby. Czyją? {partner}."
+  },
+  {
+   "id": "mp-d-256",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy i zaskocz różnymi doznaniami. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-257",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zrób zdjęcie swojej ulubionej części ciała i wyślij je. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-258",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na odkrywaniu swoich ciał."
+  },
+  {
+   "id": "mp-d-259",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbuj świntuszyć podczas seksu. Do kogo? {partner}."
+  },
+  {
+   "id": "mp-d-260",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowną wiadomość wideo. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-261",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kochajcie się co godzinę w innym pokoju."
+  },
+  {
+   "id": "mp-d-262",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie bitej śmietany i sosu czekoladowego podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-263",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotną wiadomość głosową. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-265",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź dzień bez niczego pod ubraniem."
+  },
+  {
+   "id": "mp-d-266",
+   "l": "flirty",
+   "k": "d",
+   "x": "Obściskujcie się przy ścianie."
+  },
+  {
+   "id": "mp-d-267",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Rozbierzcie się nawzajem powoli."
+  },
+  {
+   "id": "mp-d-268",
+   "l": "spicy",
+   "k": "d",
+   "x": "Puść swoją ulubioną seksowną piosenkę i posłuchajcie jej razem."
+  },
+  {
+   "id": "mp-d-270",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż opaskę na oczy i niech {partner} cię zaskoczy."
+  },
+  {
+   "id": "mp-d-274",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij, aż ta osoba nie będzie mogła wytrzymać. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-276",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} zaskoczy cię różnymi doznaniami."
+  },
+  {
+   "id": "mp-d-280",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Narysuj językiem serce na ciele. Czyim? {partner}."
+  },
+  {
+   "id": "mp-d-282",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź godzinę na odkrywaniu ciała. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-283",
+   "l": "spicy",
+   "k": "d",
+   "x": "Opowiedz swój ulubiony seksowny sen."
+  },
+  {
+   "id": "mp-d-284",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zrób listę rzeczy, których chcesz spróbować w sypialni."
+  },
+  {
+   "id": "mp-d-285",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Niech {partner} przykuje cię kajdankami do łóżka."
+  },
+  {
+   "id": "mp-d-286",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędź dzień bez bielizny."
+  },
+  {
+   "id": "mp-d-287",
+   "l": "spicy",
+   "k": "d",
+   "x": "Róbcie sobie na zmianę zmysłowe masaże."
+  },
+  {
+   "id": "mp-d-288",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj każdy centymetr ciała. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-290",
+   "l": "flirty",
+   "k": "d",
+   "x": "Całujcie się namiętnie przez pełne pięć minut."
+  },
+  {
+   "id": "mp-d-291",
+   "l": "flirty",
+   "k": "d",
+   "x": "Sprawiaj przyjemność ustami. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-293",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbujcie w sypialni nową zabawkę."
+  },
+  {
+   "id": "mp-d-294",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Odegraj swoją ulubioną fantazję seksualną."
+  },
+  {
+   "id": "mp-d-295",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks w nietypowym miejscu."
+  },
+  {
+   "id": "mp-d-296",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zrób nagie selfie. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-297",
+   "l": "spicy",
+   "k": "d",
+   "x": "Świntusz do ucha w miejscu publicznym. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-298",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Opowiedz swoje ulubione wspomnienie z łóżka."
+  },
+  {
+   "id": "mp-d-299",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij i łaskocz ciało piórkiem. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-301",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spędźcie noc skuci razem kajdankami."
+  },
+  {
+   "id": "mp-d-302",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotnego SMS-a. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-303",
+   "l": "flirty",
+   "k": "d",
+   "x": "Całujcie się namiętnie przy ścianie."
+  },
+  {
+   "id": "mp-d-304",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie bitej śmietany i sosu czekoladowego podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-305",
+   "l": "flirty",
+   "k": "d",
+   "x": "Opowiedz swój najbardziej niegrzeczny sen. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-306",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj od stóp do głów."
+  },
+  {
+   "id": "mp-d-307",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbujcie razem nową pozycję."
+  },
+  {
+   "id": "mp-d-309",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} odgrywacie seksowny scenariusz."
+  },
+  {
+   "id": "mp-d-310",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks w nowym miejscu."
+  },
+  {
+   "id": "mp-d-312",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj swoje najbardziej intymne pragnienia."
+  },
+  {
+   "id": "mp-d-316",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij sprośnego SMS-a, kiedy ta osoba jest w pracy. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-318",
+   "l": "spicy",
+   "k": "d",
+   "x": "Masaż karku. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-320",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zdradź intymną fantazję."
+  },
+  {
+   "id": "mp-d-325",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowne zdjęcie. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-326",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz lap dance. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-327",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zaskocz śniadaniem do łóżka, mając na sobie tylko bieliznę. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-328",
+   "l": "flirty",
+   "k": "d",
+   "x": "Całujcie się namiętnie przez dziesięć minut."
+  },
+  {
+   "id": "mp-d-329",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spisz trzy swoje fantazje seksualne."
+  },
+  {
+   "id": "mp-d-331",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie seksowną sesję zdjęciową."
+  },
+  {
+   "id": "mp-d-332",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie po swojemu intymną scenę z filmu."
+  },
+  {
+   "id": "mp-d-333",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zdradź sprośny sekret. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-335",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kochajcie się przed lustrem."
+  },
+  {
+   "id": "mp-d-337",
+   "l": "spicy",
+   "k": "d",
+   "x": "Weź prysznic ze swoją drugą połówką i zrób z tego coś zmysłowego."
+  },
+  {
+   "id": "mp-d-338",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie role swoich ulubionych postaci."
+  },
+  {
+   "id": "mp-d-340",
+   "l": "spicy",
+   "k": "d",
+   "x": "Obsyp pocałunkami całe ciało. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-341",
+   "l": "flirty",
+   "k": "d",
+   "x": "Opowiedz swoje najseksowniejsze marzenie na jawie."
+  },
+  {
+   "id": "mp-d-343",
+   "l": "spicy",
+   "k": "d",
+   "x": "Delikatnie pocałuj brzuch. Czyj? {partner}."
+  },
+  {
+   "id": "mp-d-345",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zachłannym językiem kreśl wzory na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-346",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij kostkami lodu. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-348",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zatańcz erotyczny taniec, rozbierając się przy tym."
+  },
+  {
+   "id": "mp-d-349",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odegrajcie zakazany scenariusz."
+  },
+  {
+   "id": "mp-d-350",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wypróbujcie w sypialni coś nowego."
+  },
+  {
+   "id": "mp-d-351",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij intymny filmik. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-352",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż odsłaniającą bieliznę. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-353",
+   "l": "flirty",
+   "k": "d",
+   "x": "Przez godzinę porozumiewajcie się wyłącznie dotykiem."
+  },
+  {
+   "id": "mp-d-354",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wprowadźcie do swojego życia seksualnego nową zabawkę."
+  },
+  {
+   "id": "mp-d-355",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż opaskę na oczy i niech {partner} cię drażni."
+  },
+  {
+   "id": "mp-d-357",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zadzwoń z niegrzeczną rozmową. Do kogo? {partner}."
+  },
+  {
+   "id": "mp-d-358",
+   "l": "flirty",
+   "k": "d",
+   "x": "Pozwól, żeby {partner} kontrolował(a) twoją przyjemność."
+  },
+  {
+   "id": "mp-d-359",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kuś, aż ta osoba nie będzie mogła się oprzeć. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-360",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz zmysłowy wiersz. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-361",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wymieńcie się erotycznymi opowiadaniami."
+  },
+  {
+   "id": "mp-d-362",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie bitej śmietany i zlizujcie ją z siebie nawzajem."
+  },
+  {
+   "id": "mp-d-363",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Całujcie się, ale bez przechodzenia do seksu."
+  },
+  {
+   "id": "mp-d-364",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zagrajcie w zmysłową wersję chowanego."
+  },
+  {
+   "id": "mp-d-365",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotne zdjęcie w wiadomości. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-366",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź dzień bez niczego pod ubraniem."
+  },
+  {
+   "id": "mp-d-367",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wprowadźcie odgrywanie ról do swojego życia seksualnego."
+  },
+  {
+   "id": "mp-d-369",
+   "l": "spicy",
+   "k": "d",
+   "x": "Namiętny pocałunek z ulubionym smakiem pomadki tej osoby. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-370",
+   "l": "spicy",
+   "k": "d",
+   "x": "Odtwórzcie swoją ulubioną intymną scenę z filmu."
+  },
+  {
+   "id": "mp-d-371",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zatańcz prowokacyjnie. Przed kim? {partner}."
+  },
+  {
+   "id": "mp-d-372",
+   "l": "spicy",
+   "k": "d",
+   "x": "Szepnij coś sprośnego do ucha w miejscu publicznym. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-373",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Uprawiajcie seks w zakazanym miejscu."
+  },
+  {
+   "id": "mp-d-374",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zawiąż oczy apaszką i zrób niespodziankę. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-375",
+   "l": "spicy",
+   "k": "d",
+   "x": "Weźcie razem zmysłową kąpiel."
+  },
+  {
+   "id": "mp-d-376",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotną pocztówkę, kiedy ta osoba jest daleko. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-377",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób seksowny striptiz z krzesłem."
+  },
+  {
+   "id": "mp-d-378",
+   "l": "spicy",
+   "k": "d",
+   "x": "Uwodzicielski masaż ciepłymi olejkami. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "mp-d-381",
+   "l": "flirty",
+   "k": "d",
+   "x": "Dotykajcie się nawzajem podczas oglądania romantycznego filmu."
+  },
+  {
+   "id": "mp-d-382",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spróbujcie masturbować się na swoich oczach."
+  },
+  {
+   "id": "mp-d-383",
+   "l": "spicy",
+   "k": "d",
+   "x": "Załóż seksowną bieliznę i zrób niespodziankę. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-384",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} zwiąże cię jedwabnymi apaszkami."
+  },
+  {
+   "id": "mp-d-385",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wysmarujcie się nawzajem bitą śmietaną."
+  },
+  {
+   "id": "mp-d-386",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przeczytajcie erotyczne opowiadanie i odegrajcie je razem."
+  },
+  {
+   "id": "mp-d-387",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Seks oralny w nowy, ekscytujący sposób."
+  },
+  {
+   "id": "mp-d-388",
+   "l": "flirty",
+   "k": "d",
+   "x": "Obściskujcie się w ubraniach."
+  },
+  {
+   "id": "mp-d-389",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij prowokacyjnego SMS-a, kiedy ta osoba jest ze znajomymi. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-390",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie w prawdę czy wyzwanie wyłącznie z erotycznymi wyzwaniami."
+  },
+  {
+   "id": "mp-d-391",
+   "l": "spicy",
+   "k": "d",
+   "x": "Stwórzcie zmysłową listę marzeń i zacznijcie ją odhaczać."
+  },
+  {
+   "id": "mp-d-392",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie miodu podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-393",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wypróbujcie nową intymną pozycję."
+  },
+  {
+   "id": "mp-d-394",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz sprośną wiadomość i zostaw ją w portfelu albo torbie. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-395",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na próbowaniu razem nowych fetyszy."
+  },
+  {
+   "id": "mp-d-396",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Ty i {partner} tańczycie nago wolnego."
+  },
+  {
+   "id": "mp-d-397",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} całujecie się namiętnie przez pięć minut bez przerwy."
+  },
+  {
+   "id": "mp-d-398",
+   "l": "spicy",
+   "k": "d",
+   "x": "Opowiadajcie sobie sprośne historie, leżąc w łóżku."
+  },
+  {
+   "id": "mp-d-399",
+   "l": "spicy",
+   "k": "d",
+   "x": "Uwiedź gorącym spojrzeniem. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-400",
+   "l": "spicy",
+   "k": "d",
+   "x": "Prowadźcie intymną rozmowę w miejscu publicznym tak, żeby nikt się nie zorientował."
+  },
+  {
+   "id": "mp-d-401",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij lekkim dotykiem podczas oglądania telewizji. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-402",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie sobie nawzajem zmysłowy masaż nadgarstków."
+  },
+  {
+   "id": "mp-d-403",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wplećcie syrop czekoladowy w grę wstępną."
+  },
+  {
+   "id": "mp-d-404",
+   "l": "spicy",
+   "k": "d",
+   "x": "Uwodzicielsko całuj dłonie. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-405",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zwiążcie się nawzajem miękkimi linami."
+  },
+  {
+   "id": "mp-d-406",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zdradź swoją najbardziej intymną fantazję i spełnijcie ją."
+  },
+  {
+   "id": "mp-d-407",
+   "l": "flirty",
+   "k": "d",
+   "x": "Figlarnie łaskocz ciało piórkami. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-408",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Drażnijcie się nawzajem zabawkami erotycznymi na pilota."
+  },
+  {
+   "id": "mp-d-409",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij seksowny list miłosny. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-410",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj całe ciało bez używania rąk. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-411",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spróbujcie nowego scenariusza odgrywania ról."
+  },
+  {
+   "id": "mp-d-412",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie noc na delikatnym dotykaniu się bez pójścia na całość."
+  },
+  {
+   "id": "mp-d-413",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zagrajcie w „nigdy przenigdy” w wersji erotycznej."
+  },
+  {
+   "id": "mp-d-414",
+   "l": "spicy",
+   "k": "d",
+   "x": "Na zmianę obsypujcie sobie szyje zmysłowymi pocałunkami."
+  },
+  {
+   "id": "mp-d-415",
+   "l": "flirty",
+   "k": "d",
+   "x": "Pomalujcie sobie nawzajem ciała farbami do ciała."
+  },
+  {
+   "id": "mp-d-416",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotnego SMS-a, kiedy ta osoba jest w pracy. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-417",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańczcie razem do swojej ulubionej seksownej piosenki."
+  },
+  {
+   "id": "mp-d-418",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj osobę z zawiązanymi oczami. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-419",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wodź opuszkami palców po ciele. Czyim? {partner}."
+  },
+  {
+   "id": "mp-d-420",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Eksperymentujcie z różnymi temperaturami podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-421",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spiszcie swoje erotyczne fantazje i przeczytajcie je sobie nawzajem."
+  },
+  {
+   "id": "mp-d-422",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie intymny masaż rozgrzewającymi olejkami."
+  },
+  {
+   "id": "mp-d-423",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź wieczór na odkrywaniu stref erogennych. Czyich? {partner}."
+  },
+  {
+   "id": "mp-d-424",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zwiążcie sobie nawzajem ręce za plecami i drażnijcie się."
+  },
+  {
+   "id": "mp-d-426",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kreśl piórkiem wzory na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-427",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj uszy i szeptem zdradzaj niegrzeczne myśli. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-428",
+   "l": "spicy",
+   "k": "d",
+   "x": "Na zmianę zawiązujcie sobie oczy i rozkoszujcie się doznaniami."
+  },
+  {
+   "id": "mp-d-429",
+   "l": "spicy",
+   "k": "d",
+   "x": "Stwórzcie zmysłową playlistę i słuchajcie jej, dotykając się nawzajem."
+  },
+  {
+   "id": "mp-d-430",
+   "l": "spicy",
+   "k": "d",
+   "x": "Drażnij kostkami lodu wrażliwe miejsca. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-431",
+   "l": "flirty",
+   "k": "d",
+   "x": "Pobawcie się woskiem, żeby poczuć delikatne ciepło."
+  },
+  {
+   "id": "mp-d-432",
+   "l": "spicy",
+   "k": "d",
+   "x": "Użyjcie smakowego lubrykantu, żeby urozmaicić intymne chwile."
+  },
+  {
+   "id": "mp-d-433",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyślij sprośne selfie. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-434",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Szeptem zdradzaj fantazje seksualne do ucha w miejscu publicznym. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-435",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spiszcie swoje erotyczne listy marzeń i pokażcie je sobie."
+  },
+  {
+   "id": "mp-d-436",
+   "l": "spicy",
+   "k": "d",
+   "x": "Na zmianę związujcie się i drażnijcie."
+  },
+  {
+   "id": "mp-d-437",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spędźcie wieczór na namiętnym całowaniu bez seksu."
+  },
+  {
+   "id": "mp-d-438",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbujcie na sobie nowe techniki oralne."
+  },
+  {
+   "id": "mp-d-439",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całujcie się namiętnie przed lustrem."
+  },
+  {
+   "id": "mp-d-440",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij zalotną wiadomość wideo. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-441",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Zawiąż oczy jedwabnymi apaszkami podczas seksu. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-442",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wypróbujcie pozycję, której nigdy wcześniej nie próbowaliście."
+  },
+  {
+   "id": "mp-d-443",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Drażnij ciało jedwabnym prześcieradłem podczas gry wstępnej. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-444",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj swoje sekretne pragnienia podczas publicznego wydarzenia."
+  },
+  {
+   "id": "mp-d-445",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór na robieniu sobie nawzajem niegrzecznych zdjęć."
+  },
+  {
+   "id": "mp-d-446",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} odgrywacie jedną z fantazji tej osoby."
+  },
+  {
+   "id": "mp-d-447",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Używaj prowokacyjnego języka podczas seksu."
+  },
+  {
+   "id": "mp-d-448",
+   "l": "spicy",
+   "k": "d",
+   "x": "Weźcie razem prysznic i umyjcie sobie nawzajem ciała."
+  },
+  {
+   "id": "mp-d-449",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Spędź wieczór na odkrywaniu ciała językiem. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-450",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Użyjcie truskawek i czekolady podczas gry wstępnej."
+  },
+  {
+   "id": "mp-d-451",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz sprośny limeryk. Bohater: {partner}."
+  },
+  {
+   "id": "mp-d-452",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} patrzy, jak sam/a sobie dogadzasz."
+  },
+  {
+   "id": "mp-d-453",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zdradź swój najbardziej intymny sekret."
+  },
+  {
+   "id": "mp-d-454",
+   "l": "flirty",
+   "k": "d",
+   "x": "Nagraj zabawny, zalotny filmik. Dla kogo? {partner}."
+  },
+  {
+   "id": "mp-d-455",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj szyję i szeptem mów sprośne słowa. Czyją? {partner}."
+  },
+  {
+   "id": "mp-d-456",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór na eksperymentowaniu z różnymi rodzajami pocałunków."
+  },
+  {
+   "id": "mp-d-457",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Wypróbujcie razem nową zabawkę erotyczną."
+  },
+  {
+   "id": "mp-d-458",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zróbcie sobie długie obściskiwanie w nowym miejscu."
+  },
+  {
+   "id": "mp-d-459",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz erotyczną fantazję i podziel się nią. Z kim? {partner}."
+  },
+  {
+   "id": "mp-d-460",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kreśl miękkim pędzelkiem wzory na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-461",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całuj w rytm muzyki, zgrywając wasze ruchy. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-462",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na eksperymentowaniu z technikami edgingu."
+  },
+  {
+   "id": "mp-d-463",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spisz trzy nowe rzeczy, których chcesz spróbować w sypialni."
+  },
+  {
+   "id": "mp-d-464",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zróbcie sobie nawzajem relaksujący, zmysłowy masaż olejkami."
+  },
+  {
+   "id": "mp-d-465",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Niech {partner} zliże albo scałuje bitą śmietanę z twojego ciała."
+  },
+  {
+   "id": "mp-d-466",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zatańcz prowokacyjnie do swojej ulubionej romantycznej piosenki."
+  },
+  {
+   "id": "mp-d-467",
+   "l": "flirty",
+   "k": "d",
+   "x": "Całujcie się i obściskujcie bez używania rąk."
+  },
+  {
+   "id": "mp-d-468",
+   "l": "spicy",
+   "k": "d",
+   "x": "Lekko dotykaj i drażnij ciało lodem. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-469",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór, szepcząc sobie nawzajem swoje fantazje."
+  },
+  {
+   "id": "mp-d-470",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wypróbujcie nowy rodzaj intymnego dotyku, którego nigdy nie próbowaliście."
+  },
+  {
+   "id": "mp-d-471",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór na odkrywaniu swoich ciał z zawiązanymi oczami."
+  },
+  {
+   "id": "mp-d-472",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Kreśl językiem litery albo słowa na skórze. Czyjej? {partner}."
+  },
+  {
+   "id": "mp-d-473",
+   "l": "flirty",
+   "k": "d",
+   "x": "Obściskujcie się namiętnie pod kołdrą."
+  },
+  {
+   "id": "mp-d-474",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} cię drażni, kiedy masz zawiązane oczy."
+  },
+  {
+   "id": "mp-d-475",
+   "l": "spicy",
+   "k": "d",
+   "x": "Nagraj seksowną wiadomość głosową. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-476",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz sprośny wiersz. Bohater: {partner}."
+  },
+  {
+   "id": "mp-d-477",
+   "l": "spicy",
+   "k": "d",
+   "x": "Opowiedz seksowne wspomnienie ze swojej przeszłości."
+  },
+  {
+   "id": "mp-d-478",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór na grze w rozbieranego pokera."
+  },
+  {
+   "id": "mp-d-479",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przygotujcie scenariusz odgrywania ról z zakazaną fantazją w tle."
+  },
+  {
+   "id": "mp-d-480",
+   "l": "spicy",
+   "k": "d",
+   "x": "Rysuj bitą śmietaną wzory na ciele. Czyim? {partner}."
+  },
+  {
+   "id": "mp-d-481",
+   "l": "flirty",
+   "k": "d",
+   "x": "Odkrywajcie swoje ciała kostkami lodu."
+  },
+  {
+   "id": "mp-d-482",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj z kostkami lodu w ustach. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-483",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na eksperymentowaniu z różnymi rodzajami dotyku."
+  },
+  {
+   "id": "mp-d-484",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij gorącego SMS-a, kiedy jesteście w tym samym pokoju. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-485",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spróbujcie szeptać sobie nawzajem sprośne sekrety."
+  },
+  {
+   "id": "mp-d-486",
+   "l": "spicy",
+   "k": "d",
+   "x": "Użyjcie smakowego lubrykantu dla zabawy i bliskości."
+  },
+  {
+   "id": "mp-d-487",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędź godzinę na odkrywaniu ciała lekkim dotykiem. Czyjego? {partner}."
+  },
+  {
+   "id": "mp-d-488",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} pomaluje twoje ciało syropem czekoladowym."
+  },
+  {
+   "id": "mp-d-489",
+   "l": "spicy",
+   "k": "d",
+   "x": "Wyszeptaj do ucha swoje najdziksze fantazje. Komu? {partner}."
+  },
+  {
+   "id": "mp-d-490",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spędźcie wieczór na eksperymentowaniu z nowymi sposobami używania rąk."
+  },
+  {
+   "id": "mp-d-491",
+   "l": "flirty",
+   "k": "d",
+   "x": "Zróbcie listy nowych rzeczy, których chcecie spróbować w sypialni, i pokażcie je sobie."
+  },
+  {
+   "id": "mp-d-492",
+   "l": "spicy",
+   "k": "d",
+   "x": "Całujcie się i obściskujcie powoli i zmysłowo."
+  },
+  {
+   "id": "mp-d-493",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij dwuznaczne emoji. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-494",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Niech {partner} wprowadzi cię w swój ulubiony fetysz."
+  },
+  {
+   "id": "mp-d-495",
+   "l": "flirty",
+   "k": "d",
+   "x": "Odkrywaj ustami ciało. Czyje? {partner}."
+  },
+  {
+   "id": "mp-d-496",
+   "l": "flirty",
+   "k": "d",
+   "x": "Napisz gorący list. Adresat: {partner}."
+  },
+  {
+   "id": "mp-d-497",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pocałuj na stojąco w nowym miejscu. Kogo? {partner}."
+  },
+  {
+   "id": "mp-d-498",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spróbujcie odgrywać nieznajomych, którzy spotykają się pierwszy raz."
+  },
+  {
+   "id": "mp-d-499",
+   "l": "extreme",
+   "k": "d",
+   "e": 1,
+   "x": "Eksperymentujcie z różnymi rodzajami gry wstępnej."
+  },
+  {
+   "id": "mp-d-500",
+   "l": "spicy",
+   "k": "d",
+   "x": "Spędźcie wieczór, szepcząc sobie nawzajem swoje najbardziej intymne pragnienia."
   }
  ],
  "penalties": [
