@@ -181,6 +181,96 @@
    "x": "W co wierzyłeś/aś jako dziecko, a okazało się kompletną bzdurą?"
   },
   {
+   "id": "ch-t-31",
+   "l": "chill",
+   "k": "t",
+   "x": "Na czym najbardziej wstydliwym przyłapali cię rodzice?"
+  },
+  {
+   "id": "ch-t-32",
+   "l": "chill",
+   "k": "t",
+   "x": "Co byś zrobił/a, gdybyś przez jeden dzień był/a niewidzialny/a?"
+  },
+  {
+   "id": "ch-t-33",
+   "l": "chill",
+   "k": "t",
+   "x": "Na jakiej apce marnujesz najwięcej czasu?"
+  },
+  {
+   "id": "ch-t-34",
+   "l": "chill",
+   "k": "t",
+   "x": "Jaka jest najbardziej obciachowa ksywka, którą nazywa cię ktoś z rodziny?"
+  },
+  {
+   "id": "ch-t-35",
+   "l": "chill",
+   "k": "t",
+   "x": "Gdybyś do końca życia mógł/mogła jeść tylko jedną rzecz, co by to było?"
+  },
+  {
+   "id": "ch-t-36",
+   "l": "chill",
+   "k": "t",
+   "x": "Na jakim filmie płakałeś/aś, nawet jeśli się do tego nie przyznajesz?"
+  },
+  {
+   "id": "ch-t-37",
+   "l": "chill",
+   "k": "t",
+   "x": "Jaka jest najdziwniejsza rzecz, którą zrobiłeś/aś, myśląc, że nikt nie patrzy?"
+  },
+  {
+   "id": "ch-t-38",
+   "l": "chill",
+   "k": "t",
+   "x": "Zdarzyło ci się wejść w szklane drzwi albo w ścianę?"
+  },
+  {
+   "id": "ch-t-39",
+   "l": "chill",
+   "k": "t",
+   "x": "W jakim najgorszym trendzie modowym brałeś/aś udział?"
+  },
+  {
+   "id": "ch-t-40",
+   "l": "chill",
+   "k": "t",
+   "x": "W którym nauczycielu albo nauczycielce byłeś/aś potajemnie zabujany/a?"
+  },
+  {
+   "id": "ch-t-41",
+   "l": "chill",
+   "k": "t",
+   "x": "Jakiej emoji używasz najczęściej i co to o tobie mówi?"
+  },
+  {
+   "id": "ch-t-42",
+   "l": "chill",
+   "k": "t",
+   "x": "Jaka jest najbardziej żenująca rzecz, którą powiedziałeś/aś swojemu crushowi?"
+  },
+  {
+   "id": "ch-t-43",
+   "l": "chill",
+   "k": "t",
+   "x": "Gdybyś musiał/a usunąć wszystkie apki oprócz trzech, które byś zostawił/a?"
+  },
+  {
+   "id": "ch-t-44",
+   "l": "chill",
+   "k": "t",
+   "x": "Co wszyscy kochają, a ty potajemnie tego nienawidzisz?"
+  },
+  {
+   "id": "ch-t-45",
+   "l": "chill",
+   "k": "t",
+   "x": "Zdarzyło ci się wysłać wiadomość o kimś właśnie tej osobie?"
+  },
+  {
    "id": "ch-d-01",
    "l": "chill",
    "k": "d",
@@ -359,6 +449,96 @@
    "l": "chill",
    "k": "d",
    "x": "Napisz do znajomego „Wiem, co zrobiłeś” i pokaż odpowiedź."
+  },
+  {
+   "id": "ch-d-31",
+   "l": "chill",
+   "k": "d",
+   "x": "Niech grupa zrobi ci nową, dramatyczną fryzurę — tylko rękami."
+  },
+  {
+   "id": "ch-d-32",
+   "l": "chill",
+   "k": "d",
+   "x": "Naśladuj słynnego piosenkarza albo piosenkarkę, aż ktoś zgadnie, kto to."
+  },
+  {
+   "id": "ch-d-33",
+   "l": "chill",
+   "k": "d",
+   "x": "Przejdź się jak model(ka) do drzwi i z powrotem, a wszyscy niech wiwatują."
+  },
+  {
+   "id": "ch-d-34",
+   "l": "chill",
+   "k": "d",
+   "x": "Niech {partner} wybierze słowo, którego musisz używać w każdym zdaniu do następnej tury."
+  },
+  {
+   "id": "ch-d-35",
+   "l": "chill",
+   "k": "d",
+   "x": "Udawaj kelnera/kelnerkę i przyjmij od wszystkich „zamówienia”."
+  },
+  {
+   "id": "ch-d-36",
+   "l": "chill",
+   "k": "d",
+   "x": "Spróbuj żonglować trzema przypadkowymi przedmiotami przez 15 sekund."
+  },
+  {
+   "id": "ch-d-37",
+   "l": "chill",
+   "k": "d",
+   "x": "Zrób gwiazdę albo przynajmniej najlepszą próbę."
+  },
+  {
+   "id": "ch-d-38",
+   "l": "chill",
+   "k": "d",
+   "x": "Komentuj przez 30 sekund jak komentator sportowy. Bohater relacji: {partner}."
+  },
+  {
+   "id": "ch-d-39",
+   "l": "chill",
+   "k": "d",
+   "x": "Pokaż swoje najstarsze zdjęcie w telefonie."
+  },
+  {
+   "id": "ch-d-40",
+   "l": "chill",
+   "k": "d",
+   "x": "Zrób 10 pajacyków i przy każdym powiedz komplement innej osobie."
+  },
+  {
+   "id": "ch-d-41",
+   "l": "chill",
+   "k": "d",
+   "x": "Narysuj portret w 30 sekund z zamkniętymi oczami. Model: {partner}."
+  },
+  {
+   "id": "ch-d-42",
+   "l": "chill",
+   "k": "d",
+   "x": "Przeczytaj ostatnią wiadomość z czatu grupowego dziecięcym głosikiem."
+  },
+  {
+   "id": "ch-d-43",
+   "l": "chill",
+   "k": "d",
+   "x": "Ty i {partner} wymyślacie tajne powitanie i je pokazujecie."
+  },
+  {
+   "id": "ch-d-44",
+   "l": "chill",
+   "k": "d",
+   "x": "Daj najlepszy beatbox, jaki umiesz, przez 20 sekund."
+  },
+  {
+   "id": "ch-d-45",
+   "l": "chill",
+   "k": "d",
+   "x": "Odegraj swoją poranną rutynę w 30 sekund bez słowa."
   },
   {
    "id": "pa-t-01",
@@ -541,6 +721,96 @@
    "x": "O czym ostatnio skłamałeś/aś?"
   },
   {
+   "id": "pa-t-31",
+   "l": "party",
+   "k": "t",
+   "x": "Jaka jest najbardziej żenująca rzecz, którą zrobiłeś/aś, żeby zwrócić czyjąś uwagę?"
+  },
+  {
+   "id": "pa-t-32",
+   "l": "party",
+   "k": "t",
+   "x": "Komu w tym pokoju najmniej ufasz, jeśli chodzi o sekrety?"
+  },
+  {
+   "id": "pa-t-33",
+   "l": "party",
+   "k": "t",
+   "x": "Jaka jest najgorsza rzecz, którą powiedziałeś/aś o kimś z przyjaciół za plecami?"
+  },
+  {
+   "id": "pa-t-34",
+   "l": "party",
+   "k": "t",
+   "x": "Podobał/a ci się kiedyś partner albo partnerka twojego najlepszego przyjaciela lub przyjaciółki?"
+  },
+  {
+   "id": "pa-t-35",
+   "l": "party",
+   "k": "t",
+   "x": "Jakie jest największe kłamstwo, które powiedziałeś/aś w tej grupie?"
+  },
+  {
+   "id": "pa-t-36",
+   "l": "party",
+   "k": "t",
+   "x": "Jaki jest twój najbardziej żenujący SMS wysłany po pijaku albo w półśnie?"
+  },
+  {
+   "id": "pa-t-37",
+   "l": "party",
+   "k": "t",
+   "x": "Z kim stąd chcesz zamienić się telefonem na jeden dzień i dlaczego?"
+  },
+  {
+   "id": "pa-t-38",
+   "l": "party",
+   "k": "t",
+   "x": "Udawałeś/aś kiedyś w internecie kogoś innego?"
+  },
+  {
+   "id": "pa-t-39",
+   "l": "party",
+   "k": "t",
+   "x": "Jaka jest najbardziej żenująca rzecz, którą zrobiłeś/aś na pierwszej randce?"
+  },
+  {
+   "id": "pa-t-40",
+   "l": "party",
+   "k": "t",
+   "x": "Jaki masz sekret, którego nie zdradziłeś/aś nikomu w tym pokoju?"
+  },
+  {
+   "id": "pa-t-41",
+   "l": "party",
+   "k": "t",
+   "x": "Ktoś kiedyś rzucił cię SMS-em? A może to ty kogoś tak rzuciłeś/aś?"
+  },
+  {
+   "id": "pa-t-42",
+   "l": "party",
+   "k": "t",
+   "x": "Kogo ostatnio stalkowałeś/aś w social mediach?"
+  },
+  {
+   "id": "pa-t-43",
+   "l": "party",
+   "k": "t",
+   "x": "Kiedy byłeś/aś najbardziej zazdrosny/a?"
+  },
+  {
+   "id": "pa-t-44",
+   "l": "party",
+   "k": "t",
+   "x": "Z kim stąd chciałbyś/chciałabyś utknąć na bezludnej wyspie?"
+  },
+  {
+   "id": "pa-t-45",
+   "l": "party",
+   "k": "t",
+   "x": "Co takiego zrobiłeś/aś, o czym twoje przyszłe dzieci mają się nigdy nie dowiedzieć?"
+  },
+  {
    "id": "pa-d-01",
    "l": "party",
    "k": "d",
@@ -719,6 +989,96 @@
    "l": "party",
    "k": "d",
    "x": "Niech grupa wybierze twój następny status lub bio na jeden dzień."
+  },
+  {
+   "id": "pa-d-31",
+   "l": "party",
+   "k": "d",
+   "x": "Niech grupa wybierze osobę, której wyślesz emoji serduszka, bez żadnego kontekstu."
+  },
+  {
+   "id": "pa-d-32",
+   "l": "party",
+   "k": "d",
+   "x": "Pokaż, jak {partner} zachowuje się na imprezie. Najlepsza parodia, jaką umiesz."
+  },
+  {
+   "id": "pa-d-33",
+   "l": "party",
+   "k": "d",
+   "x": "Pokaż wszystkim swoje ostatnie pięć wyszukiwań w Google."
+  },
+  {
+   "id": "pa-d-34",
+   "l": "party",
+   "k": "d",
+   "x": "Niech {partner} wrzuci na twoją relację, co tylko chce (możesz to usunąć po godzinie)."
+  },
+  {
+   "id": "pa-d-35",
+   "l": "party",
+   "k": "d",
+   "x": "Zadzwoń do kogoś i powiedz, że właśnie wygrałeś/aś w lotto."
+  },
+  {
+   "id": "pa-d-36",
+   "l": "party",
+   "k": "d",
+   "x": "Ty i {partner} zamieniacie się miejscami — przez jedną rundę udajesz tę osobę."
+  },
+  {
+   "id": "pa-d-37",
+   "l": "party",
+   "k": "d",
+   "x": "Niech grupa przegląda twoją galerię przez 20 sekund, bez cofania."
+  },
+  {
+   "id": "pa-d-38",
+   "l": "party",
+   "k": "d",
+   "x": "Przebiegnij przez pokój w niezgrabnym zwolnionym tempie."
+  },
+  {
+   "id": "pa-d-39",
+   "l": "party",
+   "k": "d",
+   "x": "Polub losowe stare zdjęcie na profilu byłego/byłej albo crusha (albo bierzesz karę)."
+  },
+  {
+   "id": "pa-d-40",
+   "l": "party",
+   "k": "d",
+   "x": "Niech {partner} mówi za ciebie do twojej następnej tury."
+  },
+  {
+   "id": "pa-d-41",
+   "l": "party",
+   "k": "d",
+   "x": "Wyślij selfie z najbrzydszą miną, jaką umiesz zrobić, do ostatniej osoby, z którą pisałeś/aś."
+  },
+  {
+   "id": "pa-d-42",
+   "l": "party",
+   "k": "d",
+   "x": "Czytaj na głos swoje notatki z telefonu przez 30 sekund."
+  },
+  {
+   "id": "pa-d-43",
+   "l": "party",
+   "k": "d",
+   "x": "Do następnej tury wszystko, co mówisz, śpiewasz."
+  },
+  {
+   "id": "pa-d-44",
+   "l": "party",
+   "k": "d",
+   "x": "Niech grupa zmieni nazwę jednego z twoich kontaktów na tydzień."
+  },
+  {
+   "id": "pa-d-45",
+   "l": "party",
+   "k": "d",
+   "x": "Przejdź się jak po wybiegu, a wszyscy niech to nagrywają — potem obejrzyjcie to razem."
   },
   {
    "id": "fl-t-01",
@@ -901,6 +1261,126 @@
    "x": "Jaka jest twoja sekretna technika flirtu?"
   },
   {
+   "id": "fl-t-31",
+   "l": "flirty",
+   "k": "t",
+   "x": "Kto ostatnio sprawił, że serce zabiło ci szybciej?"
+  },
+  {
+   "id": "fl-t-32",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jak najbardziej lubisz flirtować przez SMS-y?"
+  },
+  {
+   "id": "fl-t-33",
+   "l": "flirty",
+   "k": "t",
+   "x": "Flirtowałeś/aś kiedyś z kimś tylko po to, żeby coś załatwić?"
+  },
+  {
+   "id": "fl-t-34",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki akcent jest dla ciebie najbardziej pociągający?"
+  },
+  {
+   "id": "fl-t-35",
+   "l": "flirty",
+   "k": "t",
+   "x": "Którą część swojego ciała lubisz najbardziej?"
+  },
+  {
+   "id": "fl-t-36",
+   "l": "flirty",
+   "k": "t",
+   "x": "Spodobał ci się kiedyś ktoś obcy w miejscu publicznym? Co zrobiłeś/aś?"
+  },
+  {
+   "id": "fl-t-37",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki jest twój sprawdzony sposób, żeby pokazać komuś, że ci się podoba?"
+  },
+  {
+   "id": "fl-t-38",
+   "l": "flirty",
+   "k": "t",
+   "x": "Kto tutaj ma najbardziej całuśne usta?"
+  },
+  {
+   "id": "fl-t-39",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka wiadomość od crusha sprawia, że się rozpływasz?"
+  },
+  {
+   "id": "fl-t-40",
+   "l": "flirty",
+   "k": "t",
+   "x": "W jakim najodważniejszym stroju chciałeś/aś komuś zaimponować?"
+  },
+  {
+   "id": "fl-t-41",
+   "l": "flirty",
+   "k": "t",
+   "x": "Podobał ci się kiedyś ktoś z pracy albo ze szkoły, a ty nigdy się do tego nie przyznałeś/aś?"
+  },
+  {
+   "id": "fl-t-42",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jak długo najdłużej flirtowałeś/aś z kimś, nie robiąc pierwszego kroku?"
+  },
+  {
+   "id": "fl-t-43",
+   "l": "flirty",
+   "k": "t",
+   "x": "Napisałeś/aś kiedyś list miłosny albo wiersz? Do kogo?"
+  },
+  {
+   "id": "fl-t-44",
+   "l": "flirty",
+   "k": "t",
+   "x": "Która piosenka przypomina ci crusha?"
+  },
+  {
+   "id": "fl-t-45",
+   "l": "flirty",
+   "k": "t",
+   "x": "Całowałeś/aś się kiedyś z kimś, kogo poznałeś/aś tego samego wieczoru?"
+  },
+  {
+   "id": "fl-t-46",
+   "l": "flirty",
+   "k": "t",
+   "x": "Wolisz dostać list miłosny czy randkę-niespodziankę?"
+  },
+  {
+   "id": "fl-t-47",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaka jest najbardziej romantyczna wiadomość, jaką kiedykolwiek wysłałeś/aś?"
+  },
+  {
+   "id": "fl-t-48",
+   "l": "flirty",
+   "k": "t",
+   "x": "Jaki drobny gest sprawił, że się w kimś zakochałeś/aś?"
+  },
+  {
+   "id": "fl-t-49",
+   "l": "flirty",
+   "k": "t",
+   "x": "Dla jakiej gwiazdy rzuciłbyś/rzuciłabyś wszystko, choćby dla jednej randki?"
+  },
+  {
+   "id": "fl-t-50",
+   "l": "flirty",
+   "k": "t",
+   "x": "Kto w tym pokoju jest według ciebie w głębi duszy największym romantykiem?"
+  },
+  {
    "id": "fl-d-01",
    "l": "flirty",
    "k": "d",
@@ -1079,6 +1559,126 @@
    "l": "flirty",
    "k": "d",
    "x": "Pocałuj w dłoń jak na królewskim dworze. Kogo? {partner}."
+  },
+  {
+   "id": "fl-d-31",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyślij flirciarską wiadomość z drugiego końca pokoju — niech {partner} przeczyta ją na głos."
+  },
+  {
+   "id": "fl-d-32",
+   "l": "flirty",
+   "k": "d",
+   "x": "Pocałuj w czoło. Kogo? {partner}."
+  },
+  {
+   "id": "fl-d-33",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} pozwoli ci bawić się swoimi włosami przez 30 sekund."
+  },
+  {
+   "id": "fl-d-34",
+   "l": "flirty",
+   "k": "d",
+   "x": "Powiedz trzy rzeczy, które cię w tej osobie pociągają. Adresat: {partner}."
+  },
+  {
+   "id": "fl-d-35",
+   "l": "flirty",
+   "k": "d",
+   "x": "Obejmij ramieniem i nie puszczaj do następnej tury. Kogo? {partner}."
+  },
+  {
+   "id": "fl-d-36",
+   "l": "flirty",
+   "k": "d",
+   "x": "Puść swoje najlepsze oczko w stylu „chodź tu”. Cel: {partner}."
+  },
+  {
+   "id": "fl-d-37",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} tańczycie wolnego do piosenki nuconej przez grupę."
+  },
+  {
+   "id": "fl-d-38",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} wybierze piosenkę, którą zaśpiewasz, patrząc tej osobie w oczy."
+  },
+  {
+   "id": "fl-d-39",
+   "l": "flirty",
+   "k": "d",
+   "x": "Napisz na dłoni imię i obrysuj je serduszkiem. Czyje imię? {partner}."
+  },
+  {
+   "id": "fl-d-40",
+   "l": "flirty",
+   "k": "d",
+   "x": "30-sekundowy masaż stóp albo dłoni — wybiera osoba masowana. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "fl-d-41",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wyszeptaj do ucha, jak wyglądałaby wasza idealna randka. Komu? {partner}."
+  },
+  {
+   "id": "fl-d-42",
+   "l": "flirty",
+   "k": "d",
+   "x": "Weź czyjąś twarz w dłonie i powiedz komplement. Czyją? {partner}."
+  },
+  {
+   "id": "fl-d-43",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} odtwarzacie pozę ze słynnego filmowego pocałunku (bez całowania)."
+  },
+  {
+   "id": "fl-d-44",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} narysuje ci coś długopisem na ręce."
+  },
+  {
+   "id": "fl-d-45",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} dajecie sobie eskimoskiego całusa (pocieranie noskami)."
+  },
+  {
+   "id": "fl-d-46",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} trzyma twoje nogi na kolanach przez następną rundę."
+  },
+  {
+   "id": "fl-d-47",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} dzielicie się jednym cukierkiem albo przekąską — po jednym gryzie."
+  },
+  {
+   "id": "fl-d-48",
+   "l": "flirty",
+   "k": "d",
+   "x": "Spójrz w oczy i powiedz najpoważniej, jak umiesz: „Ciągle o tobie myślę”. Komu? {partner}."
+  },
+  {
+   "id": "fl-d-49",
+   "l": "flirty",
+   "k": "d",
+   "x": "Niech {partner} wybierze ci flirciarską ksywkę do końca gry."
+  },
+  {
+   "id": "fl-d-50",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ty i {partner} robicie sobie słodkie selfie jak para."
   },
   {
    "id": "sp-t-01",
@@ -1261,6 +1861,126 @@
    "x": "Co od razu zabija u ciebie nastrój?"
   },
   {
+   "id": "sp-t-31",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaką fantazję najchętniej byś zgłębił/a, gdyby nikt cię nie oceniał?"
+  },
+  {
+   "id": "sp-t-32",
+   "l": "spicy",
+   "k": "t",
+   "x": "Wysłałeś/aś albo dostałeś/aś kiedyś sextinga? Jak poszło?"
+  },
+  {
+   "id": "sp-t-33",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki był twój najbardziej żenujący intymny moment?"
+  },
+  {
+   "id": "sp-t-34",
+   "l": "spicy",
+   "k": "t",
+   "x": "Próbowałeś/aś kiedyś opaski na oczy? A może masz ochotę spróbować?"
+  },
+  {
+   "id": "sp-t-35",
+   "l": "spicy",
+   "k": "t",
+   "x": "W jakim najodważniejszym miejscu kogoś całowałeś/aś?"
+  },
+  {
+   "id": "sp-t-36",
+   "l": "spicy",
+   "k": "t",
+   "x": "Czułeś/aś kiedyś coś do partnera przyjaciela, kogoś z pracy albo szefa?"
+  },
+  {
+   "id": "sp-t-37",
+   "l": "spicy",
+   "k": "t",
+   "x": "Przy jakiej muzyce nabierasz ochoty?"
+  },
+  {
+   "id": "sp-t-38",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jakie było najsilniejsze przyciąganie, jakie poczułeś/aś do zupełnie obcej osoby?"
+  },
+  {
+   "id": "sp-t-39",
+   "l": "spicy",
+   "k": "t",
+   "x": "Grałeś/aś kiedyś w rozbieranego pokera albo podobną grę?"
+  },
+  {
+   "id": "sp-t-40",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki jest twój najseksowniejszy strój i kto go widział?"
+  },
+  {
+   "id": "sp-t-41",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zrobiłeś/aś kiedyś coś pikantnego na wakacjach?"
+  },
+  {
+   "id": "sp-t-42",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki scenariusz odgrywania ról potajemnie chcesz wypróbować?"
+  },
+  {
+   "id": "sp-t-43",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki rodzaj gry wstępnej lubisz najbardziej?"
+  },
+  {
+   "id": "sp-t-44",
+   "l": "spicy",
+   "k": "t",
+   "x": "Zakochałeś/aś się kiedyś w kimś tylko przez jego głos?"
+  },
+  {
+   "id": "sp-t-45",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaka była twoja najodważniejsza wiadomość wysłana o 2 w nocy?"
+  },
+  {
+   "id": "sp-t-46",
+   "l": "spicy",
+   "k": "t",
+   "x": "Spróbowałbyś/spróbowałabyś czegoś nowego w łóżku, gdyby poprosiła cię o to druga połówka?"
+  },
+  {
+   "id": "sp-t-47",
+   "l": "spicy",
+   "k": "t",
+   "x": "Podobały ci się kiedyś jednocześnie dwie osoby z tego pokoju?"
+  },
+  {
+   "id": "sp-t-48",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jaki komplement o twoim ciele zapamiętałeś/aś na zawsze?"
+  },
+  {
+   "id": "sp-t-49",
+   "l": "spicy",
+   "k": "t",
+   "x": "Jak długo trwało twoje najdłuższe całowanie?"
+  },
+  {
+   "id": "sp-t-50",
+   "l": "spicy",
+   "k": "t",
+   "x": "W którym miejscu ciała jesteś najbardziej wrażliwy/a na dotyk?"
+  },
+  {
    "id": "sp-d-01",
    "l": "spicy",
    "k": "d",
@@ -1439,6 +2159,126 @@
    "l": "spicy",
    "k": "d",
    "x": "Niech {partner} położy ci na dłoni bitą śmietanę lub czekoladę, a ty ją zliż."
+  },
+  {
+   "id": "sp-d-31",
+   "l": "spicy",
+   "k": "d",
+   "x": "Powoli pocałuj w ramię. Kogo? {partner}."
+  },
+  {
+   "id": "sp-d-32",
+   "l": "spicy",
+   "k": "d",
+   "x": "Szepnij do ucha coś niegrzecznego. Komu? {partner}."
+  },
+  {
+   "id": "sp-d-33",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przesuń kostką lodu po czyjejś ręce albo szyi. Czyjej? {partner}."
+  },
+  {
+   "id": "sp-d-34",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} zawiąże ci oczy i nakarmi cię czymś według własnego wyboru."
+  },
+  {
+   "id": "sp-d-35",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zmysłowy masaż karku przez 1 minutę. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "sp-d-36",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zrób mini striptiz z jednym dodatkiem albo kurtką. Dla kogo? {partner}."
+  },
+  {
+   "id": "sp-d-37",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ty i {partner} gracie jedną rundę w „rozbierane papier-kamień-nożyce” (najpierw dodatki)."
+  },
+  {
+   "id": "sp-d-38",
+   "l": "spicy",
+   "k": "d",
+   "x": "Opisz w trzech zdaniach swój idealny gorący wieczór. Z kim? {partner}."
+  },
+  {
+   "id": "sp-d-39",
+   "l": "spicy",
+   "k": "d",
+   "x": "Powoli całuj dłoń, nadgarstek i wewnętrzną stronę ręki. Kogo? {partner}."
+  },
+  {
+   "id": "sp-d-40",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pokaż swoje najbardziej flirciarskie selfie z telefonu. Komu? {partner}."
+  },
+  {
+   "id": "sp-d-41",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} poprowadzi twoje dłonie tam, gdzie chce masażu (powyżej pasa)."
+  },
+  {
+   "id": "sp-d-42",
+   "l": "spicy",
+   "k": "d",
+   "x": "Udawaj, że {partner} to ktoś obcy w barze, i spróbuj uwieść tę osobę w 30 sekund."
+  },
+  {
+   "id": "sp-d-43",
+   "l": "spicy",
+   "k": "d",
+   "x": "Przytul mocno i oddychaj na szyję przez 10 sekund. Kogo? {partner}."
+  },
+  {
+   "id": "sp-d-44",
+   "l": "spicy",
+   "k": "d",
+   "x": "Napisz flirciarskiego SMS-a, którego wysłałbyś/wysłałabyś o północy, i przeczytaj go na głos. Adresat: {partner}."
+  },
+  {
+   "id": "sp-d-45",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} usiądzie ci na kolanach i wyszepcze sekret."
+  },
+  {
+   "id": "sp-d-46",
+   "l": "spicy",
+   "k": "d",
+   "x": "Obrysuj palcem czyjeś usta. Czyje? {partner}."
+  },
+  {
+   "id": "sp-d-47",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zdejmij kurtkę, sweter albo buty w najbardziej uwodzicielski sposób. Z kogo? {partner}."
+  },
+  {
+   "id": "sp-d-48",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} wybierze miejsce na twarzy albo szyi, w które dostanie od ciebie pocałunek."
+  },
+  {
+   "id": "sp-d-49",
+   "l": "spicy",
+   "k": "d",
+   "x": "Zatańcz jak w teledysku, tylko dla jednej osoby: {partner}."
+  },
+  {
+   "id": "sp-d-50",
+   "l": "spicy",
+   "k": "d",
+   "x": "Niech {partner} przejmie kontrolę: wydaje ci trzy flirciarskie polecenia, które musisz wykonać."
   },
   {
    "id": "ex-t-01",
@@ -1621,6 +2461,126 @@
    "x": "Jakie jest najbardziej szalone miejsce na twojej liście „kiedyś”?"
   },
   {
+   "id": "ex-t-31",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej szalona rzecz, którą robiłeś/aś z partnerem lub partnerką?"
+  },
+  {
+   "id": "ex-t-32",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jakiej fantazji nigdy nie wyznałeś/aś żadnemu partnerowi?"
+  },
+  {
+   "id": "ex-t-33",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś z kimś na imprezie w miejscu, gdzie mogliście zostać przyłapani?"
+  },
+  {
+   "id": "ex-t-34",
+   "l": "extreme",
+   "k": "t",
+   "x": "Wysłałeś/aś kiedyś zdjęcie, którego wyciek by cię zabił?"
+  },
+  {
+   "id": "ex-t-35",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najbardziej perwersyjna rzecz, którą zrobiłeś/aś albo chciałeś/aś zrobić?"
+  },
+  {
+   "id": "ex-t-36",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś związany/a albo kogoś związałeś/aś?"
+  },
+  {
+   "id": "ex-t-37",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaki scenariusz odgrywania ról naprawdę wypróbowałeś/aś?"
+  },
+  {
+   "id": "ex-t-38",
+   "l": "extreme",
+   "k": "t",
+   "x": "Używałeś/aś kiedyś jedzenia w sypialni? Czego?"
+  },
+  {
+   "id": "ex-t-39",
+   "l": "extreme",
+   "k": "t",
+   "x": "W jakim najbardziej ryzykownym miejscu byłeś/aś z kimś intymnie?"
+  },
+  {
+   "id": "ex-t-40",
+   "l": "extreme",
+   "k": "t",
+   "x": "Miałeś/aś kiedyś sekretny związek, o którym nikt nie wiedział?"
+  },
+  {
+   "id": "ex-t-41",
+   "l": "extreme",
+   "k": "t",
+   "x": "Co cię najbardziej kręci, choć nikt by się tego po tobie nie spodziewał?"
+  },
+  {
+   "id": "ex-t-42",
+   "l": "extreme",
+   "k": "t",
+   "x": "Byłeś/aś kiedyś z dwiema osobami jednego dnia?"
+  },
+  {
+   "id": "ex-t-43",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najświntuszniejsza rzecz, jaką ktoś ci wyszeptał?"
+  },
+  {
+   "id": "ex-t-44",
+   "l": "extreme",
+   "k": "t",
+   "x": "Opisz jednym zdaniem najlepszą noc w sypialni w swoim życiu."
+  },
+  {
+   "id": "ex-t-45",
+   "l": "extreme",
+   "k": "t",
+   "x": "Podjąłbyś/podjęłabyś wyzwanie „zero dotykania” na całą noc?"
+  },
+  {
+   "id": "ex-t-46",
+   "l": "extreme",
+   "k": "t",
+   "x": "Kto tutaj według ciebie byłby najdzikszy w łóżku?"
+  },
+  {
+   "id": "ex-t-47",
+   "l": "extreme",
+   "k": "t",
+   "x": "Twój crush zamienił się kiedyś w sekretny romans?"
+  },
+  {
+   "id": "ex-t-48",
+   "l": "extreme",
+   "k": "t",
+   "x": "{partner}: czego chciałbyś/chciałabyś spróbować z tą osobą, gdyby nikt nigdy się nie dowiedział?"
+  },
+  {
+   "id": "ex-t-49",
+   "l": "extreme",
+   "k": "t",
+   "x": "Przyłapał cię kiedyś współlokator, rodzic albo sąsiad?"
+  },
+  {
+   "id": "ex-t-50",
+   "l": "extreme",
+   "k": "t",
+   "x": "Jaka jest najodważniejsza rzecz, którą zrobiłeś/aś, żeby kogoś uwieść?"
+  },
+  {
    "id": "ex-d-01",
    "l": "extreme",
    "k": "d",
@@ -1799,6 +2759,126 @@
    "l": "extreme",
    "k": "d",
    "x": "Ty i {partner} zamieniacie się koszulkami — tu i teraz."
+  },
+  {
+   "id": "ex-d-31",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} zawiąże ci oczy i pocałuje cię w niespodziewane miejsce (powyżej pasa)."
+  },
+  {
+   "id": "ex-d-32",
+   "l": "extreme",
+   "k": "d",
+   "x": "2-minutowy zmysłowy masaż pleców pod koszulką. Kto go dostaje? {partner}."
+  },
+  {
+   "id": "ex-d-33",
+   "l": "extreme",
+   "k": "d",
+   "x": "Zrób striptiz do warstwy, przy której czujesz się komfortowo. Dla kogo? {partner}."
+  },
+  {
+   "id": "ex-d-34",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ty i {partner} gracie w rozbieranego pokera przez 3 rozdania."
+  },
+  {
+   "id": "ex-d-35",
+   "l": "extreme",
+   "k": "d",
+   "x": "Pocałuj z kostką lodu w ustach. Kogo? {partner}."
+  },
+  {
+   "id": "ex-d-36",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} wyszepcze ci polecenie, a ty je wykonaj (nic poniżej pasa)."
+  },
+  {
+   "id": "ex-d-37",
+   "l": "extreme",
+   "k": "d",
+   "x": "Usiądź komuś przodem na kolanach i patrz w oczy przez 30 sekund bez śmiechu. Komu? {partner}."
+  },
+  {
+   "id": "ex-d-38",
+   "l": "extreme",
+   "k": "d",
+   "x": "Namiętny pocałunek przez 15 sekund. Z kim? {partner}."
+  },
+  {
+   "id": "ex-d-39",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} zdejmie z ciebie jedną część garderoby."
+  },
+  {
+   "id": "ex-d-40",
+   "l": "extreme",
+   "k": "d",
+   "x": "Nałóż bitą śmietanę albo czekoladę na czyjąś szyję i zcałuj ją. Czyją? {partner}."
+  },
+  {
+   "id": "ex-d-41",
+   "l": "extreme",
+   "k": "d",
+   "x": "Odegraj przez 1 minutę scenkę, którą wybierze {partner}."
+  },
+  {
+   "id": "ex-d-42",
+   "l": "extreme",
+   "k": "d",
+   "x": "Obsyp pocałunkami czyjś obojczyk. Czyj? {partner}."
+  },
+  {
+   "id": "ex-d-43",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} zwiąże ci ręce szalikiem na następną rundę."
+  },
+  {
+   "id": "ex-d-44",
+   "l": "extreme",
+   "k": "d",
+   "x": "Wyszeptaj swój najświntuszniejszy sekret. Komu? {partner}."
+  },
+  {
+   "id": "ex-d-45",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ty i {partner} odtwarzacie najbardziej namiętny filmowy pocałunek, jaki znasz."
+  },
+  {
+   "id": "ex-d-46",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} zdecyduje, gdzie na twoim ciele (powyżej pasa) dostaniesz trzy pocałunki."
+  },
+  {
+   "id": "ex-d-47",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ty i {partner}: 20 sekund tańca z falą ciała, przyklejeni do siebie."
+  },
+  {
+   "id": "ex-d-48",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ty i {partner} idziecie na 2 minuty w ustronne miejsce i wracacie z historią — prawdziwą albo nie."
+  },
+  {
+   "id": "ex-d-49",
+   "l": "extreme",
+   "k": "d",
+   "x": "Niech {partner} powoli rozepnie albo zdejmie twoją wierzchnią warstwę ubrania."
+  },
+  {
+   "id": "ex-d-50",
+   "l": "extreme",
+   "k": "d",
+   "x": "Całuj bez użycia rąk, tak długo, jak pozwoli ci {partner}."
   }
  ],
  "penalties": [
