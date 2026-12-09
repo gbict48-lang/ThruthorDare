@@ -1,0 +1,182 @@
+/* Truth or Dare?? — English (base). Keep every %@ / %ld / %1$ld placeholder intact when translating. */
+
+"common.cancel" = "Cancel";
+"common.done" = "Done";
+"common.save" = "Save";
+
+"gender.man" = "Man";
+"gender.woman" = "Woman";
+"gender.other" = "Other";
+"gender.plural.man" = "Men";
+"gender.plural.woman" = "Women";
+"gender.plural.other" = "Non-binary";
+
+"level.chill.title" = "Chill";
+"level.chill.subtitle" = "Warm-up. Funny and harmless.";
+"level.party.title" = "Party";
+"level.party.subtitle" = "Wild, loud and embarrassing.";
+"level.flirty.title" = "Flirty";
+"level.flirty.subtitle" = "Crushes, compliments and tension.";
+"level.spicy.title" = "Spicy";
+"level.spicy.subtitle" = "Sexy secrets and bold dares.";
+"level.extreme.title" = "Extreme";
+"level.extreme.subtitle" = "No filter. Only for the brave.";
+
+"mode.turns" = "Take turns";
+"mode.bottle" = "Spin the bottle";
+
+"onboarding.tagline" = "The party game that reveals everyone's secrets.";
+"onboarding.social" = "Made for unforgettable nights";
+"onboarding.levels.title" = "From chill to extreme";
+"onboarding.next" = "Next";
+"onboarding.letsgo" = "Let's play 🔥";
+
+"players.title" = "Who's playing?";
+"players.subtitle" = "Gender and who you're into decide who gets paired up in flirty dares.";
+"players.add" = "Add player";
+"players.new" = "New player";
+"players.name" = "Name";
+"players.namePlaceholder" = "Enter a name";
+"players.gender" = "I am a";
+"players.attractedTo" = "I'm into";
+"players.attractedHint" = "Only used to match partners in Flirty, Spicy and Extreme. Never shared.";
+"players.into" = "into";
+"players.everyone" = "everyone";
+"players.nobody" = "nobody";
+"players.remove" = "Remove player";
+"players.needTwo" = "Add at least 2 players to start";
+
+"home.subtitle" = "Pick your levels and let the chaos begin";
+"home.banner.trial" = "Try Premium free for 3 days";
+"home.banner.unlock" = "Unlock all levels";
+"home.banner.sub" = "Flirty, Spicy & Extreme — the questions everyone secretly wants";
+"home.players" = "Players (%ld)";
+"home.editPlayers" = "Edit";
+"home.levels" = "Levels";
+"home.mode" = "Game mode";
+"home.start" = "Start game";
+"home.freeToday" = "%ld free today";
+
+"age.title" = "Are you 18 or older?";
+"age.message" = "Spicy and Extreme contain adult themes. Only play with people who are 18+ and comfortable with it.";
+"age.confirm" = "Yes, I'm 18+";
+"age.deny" = "No";
+
+"game.truth" = "Truth";
+"game.dare" = "Dare";
+"game.random" = "Surprise me";
+"game.turn" = "%@'s turn";
+"game.choose" = "Truth or dare?";
+"game.forcedDare" = "2 truths in a row… dare is forced 😈";
+"game.forPlayer" = "For %@";
+"game.with" = "with %@";
+"game.swap" = "Swap";
+"game.someone" = "someone";
+"game.done" = "Done ✅";
+"game.chicken" = "Chicken 🐔";
+"game.legendary" = "Legendary +2";
+"game.reroll" = "Reroll (%ld)";
+"game.round" = "Round %ld";
+"game.startTimer" = "Start 60s timer";
+"game.timeUp" = "Time's up!";
+"game.endConfirm" = "End the game?";
+"game.endShowResults" = "Show results";
+"game.endQuit" = "Quit without results";
+
+"penalty.title" = "%@ chickened out!";
+"penalty.noEscape" = "Penalties can't be skipped. Rules are rules.";
+"penalty.fallback" = "Let the group pick a funny penalty for you.";
+
+"hotseat.title" = "HOT SEAT";
+"hotseat.body" = "Everyone asks %@ one question. No skipping, no lying. +2 points for surviving.";
+"hotseat.done" = "Survived 😮‍💨";
+
+"bottle.tap" = "Tap to spin";
+"bottle.spinning" = "Spinning…";
+
+"scores.title" = "Scoreboard";
+"results.winner" = "%@ wins!";
+"results.loser" = "%@ is in last place… and owes everyone a dare next time 😈";
+"results.unlock" = "Unlock Spicy & Extreme for next time";
+"results.close" = "Back to home";
+
+"notifPrompt.title" = "Never miss a party";
+"notifPrompt.body" = "Get a heads-up on Friday and Saturday nights and when new dares drop.";
+"notifPrompt.yes" = "Yes, notify me";
+"notifPrompt.no" = "Not now";
+
+"notif.fri.title" = "It's Friday night 🍾";
+"notif.fri.body" = "Got friends over? One round of Truth or Dare and the night gets interesting.";
+"notif.sat.title" = "Saturday = chaos 🔥";
+"notif.sat.body" = "Who's brave enough tonight? Start a game and find out.";
+"notif.wed.title" = "Midweek secret 🤫";
+"notif.wed.body" = "There's one question your friends are scared you'll ask. Find it.";
+"notif.comeback.title" = "Unfinished business 😈";
+"notif.comeback.loser" = "%@ still owes everyone a dare. Time for revenge?";
+"notif.comeback.name" = "%@ is waiting for the next round…";
+"notif.comeback.generic" = "Your friends still have secrets. Time for a new round?";
+"notif.teaser.title" = "🌶️ Spicy is waiting";
+"notif.teaser.body" = "The questions you were too shy to ask are in the Spicy level. Try them free.";
+"notif.trial.title" = "Your free trial ends tomorrow";
+"notif.trial.body" = "Keep Spicy & Extreme unlocked, or cancel anytime in Settings before it renews.";
+
+"paywall.headline" = "Unlock the 🔥 side";
+"paywall.headline.heating" = "The party is heating up…";
+"paywall.headline.flirty" = "You've used today's free Flirty cards";
+"paywall.headline.locked" = "This level is for Premium players";
+"paywall.subtitle" = "Every level, every card, no limits. The questions everyone secretly wants to ask.";
+"paywall.f.levels" = "Flirty, Spicy & Extreme levels";
+"paywall.f.cards" = "%ld+ truths & dares";
+"paywall.f.custom" = "Write your own cards";
+"paywall.f.noLimits" = "No daily limits";
+"paywall.f.updates" = "New cards in every update";
+"paywall.plan.yearly" = "Yearly";
+"paywall.plan.weekly" = "Weekly";
+"paywall.plan.lifetime" = "Lifetime";
+"paywall.lifetimeDetail" = "Pay once, yours forever";
+"paywall.perWeekOnly" = "Only %@ / week";
+"paywall.save" = "SAVE %ld%%";
+"paywall.bestValue" = "BEST VALUE";
+"paywall.trialBadge" = "%ld DAYS FREE";
+"paywall.perWeek" = "per week";
+"paywall.perMonth" = "per month";
+"paywall.perYear" = "per year";
+"paywall.once" = "one-time";
+"paywall.tl.today" = "Today";
+"paywall.tl.todayDetail" = "Instant access to every level and card.";
+"paywall.tl.reminder" = "Day 2";
+"paywall.tl.reminderDetail" = "We'll remind you before your trial ends.";
+"paywall.tl.end" = "Day 3";
+"paywall.tl.endDetail" = "Your subscription starts. Cancel anytime before that and pay nothing.";
+"paywall.cta.trial" = "Start my %ld-day free trial";
+"paywall.cta.lifetime" = "Unlock forever";
+"paywall.continue" = "Continue";
+"paywall.terms.trial" = "%1$ld days free, then %2$@. Auto-renews, cancel anytime in Settings.";
+"paywall.terms" = "%@. Auto-renews, cancel anytime in Settings.";
+"paywall.oneTime" = "One-time purchase. No subscription.";
+"paywall.restore" = "Restore";
+"paywall.terms.link" = "Terms";
+"paywall.privacy" = "Privacy";
+"paywall.unavailable" = "Prices couldn't be loaded. Check your connection.";
+"paywall.retry" = "Try again";
+"paywall.error" = "Purchase failed";
+
+"settings.title" = "Settings";
+"settings.premiumActive" = "Premium active";
+"settings.trialEnds" = "Free trial ends on %@";
+"settings.manage" = "Manage subscription";
+"settings.game" = "Game";
+"settings.dareTimer" = "60-second dare timer";
+"settings.customCards" = "Your own cards";
+"settings.notifications" = "Notifications";
+"settings.notificationsToggle" = "Party reminders & new dares";
+"settings.language" = "Language";
+"settings.languageInfo" = "The app follows your device language. Tap to change it in Settings.";
+"settings.resetAge" = "Hide 18+ levels";
+
+"custom.type" = "Type";
+"custom.level" = "Level";
+"custom.placeholder" = "Write your truth or dare…";
+"custom.add" = "Add card";
+"custom.hint" = "Tip: write {partner} and the app fills in another player's name.";
+"custom.yours" = "Your cards (%ld)";

@@ -1,0 +1,1886 @@
+{
+ "cards": [
+  {
+   "id": "ch-t-01",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the most embarrassing song on your playlist?"
+  },
+  {
+   "id": "ch-t-02",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the weirdest thing you've ever eaten?"
+  },
+  {
+   "id": "ch-t-03",
+   "l": "chill",
+   "k": "t",
+   "x": "What's a habit you have that nobody knows about?"
+  },
+  {
+   "id": "ch-t-04",
+   "l": "chill",
+   "k": "t",
+   "x": "What was your most embarrassing moment at school?"
+  },
+  {
+   "id": "ch-t-05",
+   "l": "chill",
+   "k": "t",
+   "x": "If you could swap lives with someone here for a day, who would it be?"
+  },
+  {
+   "id": "ch-t-06",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the most childish thing you still do?"
+  },
+  {
+   "id": "ch-t-07",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the worst gift you've ever received?"
+  },
+  {
+   "id": "ch-t-08",
+   "l": "chill",
+   "k": "t",
+   "x": "Have you ever pretended to be sick to skip something? What was it?"
+  },
+  {
+   "id": "ch-t-09",
+   "l": "chill",
+   "k": "t",
+   "x": "What's your most irrational fear?"
+  },
+  {
+   "id": "ch-t-10",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the strangest dream you remember?"
+  },
+  {
+   "id": "ch-t-11",
+   "l": "chill",
+   "k": "t",
+   "x": "Who was your first celebrity crush?"
+  },
+  {
+   "id": "ch-t-12",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the longest you've gone without showering?"
+  },
+  {
+   "id": "ch-t-13",
+   "l": "chill",
+   "k": "t",
+   "x": "What's a lie you told as a kid that you never confessed?"
+  },
+  {
+   "id": "ch-t-14",
+   "l": "chill",
+   "k": "t",
+   "x": "What's your guilty-pleasure TV show?"
+  },
+  {
+   "id": "ch-t-15",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the dumbest way you've ever hurt yourself?"
+  },
+  {
+   "id": "ch-t-16",
+   "l": "chill",
+   "k": "t",
+   "x": "What's something you're secretly proud of?"
+  },
+  {
+   "id": "ch-t-17",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the last thing you searched on your phone?"
+  },
+  {
+   "id": "ch-t-18",
+   "l": "chill",
+   "k": "t",
+   "x": "Which person here would survive the longest in a zombie apocalypse?"
+  },
+  {
+   "id": "ch-t-19",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the worst haircut you've ever had?"
+  },
+  {
+   "id": "ch-t-20",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the most money you've spent on something useless?"
+  },
+  {
+   "id": "ch-t-21",
+   "l": "chill",
+   "k": "t",
+   "x": "What do you do when you're home alone that you'd never do in front of others?"
+  },
+  {
+   "id": "ch-t-22",
+   "l": "chill",
+   "k": "t",
+   "x": "What's a food you pretend to like?"
+  },
+  {
+   "id": "ch-t-23",
+   "l": "chill",
+   "k": "t",
+   "x": "Have you ever laughed at a completely wrong moment?"
+  },
+  {
+   "id": "ch-t-24",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the most trouble you've ever been in with your parents?"
+  },
+  {
+   "id": "ch-t-25",
+   "l": "chill",
+   "k": "t",
+   "x": "What's one thing you'd change about yourself?"
+  },
+  {
+   "id": "ch-t-26",
+   "l": "chill",
+   "k": "t",
+   "x": "What nickname did you have as a kid?"
+  },
+  {
+   "id": "ch-t-27",
+   "l": "chill",
+   "k": "t",
+   "x": "What's the cringiest thing you posted online?"
+  },
+  {
+   "id": "ch-t-28",
+   "l": "chill",
+   "k": "t",
+   "x": "Who in this room do you think talks the most?"
+  },
+  {
+   "id": "ch-t-29",
+   "l": "chill",
+   "k": "t",
+   "x": "What's your worst cooking disaster?"
+  },
+  {
+   "id": "ch-t-30",
+   "l": "chill",
+   "k": "t",
+   "x": "What's something you believed as a kid that was totally wrong?"
+  },
+  {
+   "id": "ch-d-01",
+   "l": "chill",
+   "k": "d",
+   "x": "Do your best impression of someone in this room until someone guesses who it is."
+  },
+  {
+   "id": "ch-d-02",
+   "l": "chill",
+   "k": "d",
+   "x": "Talk in an accent of the group's choice for the next 3 rounds."
+  },
+  {
+   "id": "ch-d-03",
+   "l": "chill",
+   "k": "d",
+   "x": "Show the last photo in your camera roll."
+  },
+  {
+   "id": "ch-d-04",
+   "l": "chill",
+   "k": "d",
+   "x": "Do 15 squats while singing the alphabet."
+  },
+  {
+   "id": "ch-d-05",
+   "l": "chill",
+   "k": "d",
+   "x": "Let {partner} draw a tiny doodle on your hand."
+  },
+  {
+   "id": "ch-d-06",
+   "l": "chill",
+   "k": "d",
+   "x": "Speak only in questions until your next turn."
+  },
+  {
+   "id": "ch-d-07",
+   "l": "chill",
+   "k": "d",
+   "x": "Do your best runway walk across the room."
+  },
+  {
+   "id": "ch-d-08",
+   "l": "chill",
+   "k": "d",
+   "x": "Try to lick your elbow for 10 seconds."
+  },
+  {
+   "id": "ch-d-09",
+   "l": "chill",
+   "k": "d",
+   "x": "Balance a spoon on your nose for 10 seconds."
+  },
+  {
+   "id": "ch-d-10",
+   "l": "chill",
+   "k": "d",
+   "x": "Tell a joke. If nobody laughs, do another one."
+  },
+  {
+   "id": "ch-d-11",
+   "l": "chill",
+   "k": "d",
+   "x": "Let the group pick a new ringtone or wallpaper for you for the rest of the game."
+  },
+  {
+   "id": "ch-d-12",
+   "l": "chill",
+   "k": "d",
+   "x": "Do your best dance move with no music."
+  },
+  {
+   "id": "ch-d-13",
+   "l": "chill",
+   "k": "d",
+   "x": "Imitate your favorite animal for 20 seconds."
+  },
+  {
+   "id": "ch-d-14",
+   "l": "chill",
+   "k": "d",
+   "x": "Say the alphabet backwards as fast as you can."
+  },
+  {
+   "id": "ch-d-15",
+   "l": "chill",
+   "k": "d",
+   "x": "Act like a TV news reporter covering what's happening in this room."
+  },
+  {
+   "id": "ch-d-16",
+   "l": "chill",
+   "k": "d",
+   "x": "Let {partner} style your hair however they want."
+  },
+  {
+   "id": "ch-d-17",
+   "l": "chill",
+   "k": "d",
+   "x": "Hold a plank for 30 seconds while the group tries to make you laugh."
+  },
+  {
+   "id": "ch-d-18",
+   "l": "chill",
+   "k": "d",
+   "x": "Sing the chorus of the last song you listened to."
+  },
+  {
+   "id": "ch-d-19",
+   "l": "chill",
+   "k": "d",
+   "x": "Speak in a whisper until your next turn."
+  },
+  {
+   "id": "ch-d-20",
+   "l": "chill",
+   "k": "d",
+   "x": "Do an infomercial selling the object closest to you."
+  },
+  {
+   "id": "ch-d-21",
+   "l": "chill",
+   "k": "d",
+   "x": "Give a 30-second motivational speech about socks."
+  },
+  {
+   "id": "ch-d-22",
+   "l": "chill",
+   "k": "d",
+   "x": "Make the ugliest face you can and hold it for 10 seconds."
+  },
+  {
+   "id": "ch-d-23",
+   "l": "chill",
+   "k": "d",
+   "x": "Swap one piece of clothing with {partner} until the next round."
+  },
+  {
+   "id": "ch-d-24",
+   "l": "chill",
+   "k": "d",
+   "x": "Pretend you're a robot until your next turn."
+  },
+  {
+   "id": "ch-d-25",
+   "l": "chill",
+   "k": "d",
+   "x": "Name 10 fruits in 15 seconds."
+  },
+  {
+   "id": "ch-d-26",
+   "l": "chill",
+   "k": "d",
+   "x": "Keep an ice cube (or something cold) in your hand until it melts or the round ends."
+  },
+  {
+   "id": "ch-d-27",
+   "l": "chill",
+   "k": "d",
+   "x": "Compliment every player in a different accent."
+  },
+  {
+   "id": "ch-d-28",
+   "l": "chill",
+   "k": "d",
+   "x": "Hop on one leg until it's your turn again."
+  },
+  {
+   "id": "ch-d-29",
+   "l": "chill",
+   "k": "d",
+   "x": "Make up a short rap about {partner}."
+  },
+  {
+   "id": "ch-d-30",
+   "l": "chill",
+   "k": "d",
+   "x": "Text a friend 'I know what you did' and show the reply."
+  },
+  {
+   "id": "pa-t-01",
+   "l": "party",
+   "k": "t",
+   "x": "What's the most embarrassing thing you've done while drunk or super tired?"
+  },
+  {
+   "id": "pa-t-02",
+   "l": "party",
+   "k": "t",
+   "x": "What's the biggest secret you've kept from your parents?"
+  },
+  {
+   "id": "pa-t-03",
+   "l": "party",
+   "k": "t",
+   "x": "Who here would you call to help you hide a body?"
+  },
+  {
+   "id": "pa-t-04",
+   "l": "party",
+   "k": "t",
+   "x": "What's the worst date you've ever been on?"
+  },
+  {
+   "id": "pa-t-05",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever stalked an ex online? What did you find?"
+  },
+  {
+   "id": "pa-t-06",
+   "l": "party",
+   "k": "t",
+   "x": "What's the meanest thing you've ever said about someone in this room?"
+  },
+  {
+   "id": "pa-t-07",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever been caught doing something you shouldn't?"
+  },
+  {
+   "id": "pa-t-08",
+   "l": "party",
+   "k": "t",
+   "x": "What's the worst lie you've told to get out of plans?"
+  },
+  {
+   "id": "pa-t-09",
+   "l": "party",
+   "k": "t",
+   "x": "What's the most illegal thing you've ever done?"
+  },
+  {
+   "id": "pa-t-10",
+   "l": "party",
+   "k": "t",
+   "x": "Who in this room would you least want to be stuck in an elevator with?"
+  },
+  {
+   "id": "pa-t-11",
+   "l": "party",
+   "k": "t",
+   "x": "What's a rumor you spread that turned out to be false?"
+  },
+  {
+   "id": "pa-t-12",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever read someone else's messages without them knowing?"
+  },
+  {
+   "id": "pa-t-13",
+   "l": "party",
+   "k": "t",
+   "x": "What's the longest you've ghosted someone?"
+  },
+  {
+   "id": "pa-t-14",
+   "l": "party",
+   "k": "t",
+   "x": "What's the most embarrassing thing in your search history?"
+  },
+  {
+   "id": "pa-t-15",
+   "l": "party",
+   "k": "t",
+   "x": "Which friend's partner have you secretly not liked?"
+  },
+  {
+   "id": "pa-t-16",
+   "l": "party",
+   "k": "t",
+   "x": "What's the wildest thing you've done on a night out?"
+  },
+  {
+   "id": "pa-t-17",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever cheated on a test or in a game?"
+  },
+  {
+   "id": "pa-t-18",
+   "l": "party",
+   "k": "t",
+   "x": "What's your biggest red flag?"
+  },
+  {
+   "id": "pa-t-19",
+   "l": "party",
+   "k": "t",
+   "x": "What's the most awkward text you've sent to the wrong person?"
+  },
+  {
+   "id": "pa-t-20",
+   "l": "party",
+   "k": "t",
+   "x": "Who here has the worst taste in music?"
+  },
+  {
+   "id": "pa-t-21",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever pretended to like a gift and then sold or regifted it?"
+  },
+  {
+   "id": "pa-t-22",
+   "l": "party",
+   "k": "t",
+   "x": "What's the pettiest thing you've ever done?"
+  },
+  {
+   "id": "pa-t-23",
+   "l": "party",
+   "k": "t",
+   "x": "What's something you've done that you'd never want your boss to know?"
+  },
+  {
+   "id": "pa-t-24",
+   "l": "party",
+   "k": "t",
+   "x": "Who in this room is most likely to become famous? Who is least likely?"
+  },
+  {
+   "id": "pa-t-25",
+   "l": "party",
+   "k": "t",
+   "x": "What's the biggest mistake you've made in a relationship?"
+  },
+  {
+   "id": "pa-t-26",
+   "l": "party",
+   "k": "t",
+   "x": "Have you ever had a crush on a friend's sibling?"
+  },
+  {
+   "id": "pa-t-27",
+   "l": "party",
+   "k": "t",
+   "x": "What's the most you've ever cried over something silly?"
+  },
+  {
+   "id": "pa-t-28",
+   "l": "party",
+   "k": "t",
+   "x": "Rank everyone here from best to worst dressed tonight."
+  },
+  {
+   "id": "pa-t-29",
+   "l": "party",
+   "k": "t",
+   "x": "What's a secret talent nobody here knows about?"
+  },
+  {
+   "id": "pa-t-30",
+   "l": "party",
+   "k": "t",
+   "x": "What's the last thing you lied about?"
+  },
+  {
+   "id": "pa-d-01",
+   "l": "party",
+   "k": "d",
+   "x": "Let the group read your last 5 sent messages out loud."
+  },
+  {
+   "id": "pa-d-02",
+   "l": "party",
+   "k": "d",
+   "x": "Call a random contact and sing them 'Happy Birthday'."
+  },
+  {
+   "id": "pa-d-03",
+   "l": "party",
+   "k": "d",
+   "x": "Post a story with a caption the group chooses."
+  },
+  {
+   "id": "pa-d-04",
+   "l": "party",
+   "k": "d",
+   "x": "Let {partner} send a message to anyone in your contacts (you can veto once)."
+  },
+  {
+   "id": "pa-d-05",
+   "l": "party",
+   "k": "d",
+   "x": "Do your most dramatic fake cry for 20 seconds."
+  },
+  {
+   "id": "pa-d-06",
+   "l": "party",
+   "k": "d",
+   "x": "Show your screen time from this week."
+  },
+  {
+   "id": "pa-d-07",
+   "l": "party",
+   "k": "d",
+   "x": "Talk like a pirate until your next turn."
+  },
+  {
+   "id": "pa-d-08",
+   "l": "party",
+   "k": "d",
+   "x": "Let the group go through your photos for 30 seconds."
+  },
+  {
+   "id": "pa-d-09",
+   "l": "party",
+   "k": "d",
+   "x": "Prank call a friend and keep them on the line for 30 seconds."
+  },
+  {
+   "id": "pa-d-10",
+   "l": "party",
+   "k": "d",
+   "x": "Twerk for 15 seconds."
+  },
+  {
+   "id": "pa-d-11",
+   "l": "party",
+   "k": "d",
+   "x": "Let {partner} give you a new nickname that everyone must use for the rest of the game."
+  },
+  {
+   "id": "pa-d-12",
+   "l": "party",
+   "k": "d",
+   "x": "Do a dramatic reading of your last text conversation."
+  },
+  {
+   "id": "pa-d-13",
+   "l": "party",
+   "k": "d",
+   "x": "Show the most recent screenshot on your phone."
+  },
+  {
+   "id": "pa-d-14",
+   "l": "party",
+   "k": "d",
+   "x": "Let the group pick an emoji you must reply with to your next 3 messages."
+  },
+  {
+   "id": "pa-d-15",
+   "l": "party",
+   "k": "d",
+   "x": "Serenade {partner} with a love song of the group's choice."
+  },
+  {
+   "id": "pa-d-16",
+   "l": "party",
+   "k": "d",
+   "x": "Act out a famous movie scene and let others guess it."
+  },
+  {
+   "id": "pa-d-17",
+   "l": "party",
+   "k": "d",
+   "x": "Do your best stand-up comedy bit for 1 minute."
+  },
+  {
+   "id": "pa-d-18",
+   "l": "party",
+   "k": "d",
+   "x": "Let someone tickle you for 10 seconds without laughing."
+  },
+  {
+   "id": "pa-d-19",
+   "l": "party",
+   "k": "d",
+   "x": "Eat a spoonful of something the group picks from the kitchen."
+  },
+  {
+   "id": "pa-d-20",
+   "l": "party",
+   "k": "d",
+   "x": "Change your profile picture to one the group picks for 24 hours."
+  },
+  {
+   "id": "pa-d-21",
+   "l": "party",
+   "k": "d",
+   "x": "Send a voice note to your best friend singing a song."
+  },
+  {
+   "id": "pa-d-22",
+   "l": "party",
+   "k": "d",
+   "x": "Swap phones with {partner} for one round."
+  },
+  {
+   "id": "pa-d-23",
+   "l": "party",
+   "k": "d",
+   "x": "Wear your clothes inside out until the end of the game."
+  },
+  {
+   "id": "pa-d-24",
+   "l": "party",
+   "k": "d",
+   "x": "Let the group write a word on your forehead with a (washable) marker."
+  },
+  {
+   "id": "pa-d-25",
+   "l": "party",
+   "k": "d",
+   "x": "Do your best impression of {partner} flirting."
+  },
+  {
+   "id": "pa-d-26",
+   "l": "party",
+   "k": "d",
+   "x": "Recreate your most embarrassing selfie face and take a photo."
+  },
+  {
+   "id": "pa-d-27",
+   "l": "party",
+   "k": "d",
+   "x": "Give {partner} a 30-second shoulder massage."
+  },
+  {
+   "id": "pa-d-28",
+   "l": "party",
+   "k": "d",
+   "x": "Try to make everyone laugh within 30 seconds. If you fail, do 10 push-ups."
+  },
+  {
+   "id": "pa-d-29",
+   "l": "party",
+   "k": "d",
+   "x": "Read the last thing you copied to your clipboard out loud."
+  },
+  {
+   "id": "pa-d-30",
+   "l": "party",
+   "k": "d",
+   "x": "Let the group choose your next status or bio for a day."
+  },
+  {
+   "id": "fl-t-01",
+   "l": "flirty",
+   "k": "t",
+   "x": "Who here would you go on a date with?"
+  },
+  {
+   "id": "fl-t-02",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's the first thing you notice in someone you're attracted to?"
+  },
+  {
+   "id": "fl-t-03",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's your biggest turn-on in a personality?"
+  },
+  {
+   "id": "fl-t-04",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever had a crush on someone in this room?"
+  },
+  {
+   "id": "fl-t-05",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's the cheesiest pick-up line that actually worked on you?"
+  },
+  {
+   "id": "fl-t-06",
+   "l": "flirty",
+   "k": "t",
+   "x": "Describe your perfect first date."
+  },
+  {
+   "id": "fl-t-07",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's the most romantic thing someone has done for you?"
+  },
+  {
+   "id": "fl-t-08",
+   "l": "flirty",
+   "k": "t",
+   "x": "Who was your last crush, and do they know?"
+  },
+  {
+   "id": "fl-t-09",
+   "l": "flirty",
+   "k": "t",
+   "x": "What do you find most attractive about {partner}?"
+  },
+  {
+   "id": "fl-t-10",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever sent a flirty text and instantly regretted it?"
+  },
+  {
+   "id": "fl-t-11",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's your love language?"
+  },
+  {
+   "id": "fl-t-12",
+   "l": "flirty",
+   "k": "t",
+   "x": "Would you rather get a long hug or a slow kiss?"
+  },
+  {
+   "id": "fl-t-13",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's your biggest turn-off on a date?"
+  },
+  {
+   "id": "fl-t-14",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever fallen for someone you shouldn't have?"
+  },
+  {
+   "id": "fl-t-15",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's the boldest move you've ever made on someone?"
+  },
+  {
+   "id": "fl-t-16",
+   "l": "flirty",
+   "k": "t",
+   "x": "If you had to date someone in this room, who would it be and why?"
+  },
+  {
+   "id": "fl-t-17",
+   "l": "flirty",
+   "k": "t",
+   "x": "What compliment makes you blush every time?"
+  },
+  {
+   "id": "fl-t-18",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever had a dream about someone here?"
+  },
+  {
+   "id": "fl-t-19",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's your most memorable kiss?"
+  },
+  {
+   "id": "fl-t-20",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's something that instantly makes someone more attractive to you?"
+  },
+  {
+   "id": "fl-t-21",
+   "l": "flirty",
+   "k": "t",
+   "x": "How many people have you kissed?"
+  },
+  {
+   "id": "fl-t-22",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever been in love with two people at once?"
+  },
+  {
+   "id": "fl-t-23",
+   "l": "flirty",
+   "k": "t",
+   "x": "What song would you play to set the mood?"
+  },
+  {
+   "id": "fl-t-24",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's the most romantic place you've ever kissed someone?"
+  },
+  {
+   "id": "fl-t-25",
+   "l": "flirty",
+   "k": "t",
+   "x": "Would you date someone younger or older than you? By how much?"
+  },
+  {
+   "id": "fl-t-26",
+   "l": "flirty",
+   "k": "t",
+   "x": "Have you ever made the first move? How did it go?"
+  },
+  {
+   "id": "fl-t-27",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's one thing you'd want {partner} to know about you?"
+  },
+  {
+   "id": "fl-t-28",
+   "l": "flirty",
+   "k": "t",
+   "x": "Do you believe in love at first sight? Has it happened to you?"
+  },
+  {
+   "id": "fl-t-29",
+   "l": "flirty",
+   "k": "t",
+   "x": "Who here gives off the most flirty vibes?"
+  },
+  {
+   "id": "fl-t-30",
+   "l": "flirty",
+   "k": "t",
+   "x": "What's your secret flirting technique?"
+  },
+  {
+   "id": "fl-d-01",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} your best pick-up line, with eye contact."
+  },
+  {
+   "id": "fl-d-02",
+   "l": "flirty",
+   "k": "d",
+   "x": "Hold eye contact with {partner} for 30 seconds without laughing."
+  },
+  {
+   "id": "fl-d-03",
+   "l": "flirty",
+   "k": "d",
+   "x": "Whisper something sweet in {partner}'s ear."
+  },
+  {
+   "id": "fl-d-04",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} a compliment about their looks and one about their personality."
+  },
+  {
+   "id": "fl-d-05",
+   "l": "flirty",
+   "k": "d",
+   "x": "Slow dance with {partner} for 30 seconds."
+  },
+  {
+   "id": "fl-d-06",
+   "l": "flirty",
+   "k": "d",
+   "x": "Hold hands with {partner} until your next turn."
+  },
+  {
+   "id": "fl-d-07",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} a kiss on the cheek."
+  },
+  {
+   "id": "fl-d-08",
+   "l": "flirty",
+   "k": "d",
+   "x": "Describe {partner} as if you're writing their dating profile."
+  },
+  {
+   "id": "fl-d-09",
+   "l": "flirty",
+   "k": "d",
+   "x": "Sit on {partner}'s lap until your next turn."
+  },
+  {
+   "id": "fl-d-10",
+   "l": "flirty",
+   "k": "d",
+   "x": "Send a flirty emoji to your last crush."
+  },
+  {
+   "id": "fl-d-11",
+   "l": "flirty",
+   "k": "d",
+   "x": "Let {partner} read your last conversation with a crush."
+  },
+  {
+   "id": "fl-d-12",
+   "l": "flirty",
+   "k": "d",
+   "x": "Write a 4-line love poem for {partner} and read it out loud."
+  },
+  {
+   "id": "fl-d-13",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} a 1-minute hand massage."
+  },
+  {
+   "id": "fl-d-14",
+   "l": "flirty",
+   "k": "d",
+   "x": "Act out how you would ask {partner} out on a date."
+  },
+  {
+   "id": "fl-d-15",
+   "l": "flirty",
+   "k": "d",
+   "x": "Recreate a romantic movie scene with {partner}."
+  },
+  {
+   "id": "fl-d-16",
+   "l": "flirty",
+   "k": "d",
+   "x": "Flirt with {partner} using only your eyes for 20 seconds."
+  },
+  {
+   "id": "fl-d-17",
+   "l": "flirty",
+   "k": "d",
+   "x": "Do your sexiest walk across the room."
+  },
+  {
+   "id": "fl-d-18",
+   "l": "flirty",
+   "k": "d",
+   "x": "Hug {partner} for 20 seconds."
+  },
+  {
+   "id": "fl-d-19",
+   "l": "flirty",
+   "k": "d",
+   "x": "Let {partner} choose a song and dance to it for them."
+  },
+  {
+   "id": "fl-d-20",
+   "l": "flirty",
+   "k": "d",
+   "x": "Say 3 things you'd do on a perfect date with {partner}."
+  },
+  {
+   "id": "fl-d-21",
+   "l": "flirty",
+   "k": "d",
+   "x": "Rest your head on {partner}'s shoulder until your next turn."
+  },
+  {
+   "id": "fl-d-22",
+   "l": "flirty",
+   "k": "d",
+   "x": "Draw a heart on {partner}'s hand."
+  },
+  {
+   "id": "fl-d-23",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} a nickname and use it in a flirty voice."
+  },
+  {
+   "id": "fl-d-24",
+   "l": "flirty",
+   "k": "d",
+   "x": "Feed {partner} a snack without using your hands."
+  },
+  {
+   "id": "fl-d-25",
+   "l": "flirty",
+   "k": "d",
+   "x": "Wink at {partner} every time they speak until your next turn."
+  },
+  {
+   "id": "fl-d-26",
+   "l": "flirty",
+   "k": "d",
+   "x": "Tell {partner} what your first impression of them was."
+  },
+  {
+   "id": "fl-d-27",
+   "l": "flirty",
+   "k": "d",
+   "x": "Read your last sent message out loud in your most seductive voice."
+  },
+  {
+   "id": "fl-d-28",
+   "l": "flirty",
+   "k": "d",
+   "x": "Compliment {partner} in 3 different languages."
+  },
+  {
+   "id": "fl-d-29",
+   "l": "flirty",
+   "k": "d",
+   "x": "Let {partner} take a selfie with you, pose of their choice."
+  },
+  {
+   "id": "fl-d-30",
+   "l": "flirty",
+   "k": "d",
+   "x": "Give {partner} a kiss on the hand like royalty."
+  },
+  {
+   "id": "sp-t-01",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's your biggest fantasy that you've never told anyone?"
+  },
+  {
+   "id": "sp-t-02",
+   "l": "spicy",
+   "k": "t",
+   "x": "Where's the most unusual place you've hooked up?"
+  },
+  {
+   "id": "sp-t-03",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the most attractive thing about {partner}'s body?"
+  },
+  {
+   "id": "sp-t-04",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever sent a spicy photo? Did you regret it?"
+  },
+  {
+   "id": "sp-t-05",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's something you'd want to try in bed but never asked for?"
+  },
+  {
+   "id": "sp-t-06",
+   "l": "spicy",
+   "k": "t",
+   "x": "When was the last time you hooked up with someone?"
+  },
+  {
+   "id": "sp-t-07",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever had a friends-with-benefits situation?"
+  },
+  {
+   "id": "sp-t-08",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's your favorite place to be kissed?"
+  },
+  {
+   "id": "sp-t-09",
+   "l": "spicy",
+   "k": "t",
+   "x": "Who here do you think is the best kisser?"
+  },
+  {
+   "id": "sp-t-10",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the most embarrassing thing that happened during a hookup?"
+  },
+  {
+   "id": "sp-t-11",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever been caught in an intimate moment?"
+  },
+  {
+   "id": "sp-t-12",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's your biggest turn-on?"
+  },
+  {
+   "id": "sp-t-13",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever had a one-night stand? Would you again?"
+  },
+  {
+   "id": "sp-t-14",
+   "l": "spicy",
+   "k": "t",
+   "x": "Would you rather be dominant or submissive?"
+  },
+  {
+   "id": "sp-t-15",
+   "l": "spicy",
+   "k": "t",
+   "x": "What outfit makes you feel the sexiest?"
+  },
+  {
+   "id": "sp-t-16",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever had a crush on someone's partner?"
+  },
+  {
+   "id": "sp-t-17",
+   "l": "spicy",
+   "k": "t",
+   "x": "On a scale of 1–10, how adventurous are you in the bedroom?"
+  },
+  {
+   "id": "sp-t-18",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the longest you've gone without any physical intimacy?"
+  },
+  {
+   "id": "sp-t-19",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever kissed someone of the same gender?"
+  },
+  {
+   "id": "sp-t-20",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the wildest thing you've done to get someone's attention?"
+  },
+  {
+   "id": "sp-t-21",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the sexiest thing someone has ever whispered to you?"
+  },
+  {
+   "id": "sp-t-22",
+   "l": "spicy",
+   "k": "t",
+   "x": "Would you hook up with {partner} if no one would ever find out?"
+  },
+  {
+   "id": "sp-t-23",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever faked something to make someone feel good?"
+  },
+  {
+   "id": "sp-t-24",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the most daring message you've ever sent?"
+  },
+  {
+   "id": "sp-t-25",
+   "l": "spicy",
+   "k": "t",
+   "x": "Lights on or lights off?"
+  },
+  {
+   "id": "sp-t-26",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's your secret weakness that makes you melt?"
+  },
+  {
+   "id": "sp-t-27",
+   "l": "spicy",
+   "k": "t",
+   "x": "Have you ever thought about someone else while with your partner?"
+  },
+  {
+   "id": "sp-t-28",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's the riskiest place you'd want to kiss someone?"
+  },
+  {
+   "id": "sp-t-29",
+   "l": "spicy",
+   "k": "t",
+   "x": "Morning, afternoon or night: when are you in the mood most?"
+  },
+  {
+   "id": "sp-t-30",
+   "l": "spicy",
+   "k": "t",
+   "x": "What's one thing that instantly kills the mood for you?"
+  },
+  {
+   "id": "sp-d-01",
+   "l": "spicy",
+   "k": "d",
+   "x": "Kiss {partner} on the neck."
+  },
+  {
+   "id": "sp-d-02",
+   "l": "spicy",
+   "k": "d",
+   "x": "Give {partner} a sensual 1-minute back massage."
+  },
+  {
+   "id": "sp-d-03",
+   "l": "spicy",
+   "k": "d",
+   "x": "Whisper your biggest fantasy in {partner}'s ear."
+  },
+  {
+   "id": "sp-d-04",
+   "l": "spicy",
+   "k": "d",
+   "x": "Let {partner} kiss you anywhere above the shoulders."
+  },
+  {
+   "id": "sp-d-05",
+   "l": "spicy",
+   "k": "d",
+   "x": "Do a 20-second seductive dance for {partner}."
+  },
+  {
+   "id": "sp-d-06",
+   "l": "spicy",
+   "k": "d",
+   "x": "Kiss {partner} on the lips for 5 seconds (or the cheek, your choice)."
+  },
+  {
+   "id": "sp-d-07",
+   "l": "spicy",
+   "k": "d",
+   "x": "Blindfold yourself and guess who {partner} is by touching only their face."
+  },
+  {
+   "id": "sp-d-08",
+   "l": "spicy",
+   "k": "d",
+   "x": "Take off one piece of clothing (accessories don't count)."
+  },
+  {
+   "id": "sp-d-09",
+   "l": "spicy",
+   "k": "d",
+   "x": "Let {partner} write a word on your body with lipstick or marker."
+  },
+  {
+   "id": "sp-d-10",
+   "l": "spicy",
+   "k": "d",
+   "x": "Show your last 3 emojis sent to a crush."
+  },
+  {
+   "id": "sp-d-11",
+   "l": "spicy",
+   "k": "d",
+   "x": "Describe in detail how you'd kiss {partner}."
+  },
+  {
+   "id": "sp-d-12",
+   "l": "spicy",
+   "k": "d",
+   "x": "Bite your lip and stare at {partner} for 15 seconds."
+  },
+  {
+   "id": "sp-d-13",
+   "l": "spicy",
+   "k": "d",
+   "x": "Sit in {partner}'s lap facing them for one round."
+  },
+  {
+   "id": "sp-d-14",
+   "l": "spicy",
+   "k": "d",
+   "x": "Let {partner} give you a hickey-free neck kiss."
+  },
+  {
+   "id": "sp-d-15",
+   "l": "spicy",
+   "k": "d",
+   "x": "Pass an ice cube from your mouth to {partner}'s mouth."
+  },
+  {
+   "id": "sp-d-16",
+   "l": "spicy",
+   "k": "d",
+   "x": "Moan {partner}'s name in the most dramatic way possible."
+  },
+  {
+   "id": "sp-d-17",
+   "l": "spicy",
+   "k": "d",
+   "x": "Trace a line down {partner}'s arm with your finger, slowly."
+  },
+  {
+   "id": "sp-d-18",
+   "l": "spicy",
+   "k": "d",
+   "x": "Act out your sexiest 'come here' look to {partner}."
+  },
+  {
+   "id": "sp-d-19",
+   "l": "spicy",
+   "k": "d",
+   "x": "Let {partner} choose where you have to kiss them (above the waist)."
+  },
+  {
+   "id": "sp-d-20",
+   "l": "spicy",
+   "k": "d",
+   "x": "Read the last flirty message you received out loud."
+  },
+  {
+   "id": "sp-d-21",
+   "l": "spicy",
+   "k": "d",
+   "x": "Do your best lap-dance impression on a chair for 15 seconds."
+  },
+  {
+   "id": "sp-d-22",
+   "l": "spicy",
+   "k": "d",
+   "x": "Remove {partner}'s sock using only your mouth."
+  },
+  {
+   "id": "sp-d-23",
+   "l": "spicy",
+   "k": "d",
+   "x": "Kiss the person who you think is the hottest here (or tell them)."
+  },
+  {
+   "id": "sp-d-24",
+   "l": "spicy",
+   "k": "d",
+   "x": "Lie down and let {partner} trace a heart on your back."
+  },
+  {
+   "id": "sp-d-25",
+   "l": "spicy",
+   "k": "d",
+   "x": "Give {partner} 3 kisses: hand, cheek, and a place of their choice above the neck."
+  },
+  {
+   "id": "sp-d-26",
+   "l": "spicy",
+   "k": "d",
+   "x": "Swap a piece of clothing with {partner} right here."
+  },
+  {
+   "id": "sp-d-27",
+   "l": "spicy",
+   "k": "d",
+   "x": "Close your eyes; {partner} touches you somewhere (above the waist) and you guess where."
+  },
+  {
+   "id": "sp-d-28",
+   "l": "spicy",
+   "k": "d",
+   "x": "Say the sexiest sentence you can think of to {partner}."
+  },
+  {
+   "id": "sp-d-29",
+   "l": "spicy",
+   "k": "d",
+   "x": "Tell {partner} which part of them you'd kiss first."
+  },
+  {
+   "id": "sp-d-30",
+   "l": "spicy",
+   "k": "d",
+   "x": "Let {partner} give you a body shot of whipped cream or chocolate on your hand and lick it off."
+  },
+  {
+   "id": "ex-t-01",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the most intense thing you've ever done in bed?"
+  },
+  {
+   "id": "ex-t-02",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever had a threesome or wanted one? With who here?"
+  },
+  {
+   "id": "ex-t-03",
+   "l": "extreme",
+   "k": "t",
+   "x": "Tell us about your wildest hookup, in detail."
+  },
+  {
+   "id": "ex-t-04",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the kinkiest thing you're into?"
+  },
+  {
+   "id": "ex-t-05",
+   "l": "extreme",
+   "k": "t",
+   "x": "Who in this room would you most want to spend the night with?"
+  },
+  {
+   "id": "ex-t-06",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's a fantasy you'd only admit to tonight?"
+  },
+  {
+   "id": "ex-t-07",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever hooked up with someone in this room?"
+  },
+  {
+   "id": "ex-t-08",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's your body count? (Honest answer or penalty.)"
+  },
+  {
+   "id": "ex-t-09",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever role-played? What was the role?"
+  },
+  {
+   "id": "ex-t-10",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the riskiest public place you've gotten intimate?"
+  },
+  {
+   "id": "ex-t-11",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the dirtiest text you've ever sent?"
+  },
+  {
+   "id": "ex-t-12",
+   "l": "extreme",
+   "k": "t",
+   "x": "Would you ever try an open relationship?"
+  },
+  {
+   "id": "ex-t-13",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever filmed or photographed an intimate moment?"
+  },
+  {
+   "id": "ex-t-14",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's something you've done in bed you'd never tell your friends — until now?"
+  },
+  {
+   "id": "ex-t-15",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the most people you've kissed in one night?"
+  },
+  {
+   "id": "ex-t-16",
+   "l": "extreme",
+   "k": "t",
+   "x": "Rate {partner}'s kissing skills, if you know them. If not, guess."
+  },
+  {
+   "id": "ex-t-17",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever hooked up with an ex after the breakup?"
+  },
+  {
+   "id": "ex-t-18",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's your favorite position and why?"
+  },
+  {
+   "id": "ex-t-19",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever used toys? Which is your favorite?"
+  },
+  {
+   "id": "ex-t-20",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the fastest you've gone from meeting someone to hooking up?"
+  },
+  {
+   "id": "ex-t-21",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever been with someone much older or younger?"
+  },
+  {
+   "id": "ex-t-22",
+   "l": "extreme",
+   "k": "t",
+   "x": "What would you let {partner} do to you tonight?"
+  },
+  {
+   "id": "ex-t-23",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the biggest secret about your love life?"
+  },
+  {
+   "id": "ex-t-24",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's one thing you've done that you'd want to do again tonight?"
+  },
+  {
+   "id": "ex-t-25",
+   "l": "extreme",
+   "k": "t",
+   "x": "Have you ever had a crush on a teacher, boss or coworker and acted on it?"
+  },
+  {
+   "id": "ex-t-26",
+   "l": "extreme",
+   "k": "t",
+   "x": "Tell us about the time you were most turned on in public."
+  },
+  {
+   "id": "ex-t-27",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's a rule you have in bed that you'd break for the right person?"
+  },
+  {
+   "id": "ex-t-28",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the naughtiest thing you've ever done at a party?"
+  },
+  {
+   "id": "ex-t-29",
+   "l": "extreme",
+   "k": "t",
+   "x": "Would you rather have {partner} kiss you or undress you?"
+  },
+  {
+   "id": "ex-t-30",
+   "l": "extreme",
+   "k": "t",
+   "x": "What's the wildest location on your 'someday' list?"
+  },
+  {
+   "id": "ex-d-01",
+   "l": "extreme",
+   "k": "d",
+   "x": "Make out with {partner} for 10 seconds (or take a penalty)."
+  },
+  {
+   "id": "ex-d-02",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let {partner} kiss you wherever they want (above the waist) for 10 seconds."
+  },
+  {
+   "id": "ex-d-03",
+   "l": "extreme",
+   "k": "d",
+   "x": "Take off two pieces of clothing (accessories don't count)."
+  },
+  {
+   "id": "ex-d-04",
+   "l": "extreme",
+   "k": "d",
+   "x": "Give {partner} a lap dance for 30 seconds."
+  },
+  {
+   "id": "ex-d-05",
+   "l": "extreme",
+   "k": "d",
+   "x": "Go into another room with {partner} for 1 minute. What happens there stays there."
+  },
+  {
+   "id": "ex-d-06",
+   "l": "extreme",
+   "k": "d",
+   "x": "Kiss {partner} like you're in a movie's final scene."
+  },
+  {
+   "id": "ex-d-07",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let {partner} blindfold you and kiss you three times anywhere they choose (above the waist)."
+  },
+  {
+   "id": "ex-d-08",
+   "l": "extreme",
+   "k": "d",
+   "x": "Lick something sweet off {partner}'s neck."
+  },
+  {
+   "id": "ex-d-09",
+   "l": "extreme",
+   "k": "d",
+   "x": "Play 7 minutes in heaven with {partner} (shortened to 2 minutes)."
+  },
+  {
+   "id": "ex-d-10",
+   "l": "extreme",
+   "k": "d",
+   "x": "Remove one item of {partner}'s clothing using only your teeth."
+  },
+  {
+   "id": "ex-d-11",
+   "l": "extreme",
+   "k": "d",
+   "x": "Whisper to {partner} exactly what you'd do with them tonight."
+  },
+  {
+   "id": "ex-d-12",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let the group choose who you have to kiss."
+  },
+  {
+   "id": "ex-d-13",
+   "l": "extreme",
+   "k": "d",
+   "x": "Kiss {partner} for 15 seconds, without using your hands."
+  },
+  {
+   "id": "ex-d-14",
+   "l": "extreme",
+   "k": "d",
+   "x": "Do a slow striptease of one item of clothing for {partner}."
+  },
+  {
+   "id": "ex-d-15",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let {partner} give you a body shot (whipped cream or chocolate) and lick it off your neck."
+  },
+  {
+   "id": "ex-d-16",
+   "l": "extreme",
+   "k": "d",
+   "x": "Show the most daring photo in your phone to {partner} only."
+  },
+  {
+   "id": "ex-d-17",
+   "l": "extreme",
+   "k": "d",
+   "x": "Lie on the floor and let {partner} kiss a trail from your hand to your shoulder."
+  },
+  {
+   "id": "ex-d-18",
+   "l": "extreme",
+   "k": "d",
+   "x": "Body-to-body slow dance with {partner} for one full song chorus."
+  },
+  {
+   "id": "ex-d-19",
+   "l": "extreme",
+   "k": "d",
+   "x": "Kiss {partner}'s stomach."
+  },
+  {
+   "id": "ex-d-20",
+   "l": "extreme",
+   "k": "d",
+   "x": "Tie {partner}'s hands with a scarf and whisper your fantasy."
+  },
+  {
+   "id": "ex-d-21",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let {partner} choose: kiss, bite or lick — and where (above the waist)."
+  },
+  {
+   "id": "ex-d-22",
+   "l": "extreme",
+   "k": "d",
+   "x": "Pass a piece of fruit to {partner} mouth-to-mouth."
+  },
+  {
+   "id": "ex-d-23",
+   "l": "extreme",
+   "k": "d",
+   "x": "Sit blindfolded while {partner} touches you; say 'stop' when it's too much."
+  },
+  {
+   "id": "ex-d-24",
+   "l": "extreme",
+   "k": "d",
+   "x": "Recreate your favorite position with {partner}, fully clothed, for 5 seconds."
+  },
+  {
+   "id": "ex-d-25",
+   "l": "extreme",
+   "k": "d",
+   "x": "Send a spicy message to someone the group chooses (they get one veto)."
+  },
+  {
+   "id": "ex-d-26",
+   "l": "extreme",
+   "k": "d",
+   "x": "Kiss the two people you find hottest here."
+  },
+  {
+   "id": "ex-d-27",
+   "l": "extreme",
+   "k": "d",
+   "x": "Let {partner} write their name somewhere on your body."
+  },
+  {
+   "id": "ex-d-28",
+   "l": "extreme",
+   "k": "d",
+   "x": "Spend the rest of the round sitting on {partner}'s lap, their hands on your waist."
+  },
+  {
+   "id": "ex-d-29",
+   "l": "extreme",
+   "k": "d",
+   "x": "Give {partner} a kiss in a place nobody has kissed them tonight."
+  },
+  {
+   "id": "ex-d-30",
+   "l": "extreme",
+   "k": "d",
+   "x": "Swap shirts with {partner} — right here, right now."
+  }
+ ],
+ "penalties": [
+  {
+   "id": "pen-01",
+   "x": "Do 20 squats while everyone counts."
+  },
+  {
+   "id": "pen-02",
+   "x": "Let the group post a story from your phone."
+  },
+  {
+   "id": "pen-03",
+   "x": "Wear a sock on your hand for the next 3 rounds."
+  },
+  {
+   "id": "pen-04",
+   "x": "Let the next player pick your next dare."
+  },
+  {
+   "id": "pen-05",
+   "x": "Hold a plank for 45 seconds."
+  },
+  {
+   "id": "pen-06",
+   "x": "Text your mom 'I have something to confess…' and wait 30 seconds before explaining."
+  },
+  {
+   "id": "pen-07",
+   "x": "Talk in the third person until your next turn."
+  },
+  {
+   "id": "pen-08",
+   "x": "Let someone draw a moustache on you (washable)."
+  },
+  {
+   "id": "pen-09",
+   "x": "Eat a spoonful of something the group picks."
+  },
+  {
+   "id": "pen-10",
+   "x": "Sing a song of the group's choice, loud."
+  },
+  {
+   "id": "pen-11",
+   "x": "Give your phone to the person on your left for one round."
+  },
+  {
+   "id": "pen-12",
+   "x": "Do your best chicken impression for 20 seconds. You earned it."
+  },
+  {
+   "id": "pen-13",
+   "x": "Answer the next truth for the player after you too."
+  },
+  {
+   "id": "pen-14",
+   "x": "Let the group change your phone wallpaper until tomorrow."
+  },
+  {
+   "id": "pen-15",
+   "x": "Speak only in rhymes until your next turn."
+  },
+  {
+   "id": "pen-16",
+   "x": "Do 10 push-ups. Knees allowed, judgement included."
+  },
+  {
+   "id": "pen-17",
+   "x": "Call someone and tell them a joke. No explaining."
+  },
+  {
+   "id": "pen-18",
+   "x": "Let everyone ask you one yes/no question. Answer honestly."
+  },
+  {
+   "id": "pen-19",
+   "x": "Wear your shoes on the wrong feet for 3 rounds."
+  },
+  {
+   "id": "pen-20",
+   "x": "Compliment every single player. Make it sound sincere."
+  }
+ ]
+}
