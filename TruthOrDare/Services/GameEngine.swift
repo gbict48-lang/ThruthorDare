@@ -200,6 +200,16 @@ final class GameEngine {
     }
 
     static func resolve(_ text: String, partner: Player?) -> String {
-        text.replacingOccurrences(of: "{partner}", with: partner?.name ?? L("game.someone"))
+        let name = partner?.name ?? L("game.someone")
+        var text = text
+        // French elision: "de Emma" → "d'Emma", "que Alex" → "qu'Alex".
+        if let first = name.lowercased().first, "aeiouyhàâéèêëîïôûü".contains(first) {
+            for (full, short) in [("de {partner}", "d'{partner}"), ("De {partner}", "D'{partner}"),
+                                  ("que {partner}", "qu'{partner}"), ("Que {partner}", "Qu'{partner}")]
+            where ContentStore.contentLanguage() == "fr" {
+                text = text.replacingOccurrences(of: full, with: short)
+            }
+        }
+        return text.replacingOccurrences(of: "{partner}", with: name)
     }
 }

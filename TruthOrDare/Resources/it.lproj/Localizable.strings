@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Italiano. */
+
+"common.cancel" = "Annulla";
+"common.done" = "Fatto";
+"common.save" = "Salva";
+
+"gender.man" = "Uomo";
+"gender.woman" = "Donna";
+"gender.other" = "Altro";
+"gender.plural.man" = "Uomini";
+"gender.plural.woman" = "Donne";
+"gender.plural.other" = "Persone non binarie";
+
+"level.chill.title" = "Soft";
+"level.chill.subtitle" = "Per scaldarsi. Divertente e innocuo.";
+"level.party.title" = "Party";
+"level.party.subtitle" = "Folle, rumoroso e imbarazzante.";
+"level.flirty.title" = "Flirt";
+"level.flirty.subtitle" = "Cotte, complimenti e tensione.";
+"level.spicy.title" = "Piccante";
+"level.spicy.subtitle" = "Segreti sexy e obblighi audaci.";
+"level.extreme.title" = "Estremo";
+"level.extreme.subtitle" = "Senza filtri. Solo per i coraggiosi.";
+
+"mode.turns" = "A turno";
+"mode.bottle" = "Gira la bottiglia";
+
+"onboarding.tagline" = "Il gioco da festa che svela i segreti di tutti.";
+"onboarding.social" = "Fatto per notti indimenticabili";
+"onboarding.levels.title" = "Da soft a estremo";
+"onboarding.next" = "Avanti";
+"onboarding.letsgo" = "Giochiamo 🔥";
+
+"players.title" = "Chi gioca?";
+"players.subtitle" = "Genere e chi ti piace decidono le coppie negli obblighi flirt.";
+"players.add" = "Aggiungi giocatore";
+"players.new" = "Nuovo giocatore";
+"players.name" = "Nome";
+"players.namePlaceholder" = "Inserisci un nome";
+"players.gender" = "Sono";
+"players.attractedTo" = "Mi piacciono";
+"players.attractedHint" = "Serve solo per formare le coppie in Flirt, Piccante ed Estremo. Mai condiviso.";
+"players.into" = "ama";
+"players.everyone" = "tutti";
+"players.nobody" = "nessuno";
+"players.remove" = "Rimuovi giocatore";
+"players.needTwo" = "Aggiungi almeno 2 giocatori per iniziare";
+
+"home.subtitle" = "Scegli i livelli e che il caos abbia inizio";
+"home.banner.trial" = "Prova Premium gratis per 3 giorni";
+"home.banner.unlock" = "Sblocca tutti i livelli";
+"home.banner.sub" = "Flirt, Piccante ed Estremo: le domande che tutti vogliono fare in segreto";
+"home.players" = "Giocatori (%ld)";
+"home.editPlayers" = "Modifica";
+"home.levels" = "Livelli";
+"home.mode" = "Modalità di gioco";
+"home.start" = "Inizia partita";
+"home.freeToday" = "%ld gratis oggi";
+
+"age.title" = "Hai 18 anni o più?";
+"age.message" = "Piccante ed Estremo contengono temi per adulti. Gioca solo con persone maggiorenni a cui va bene.";
+"age.confirm" = "Sì, ho 18+ anni";
+"age.deny" = "No";
+
+"game.truth" = "Verità";
+"game.dare" = "Obbligo";
+"game.random" = "Sorprendimi";
+"game.turn" = "Tocca a %@";
+"game.choose" = "Obbligo o verità?";
+"game.forcedDare" = "2 verità di fila… ora è obbligo per forza 😈";
+"game.forPlayer" = "Per %@";
+"game.with" = "con %@";
+"game.swap" = "Cambia";
+"game.someone" = "qualcuno";
+"game.done" = "Fatto ✅";
+"game.chicken" = "Fifone 🐔";
+"game.legendary" = "Leggendario +2";
+"game.reroll" = "Cambia carta (%ld)";
+"game.round" = "Round %ld";
+"game.startTimer" = "Avvia timer di 60 s";
+"game.timeUp" = "Tempo scaduto!";
+"game.endConfirm" = "Terminare la partita?";
+"game.endShowResults" = "Mostra risultati";
+"game.endQuit" = "Esci senza risultati";
+
+"penalty.title" = "%@ ha mollato!";
+"penalty.noEscape" = "Le penitenze non si saltano. Le regole sono regole.";
+"penalty.fallback" = "Il gruppo sceglie per te una penitenza divertente.";
+
+"hotseat.title" = "SEDIA BOLLENTE";
+"hotseat.body" = "Ognuno fa una domanda a %@. Niente salti, niente bugie. +2 punti se sopravvivi.";
+"hotseat.done" = "Ce l'ho fatta 😮‍💨";
+
+"bottle.tap" = "Tocca per girare";
+"bottle.spinning" = "Gira…";
+
+"scores.title" = "Classifica";
+"results.winner" = "%@ vince!";
+"results.loser" = "%@ è in ultima posizione… e la prossima volta deve un obbligo a tutti 😈";
+"results.unlock" = "Sblocca Piccante ed Estremo per la prossima volta";
+"results.close" = "Torna alla home";
+
+"notifPrompt.title" = "Non perderti nessuna festa";
+"notifPrompt.body" = "Ricevi un avviso il venerdì e il sabato sera e quando escono nuovi obblighi.";
+"notifPrompt.yes" = "Sì, avvisami";
+"notifPrompt.no" = "Non ora";
+
+"notif.fri.title" = "È venerdì sera 🍾";
+"notif.fri.body" = "Amici a casa? Un giro di Obbligo o Verità e la serata si fa interessante.";
+"notif.sat.title" = "Sabato = caos 🔥";
+"notif.sat.body" = "Chi ha il coraggio stasera? Inizia una partita e scoprilo.";
+"notif.wed.title" = "Segreto di metà settimana 🤫";
+"notif.wed.body" = "C'è una domanda che i tuoi amici temono tu faccia. Trovala.";
+"notif.comeback.title" = "Conti in sospeso 😈";
+"notif.comeback.loser" = "%@ deve ancora un obbligo a tutti. È ora della vendetta?";
+"notif.comeback.name" = "%@ aspetta il prossimo round…";
+"notif.comeback.generic" = "I tuoi amici hanno ancora dei segreti. Un altro round?";
+"notif.teaser.title" = "🌶️ Piccante ti aspetta";
+"notif.teaser.body" = "Le domande che non avevi il coraggio di fare sono nel livello Piccante. Provale gratis.";
+"notif.trial.title" = "La tua prova gratuita finisce domani";
+"notif.trial.body" = "Tieni sbloccati Piccante ed Estremo, oppure annulla quando vuoi in Impostazioni prima del rinnovo.";
+
+"paywall.headline" = "Sblocca il lato 🔥";
+"paywall.headline.heating" = "La festa si sta scaldando…";
+"paywall.headline.flirty" = "Hai usato le carte Flirt gratuite di oggi";
+"paywall.headline.locked" = "Questo livello è per i giocatori Premium";
+"paywall.subtitle" = "Tutti i livelli, tutte le carte, nessun limite. Le domande che tutti vogliono fare in segreto.";
+"paywall.f.levels" = "Livelli Flirt, Piccante ed Estremo";
+"paywall.f.cards" = "Oltre %ld verità e obblighi";
+"paywall.f.custom" = "Scrivi le tue carte";
+"paywall.f.noLimits" = "Nessun limite giornaliero";
+"paywall.f.updates" = "Nuove carte a ogni aggiornamento";
+"paywall.plan.yearly" = "Annuale";
+"paywall.plan.weekly" = "Settimanale";
+"paywall.plan.lifetime" = "A vita";
+"paywall.lifetimeDetail" = "Paghi una volta, tuo per sempre";
+"paywall.perWeekOnly" = "Solo %@ / settimana";
+"paywall.save" = "RISPARMI %ld%%";
+"paywall.bestValue" = "PIÙ CONVENIENTE";
+"paywall.trialBadge" = "%ld GIORNI GRATIS";
+"paywall.perWeek" = "a settimana";
+"paywall.perMonth" = "al mese";
+"paywall.perYear" = "all'anno";
+"paywall.once" = "una tantum";
+"paywall.tl.today" = "Oggi";
+"paywall.tl.todayDetail" = "Accesso immediato a tutti i livelli e le carte.";
+"paywall.tl.reminder" = "Giorno 2";
+"paywall.tl.reminderDetail" = "Ti avviseremo prima che finisca la prova.";
+"paywall.tl.end" = "Giorno 3";
+"paywall.tl.endDetail" = "Inizia l'abbonamento. Annulla quando vuoi prima di allora e non paghi nulla.";
+"paywall.cta.trial" = "Inizia la prova gratuita di %ld giorni";
+"paywall.cta.lifetime" = "Sblocca per sempre";
+"paywall.continue" = "Continua";
+"paywall.terms.trial" = "%1$ld giorni gratis, poi %2$@. Rinnovo automatico, annulla quando vuoi in Impostazioni.";
+"paywall.terms" = "%@. Rinnovo automatico, annulla quando vuoi in Impostazioni.";
+"paywall.oneTime" = "Acquisto unico. Nessun abbonamento.";
+"paywall.restore" = "Ripristina";
+"paywall.terms.link" = "Termini";
+"paywall.privacy" = "Privacy";
+"paywall.unavailable" = "Impossibile caricare i prezzi. Controlla la connessione.";
+"paywall.retry" = "Riprova";
+"paywall.error" = "Acquisto non riuscito";
+
+"settings.title" = "Impostazioni";
+"settings.premiumActive" = "Premium attivo";
+"settings.trialEnds" = "La prova gratuita finisce il %@";
+"settings.manage" = "Gestisci abbonamento";
+"settings.game" = "Gioco";
+"settings.dareTimer" = "Timer di 60 secondi per gli obblighi";
+"settings.customCards" = "Le tue carte";
+"settings.notifications" = "Notifiche";
+"settings.notificationsToggle" = "Promemoria per le feste e nuovi obblighi";
+"settings.language" = "Lingua";
+"settings.languageInfo" = "L'app segue la lingua del dispositivo. Tocca per cambiarla in Impostazioni.";
+"settings.resetAge" = "Nascondi i livelli 18+";
+
+"custom.type" = "Tipo";
+"custom.level" = "Livello";
+"custom.placeholder" = "Scrivi la tua verità o il tuo obbligo…";
+"custom.add" = "Aggiungi carta";
+"custom.hint" = "Consiglio: scrivi {partner} e l'app inserisce il nome di un altro giocatore.";
+"custom.yours" = "Le tue carte (%ld)";

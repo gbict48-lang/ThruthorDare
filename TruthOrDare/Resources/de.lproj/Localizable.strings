@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Deutsch. */
+
+"common.cancel" = "Abbrechen";
+"common.done" = "Fertig";
+"common.save" = "Speichern";
+
+"gender.man" = "Mann";
+"gender.woman" = "Frau";
+"gender.other" = "Divers";
+"gender.plural.man" = "Männer";
+"gender.plural.woman" = "Frauen";
+"gender.plural.other" = "Nicht-binär";
+
+"level.chill.title" = "Chill";
+"level.chill.subtitle" = "Zum Aufwärmen. Lustig und harmlos.";
+"level.party.title" = "Party";
+"level.party.subtitle" = "Wild, laut und peinlich.";
+"level.flirty.title" = "Flirty";
+"level.flirty.subtitle" = "Crushes, Komplimente und Knistern.";
+"level.spicy.title" = "Spicy";
+"level.spicy.subtitle" = "Heiße Geheimnisse und freche Aufgaben.";
+"level.extreme.title" = "Extreme";
+"level.extreme.subtitle" = "Kein Filter. Nur für die Mutigen.";
+
+"mode.turns" = "Reihum";
+"mode.bottle" = "Flaschendrehen";
+
+"onboarding.tagline" = "Das Partyspiel, das alle Geheimnisse ans Licht bringt.";
+"onboarding.social" = "Gemacht für unvergessliche Nächte";
+"onboarding.levels.title" = "Von chill bis extrem";
+"onboarding.next" = "Weiter";
+"onboarding.letsgo" = "Los geht's 🔥";
+
+"players.title" = "Wer spielt mit?";
+"players.subtitle" = "Geschlecht und auf wen du stehst entscheiden, wer bei Flirt-Aufgaben zusammenkommt.";
+"players.add" = "Spieler hinzufügen";
+"players.new" = "Neuer Spieler";
+"players.name" = "Name";
+"players.namePlaceholder" = "Name eingeben";
+"players.gender" = "Ich bin";
+"players.attractedTo" = "Ich stehe auf";
+"players.attractedHint" = "Wird nur genutzt, um Partner in Flirty, Spicy und Extreme zuzuordnen. Wird nie geteilt.";
+"players.into" = "steht auf";
+"players.everyone" = "alle";
+"players.nobody" = "niemanden";
+"players.remove" = "Spieler entfernen";
+"players.needTwo" = "Füge mindestens 2 Spieler hinzu, um zu starten";
+
+"home.subtitle" = "Wähl deine Level und lass das Chaos beginnen";
+"home.banner.trial" = "Teste Premium 3 Tage gratis";
+"home.banner.unlock" = "Alle Level freischalten";
+"home.banner.sub" = "Flirty, Spicy & Extreme — die Fragen, die alle heimlich wollen";
+"home.players" = "Spieler (%ld)";
+"home.editPlayers" = "Bearbeiten";
+"home.levels" = "Level";
+"home.mode" = "Spielmodus";
+"home.start" = "Spiel starten";
+"home.freeToday" = "Heute %ld gratis";
+
+"age.title" = "Bist du 18 oder älter?";
+"age.message" = "Spicy und Extreme enthalten Inhalte für Erwachsene. Spiel nur mit Leuten, die 18+ sind und Lust darauf haben.";
+"age.confirm" = "Ja, ich bin 18+";
+"age.deny" = "Nein";
+
+"game.truth" = "Wahrheit";
+"game.dare" = "Pflicht";
+"game.random" = "Überrasch mich";
+"game.turn" = "%@ ist dran";
+"game.choose" = "Wahrheit oder Pflicht?";
+"game.forcedDare" = "2× Wahrheit hintereinander… jetzt ist Pflicht angesagt 😈";
+"game.forPlayer" = "Für %@";
+"game.with" = "mit %@";
+"game.swap" = "Tauschen";
+"game.someone" = "jemand";
+"game.done" = "Erledigt ✅";
+"game.chicken" = "Angsthase 🐔";
+"game.legendary" = "Legendär +2";
+"game.reroll" = "Neu ziehen (%ld)";
+"game.round" = "Runde %ld";
+"game.startTimer" = "60-Sek.-Timer starten";
+"game.timeUp" = "Zeit ist um!";
+"game.endConfirm" = "Spiel beenden?";
+"game.endShowResults" = "Ergebnis zeigen";
+"game.endQuit" = "Ohne Ergebnis beenden";
+
+"penalty.title" = "%@ hat gekniffen!";
+"penalty.noEscape" = "Strafen kann man nicht überspringen. Regeln sind Regeln.";
+"penalty.fallback" = "Lass die Gruppe eine lustige Strafe für dich aussuchen.";
+
+"hotseat.title" = "HOT SEAT";
+"hotseat.body" = "Alle stellen %@ eine Frage. Kein Überspringen, kein Lügen. +2 Punkte fürs Überleben.";
+"hotseat.done" = "Überlebt 😮‍💨";
+
+"bottle.tap" = "Tippen zum Drehen";
+"bottle.spinning" = "Dreht sich…";
+
+"scores.title" = "Punktestand";
+"results.winner" = "%@ gewinnt!";
+"results.loser" = "%@ ist Letzte(r)… und schuldet nächstes Mal allen eine Aufgabe 😈";
+"results.unlock" = "Spicy & Extreme fürs nächste Mal freischalten";
+"results.close" = "Zurück zum Start";
+
+"notifPrompt.title" = "Verpasse keine Party";
+"notifPrompt.body" = "Kriege freitag- und samstagabends einen Hinweis und wenn neue Aufgaben kommen.";
+"notifPrompt.yes" = "Ja, benachrichtige mich";
+"notifPrompt.no" = "Jetzt nicht";
+
+"notif.fri.title" = "Es ist Freitagabend 🍾";
+"notif.fri.body" = "Freunde da? Eine Runde Truth or Dare und der Abend wird spannend.";
+"notif.sat.title" = "Samstag = Chaos 🔥";
+"notif.sat.body" = "Wer traut sich heute Abend? Starte ein Spiel und finde es heraus.";
+"notif.wed.title" = "Geheimnis zur Wochenmitte 🤫";
+"notif.wed.body" = "Es gibt eine Frage, vor der deine Freunde Angst haben. Finde sie.";
+"notif.comeback.title" = "Da ist noch eine Rechnung offen 😈";
+"notif.comeback.loser" = "%@ schuldet allen noch eine Aufgabe. Zeit für Rache?";
+"notif.comeback.name" = "%@ wartet auf die nächste Runde…";
+"notif.comeback.generic" = "Deine Freunde haben immer noch Geheimnisse. Zeit für eine neue Runde?";
+"notif.teaser.title" = "🌶️ Spicy wartet";
+"notif.teaser.body" = "Die Fragen, die du dich nie getraut hast, warten im Spicy-Level. Teste sie gratis.";
+"notif.trial.title" = "Dein Gratis-Test endet morgen";
+"notif.trial.body" = "Behalte Spicy & Extreme freigeschaltet oder kündige vor der Verlängerung jederzeit in den Einstellungen.";
+
+"paywall.headline" = "Schalte die 🔥 Seite frei";
+"paywall.headline.heating" = "Die Party heizt sich auf…";
+"paywall.headline.flirty" = "Deine Gratis-Flirty-Karten für heute sind aufgebraucht";
+"paywall.headline.locked" = "Dieses Level ist für Premium-Spieler";
+"paywall.subtitle" = "Jedes Level, jede Karte, keine Limits. Die Fragen, die alle heimlich stellen wollen.";
+"paywall.f.levels" = "Flirty-, Spicy- & Extreme-Level";
+"paywall.f.cards" = "%ld+ Wahrheiten & Pflichten";
+"paywall.f.custom" = "Schreib deine eigenen Karten";
+"paywall.f.noLimits" = "Keine Tageslimits";
+"paywall.f.updates" = "Neue Karten mit jedem Update";
+"paywall.plan.yearly" = "Jährlich";
+"paywall.plan.weekly" = "Wöchentlich";
+"paywall.plan.lifetime" = "Lebenslang";
+"paywall.lifetimeDetail" = "Einmal zahlen, für immer deins";
+"paywall.perWeekOnly" = "Nur %@ / Woche";
+"paywall.save" = "SPARE %ld%%";
+"paywall.bestValue" = "BESTER DEAL";
+"paywall.trialBadge" = "%ld TAGE GRATIS";
+"paywall.perWeek" = "pro Woche";
+"paywall.perMonth" = "pro Monat";
+"paywall.perYear" = "pro Jahr";
+"paywall.once" = "einmalig";
+"paywall.tl.today" = "Heute";
+"paywall.tl.todayDetail" = "Sofort Zugriff auf jedes Level und jede Karte.";
+"paywall.tl.reminder" = "Tag 2";
+"paywall.tl.reminderDetail" = "Wir erinnern dich, bevor dein Test endet.";
+"paywall.tl.end" = "Tag 3";
+"paywall.tl.endDetail" = "Dein Abo startet. Kündige vorher jederzeit und zahl nichts.";
+"paywall.cta.trial" = "%ld Tage gratis testen";
+"paywall.cta.lifetime" = "Für immer freischalten";
+"paywall.continue" = "Weiter";
+"paywall.terms.trial" = "%1$ld Tage gratis, danach %2$@. Verlängert sich automatisch, jederzeit in den Einstellungen kündbar.";
+"paywall.terms" = "%@. Verlängert sich automatisch, jederzeit in den Einstellungen kündbar.";
+"paywall.oneTime" = "Einmalkauf. Kein Abo.";
+"paywall.restore" = "Wiederherstellen";
+"paywall.terms.link" = "AGB";
+"paywall.privacy" = "Datenschutz";
+"paywall.unavailable" = "Preise konnten nicht geladen werden. Prüfe deine Verbindung.";
+"paywall.retry" = "Erneut versuchen";
+"paywall.error" = "Kauf fehlgeschlagen";
+
+"settings.title" = "Einstellungen";
+"settings.premiumActive" = "Premium aktiv";
+"settings.trialEnds" = "Gratis-Test endet am %@";
+"settings.manage" = "Abo verwalten";
+"settings.game" = "Spiel";
+"settings.dareTimer" = "60-Sekunden-Timer für Pflicht";
+"settings.customCards" = "Eigene Karten";
+"settings.notifications" = "Mitteilungen";
+"settings.notificationsToggle" = "Party-Erinnerungen & neue Aufgaben";
+"settings.language" = "Sprache";
+"settings.languageInfo" = "Die App folgt der Sprache deines Geräts. Tippe, um sie in den Einstellungen zu ändern.";
+"settings.resetAge" = "18+-Level ausblenden";
+
+"custom.type" = "Typ";
+"custom.level" = "Level";
+"custom.placeholder" = "Schreib deine Wahrheit oder Pflicht…";
+"custom.add" = "Karte hinzufügen";
+"custom.hint" = "Tipp: Schreib {partner} und die App setzt den Namen eines anderen Spielers ein.";
+"custom.yours" = "Deine Karten (%ld)";

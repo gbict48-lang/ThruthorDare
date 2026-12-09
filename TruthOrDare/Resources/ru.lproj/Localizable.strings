@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Русский. Keep every %@ / %ld / %1$ld placeholder intact when translating. */
+
+"common.cancel" = "Отмена";
+"common.done" = "Готово";
+"common.save" = "Сохранить";
+
+"gender.man" = "Мужчина";
+"gender.woman" = "Женщина";
+"gender.other" = "Другое";
+"gender.plural.man" = "Мужчины";
+"gender.plural.woman" = "Женщины";
+"gender.plural.other" = "Небинарные люди";
+
+"level.chill.title" = "Лайт";
+"level.chill.subtitle" = "Разминка. Смешно и безобидно.";
+"level.party.title" = "Вечеринка";
+"level.party.subtitle" = "Дико, громко и стыдно.";
+"level.flirty.title" = "Флирт";
+"level.flirty.subtitle" = "Симпатии, комплименты и напряжение.";
+"level.spicy.title" = "Пикантно";
+"level.spicy.subtitle" = "Сексуальные секреты и смелые задания.";
+"level.extreme.title" = "Экстрим";
+"level.extreme.subtitle" = "Без фильтров. Только для смелых.";
+
+"mode.turns" = "По очереди";
+"mode.bottle" = "Бутылочка";
+
+"onboarding.tagline" = "Игра для вечеринок, которая раскрывает все секреты.";
+"onboarding.social" = "Для незабываемых вечеров";
+"onboarding.levels.title" = "От лайта до экстрима";
+"onboarding.next" = "Далее";
+"onboarding.letsgo" = "Погнали 🔥";
+
+"players.title" = "Кто играет?";
+"players.subtitle" = "Пол и то, кто тебе нравится, определяют пары во флирт-заданиях.";
+"players.add" = "Добавить игрока";
+"players.new" = "Новый игрок";
+"players.name" = "Имя";
+"players.namePlaceholder" = "Введи имя";
+"players.gender" = "Я";
+"players.attractedTo" = "Мне нравятся";
+"players.attractedHint" = "Используется только для подбора пар в уровнях Флирт, Пикантно и Экстрим. Никому не передаётся.";
+"players.into" = "нравятся:";
+"players.everyone" = "все";
+"players.nobody" = "никто";
+"players.remove" = "Удалить игрока";
+"players.needTwo" = "Добавь минимум 2 игроков, чтобы начать";
+
+"home.subtitle" = "Выбирай уровни — и да начнётся хаос";
+"home.banner.trial" = "Попробуй Premium бесплатно 3 дня";
+"home.banner.unlock" = "Открой все уровни";
+"home.banner.sub" = "Флирт, Пикантно и Экстрим — вопросы, которые все втайне хотят задать";
+"home.players" = "Игроки (%ld)";
+"home.editPlayers" = "Изменить";
+"home.levels" = "Уровни";
+"home.mode" = "Режим игры";
+"home.start" = "Начать игру";
+"home.freeToday" = "Бесплатно сегодня: %ld";
+
+"age.title" = "Тебе есть 18?";
+"age.message" = "Уровни Пикантно и Экстрим содержат темы для взрослых. Играй только с теми, кому есть 18 и кому это комфортно.";
+"age.confirm" = "Да, мне 18+";
+"age.deny" = "Нет";
+
+"game.truth" = "Правда";
+"game.dare" = "Действие";
+"game.random" = "Удиви меня";
+"game.turn" = "Ходит: %@";
+"game.choose" = "Правда или действие?";
+"game.forcedDare" = "2 правды подряд… теперь только действие 😈";
+"game.forPlayer" = "Игрок: %@";
+"game.with" = "Партнёр: %@";
+"game.swap" = "Сменить";
+"game.someone" = "кто-нибудь";
+"game.done" = "Сделано ✅";
+"game.chicken" = "Слабо 🐔";
+"game.legendary" = "Легендарно +2";
+"game.reroll" = "Другая карта (%ld)";
+"game.round" = "Раунд %ld";
+"game.startTimer" = "Таймер 60 с";
+"game.timeUp" = "Время вышло!";
+"game.endConfirm" = "Закончить игру?";
+"game.endShowResults" = "Показать результаты";
+"game.endQuit" = "Выйти без результатов";
+
+"penalty.title" = "%@ сливается!";
+"penalty.noEscape" = "Штраф пропустить нельзя. Правила есть правила.";
+"penalty.fallback" = "Пусть компания придумает тебе смешной штраф.";
+
+"hotseat.title" = "ГОРЯЧИЙ СТУЛ";
+"hotseat.body" = "На горячем стуле: %@. Каждый задаёт по одному вопросу. Без пропусков и без вранья. +2 очка за выживание.";
+"hotseat.done" = "Выжил(а) 😮‍💨";
+
+"bottle.tap" = "Нажми, чтобы крутить";
+"bottle.spinning" = "Крутится…";
+
+"scores.title" = "Счёт";
+"results.winner" = "Победитель: %@!";
+"results.loser" = "Последнее место: %@… В следующий раз с тебя действие для каждого 😈";
+"results.unlock" = "Открой Пикантно и Экстрим на следующий раз";
+"results.close" = "На главную";
+
+"notifPrompt.title" = "Не пропусти ни одной вечеринки";
+"notifPrompt.body" = "Напомним в пятницу и субботу вечером и когда выйдут новые задания.";
+"notifPrompt.yes" = "Да, уведомлять";
+"notifPrompt.no" = "Не сейчас";
+
+"notif.fri.title" = "Пятница, вечер 🍾";
+"notif.fri.body" = "Друзья в гостях? Один раунд «Правды или действия» — и вечер станет интересным.";
+"notif.sat.title" = "Суббота = хаос 🔥";
+"notif.sat.body" = "Кто сегодня самый смелый? Начни игру и узнай.";
+"notif.wed.title" = "Секрет посреди недели 🤫";
+"notif.wed.body" = "Есть один вопрос, которого твои друзья боятся больше всего. Найди его.";
+"notif.comeback.title" = "Незаконченное дело 😈";
+"notif.comeback.loser" = "Должник всё ещё не расплатился: %@. Время мести?";
+"notif.comeback.name" = "%@ ждёт следующего раунда…";
+"notif.comeback.generic" = "У твоих друзей ещё остались секреты. Время для нового раунда?";
+"notif.teaser.title" = "🌶️ Пикантно ждёт";
+"notif.teaser.body" = "Вопросы, которые ты стеснялся(лась) задать, — на уровне Пикантно. Попробуй бесплатно.";
+"notif.trial.title" = "Пробный период заканчивается завтра";
+"notif.trial.body" = "Сохрани доступ к Пикантно и Экстрим или отмени в любой момент в Настройках до продления.";
+
+"paywall.headline" = "Открой 🔥 сторону";
+"paywall.headline.heating" = "Вечеринка накаляется…";
+"paywall.headline.flirty" = "Бесплатные карты Флирт на сегодня закончились";
+"paywall.headline.locked" = "Этот уровень для Premium-игроков";
+"paywall.subtitle" = "Все уровни, все карты, без ограничений. Вопросы, которые все втайне хотят задать.";
+"paywall.f.levels" = "Уровни Флирт, Пикантно и Экстрим";
+"paywall.f.cards" = "%ld+ правд и действий";
+"paywall.f.custom" = "Создавай свои карты";
+"paywall.f.noLimits" = "Без дневных лимитов";
+"paywall.f.updates" = "Новые карты в каждом обновлении";
+"paywall.plan.yearly" = "Год";
+"paywall.plan.weekly" = "Неделя";
+"paywall.plan.lifetime" = "Навсегда";
+"paywall.lifetimeDetail" = "Плати один раз — твоё навсегда";
+"paywall.perWeekOnly" = "Всего %@ / неделя";
+"paywall.save" = "ЭКОНОМИЯ %ld%%";
+"paywall.bestValue" = "ЛУЧШАЯ ЦЕНА";
+"paywall.trialBadge" = "БЕСПЛАТНО ДНЕЙ: %ld";
+"paywall.perWeek" = "в неделю";
+"paywall.perMonth" = "в месяц";
+"paywall.perYear" = "в год";
+"paywall.once" = "разово";
+"paywall.tl.today" = "Сегодня";
+"paywall.tl.todayDetail" = "Мгновенный доступ ко всем уровням и картам.";
+"paywall.tl.reminder" = "День 2";
+"paywall.tl.reminderDetail" = "Напомним тебе до окончания пробного периода.";
+"paywall.tl.end" = "День 3";
+"paywall.tl.endDetail" = "Начинается подписка. Отмени в любой момент до этого — и ничего не плати.";
+"paywall.cta.trial" = "Начать бесплатный период (дней: %ld)";
+"paywall.cta.lifetime" = "Открыть навсегда";
+"paywall.continue" = "Продолжить";
+"paywall.terms.trial" = "Бесплатно дней: %1$ld, затем %2$@. Автопродление, отмена в любой момент в Настройках.";
+"paywall.terms" = "%@. Автопродление, отмена в любой момент в Настройках.";
+"paywall.oneTime" = "Разовая покупка. Без подписки.";
+"paywall.restore" = "Восстановить";
+"paywall.terms.link" = "Условия";
+"paywall.privacy" = "Конфиденциальность";
+"paywall.unavailable" = "Не удалось загрузить цены. Проверь подключение.";
+"paywall.retry" = "Повторить";
+"paywall.error" = "Покупка не удалась";
+
+"settings.title" = "Настройки";
+"settings.premiumActive" = "Premium активен";
+"settings.trialEnds" = "Пробный период до: %@";
+"settings.manage" = "Управлять подпиской";
+"settings.game" = "Игра";
+"settings.dareTimer" = "60-секундный таймер для действий";
+"settings.customCards" = "Свои карты";
+"settings.notifications" = "Уведомления";
+"settings.notificationsToggle" = "Напоминания о вечеринках и новые задания";
+"settings.language" = "Язык";
+"settings.languageInfo" = "Приложение использует язык устройства. Нажми, чтобы изменить его в Настройках.";
+"settings.resetAge" = "Скрыть уровни 18+";
+
+"custom.type" = "Тип";
+"custom.level" = "Уровень";
+"custom.placeholder" = "Напиши свою правду или действие…";
+"custom.add" = "Добавить карту";
+"custom.hint" = "Совет: напиши {partner}, и приложение подставит имя другого игрока.";
+"custom.yours" = "Твои карты (%ld)";

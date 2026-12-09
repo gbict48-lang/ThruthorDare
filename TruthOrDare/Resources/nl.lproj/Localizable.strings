@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Nederlands. */
+
+"common.cancel" = "Annuleren";
+"common.done" = "Klaar";
+"common.save" = "Opslaan";
+
+"gender.man" = "Man";
+"gender.woman" = "Vrouw";
+"gender.other" = "Anders";
+"gender.plural.man" = "Mannen";
+"gender.plural.woman" = "Vrouwen";
+"gender.plural.other" = "Non-binair";
+
+"level.chill.title" = "Chill";
+"level.chill.subtitle" = "Opwarmertje. Grappig en onschuldig.";
+"level.party.title" = "Party";
+"level.party.subtitle" = "Wild, luid en gênant.";
+"level.flirty.title" = "Flirty";
+"level.flirty.subtitle" = "Crushes, complimentjes en spanning.";
+"level.spicy.title" = "Spicy";
+"level.spicy.subtitle" = "Sexy geheimen en gewaagde opdrachten.";
+"level.extreme.title" = "Extreme";
+"level.extreme.subtitle" = "Geen filter. Alleen voor durfals.";
+
+"mode.turns" = "Om de beurt";
+"mode.bottle" = "Draai de fles";
+
+"onboarding.tagline" = "Het partyspel dat ieders geheimen onthult.";
+"onboarding.social" = "Gemaakt voor onvergetelijke avonden";
+"onboarding.levels.title" = "Van chill tot extreme";
+"onboarding.next" = "Volgende";
+"onboarding.letsgo" = "Let's go 🔥";
+
+"players.title" = "Wie doet er mee?";
+"players.subtitle" = "Gender en op wie je valt bepalen wie er bij flirty opdrachten gekoppeld wordt.";
+"players.add" = "Speler toevoegen";
+"players.new" = "Nieuwe speler";
+"players.name" = "Naam";
+"players.namePlaceholder" = "Vul een naam in";
+"players.gender" = "Ik ben een";
+"players.attractedTo" = "Ik val op";
+"players.attractedHint" = "Wordt alleen gebruikt om partners te koppelen in Flirty, Spicy en Extreme. Wordt nooit gedeeld.";
+"players.into" = "valt op";
+"players.everyone" = "iedereen";
+"players.nobody" = "niemand";
+"players.remove" = "Speler verwijderen";
+"players.needTwo" = "Voeg minstens 2 spelers toe om te beginnen";
+
+"home.subtitle" = "Kies je levels en laat de chaos beginnen";
+"home.banner.trial" = "Probeer Premium 3 dagen gratis";
+"home.banner.unlock" = "Ontgrendel alle levels";
+"home.banner.sub" = "Flirty, Spicy & Extreme — de vragen die iedereen stiekem wil";
+"home.players" = "Spelers (%ld)";
+"home.editPlayers" = "Wijzig";
+"home.levels" = "Levels";
+"home.mode" = "Spelmodus";
+"home.start" = "Start spel";
+"home.freeToday" = "%ld gratis vandaag";
+
+"age.title" = "Ben je 18 of ouder?";
+"age.message" = "Spicy en Extreme bevatten volwassen thema's. Speel alleen met mensen die 18+ zijn en zich er prettig bij voelen.";
+"age.confirm" = "Ja, ik ben 18+";
+"age.deny" = "Nee";
+
+"game.truth" = "Waarheid";
+"game.dare" = "Durven";
+"game.random" = "Verras me";
+"game.turn" = "%@ is aan de beurt";
+"game.choose" = "Waarheid of durven?";
+"game.forcedDare" = "2 keer waarheid op rij… nu moet je durven 😈";
+"game.forPlayer" = "Voor %@";
+"game.with" = "met %@";
+"game.swap" = "Wissel";
+"game.someone" = "iemand";
+"game.done" = "Gedaan ✅";
+"game.chicken" = "Bangerik 🐔";
+"game.legendary" = "Legendarisch +2";
+"game.reroll" = "Opnieuw (%ld)";
+"game.round" = "Ronde %ld";
+"game.startTimer" = "Start timer van 60s";
+"game.timeUp" = "Tijd is om!";
+"game.endConfirm" = "Spel beëindigen?";
+"game.endShowResults" = "Toon uitslag";
+"game.endQuit" = "Stoppen zonder uitslag";
+
+"penalty.title" = "%@ durft niet!";
+"penalty.noEscape" = "Strafopdrachten kun je niet overslaan. Regels zijn regels.";
+"penalty.fallback" = "Laat de groep een grappige straf voor je kiezen.";
+
+"hotseat.title" = "HOT SEAT";
+"hotseat.body" = "Iedereen stelt %@ één vraag. Niet overslaan, niet liegen. +2 punten als je het overleeft.";
+"hotseat.done" = "Overleefd 😮‍💨";
+
+"bottle.tap" = "Tik om te draaien";
+"bottle.spinning" = "Draait…";
+
+"scores.title" = "Scorebord";
+"results.winner" = "%@ wint!";
+"results.loser" = "%@ staat laatst… en is iedereen de volgende keer een opdracht schuldig 😈";
+"results.unlock" = "Ontgrendel Spicy & Extreme voor de volgende keer";
+"results.close" = "Terug naar start";
+
+"notifPrompt.title" = "Mis nooit meer een feestje";
+"notifPrompt.body" = "Krijg een seintje op vrijdag- en zaterdagavond en als er nieuwe opdrachten zijn.";
+"notifPrompt.yes" = "Ja, laat het me weten";
+"notifPrompt.no" = "Niet nu";
+
+"notif.fri.title" = "Het is vrijdagavond 🍾";
+"notif.fri.body" = "Vrienden over de vloer? Eén rondje Truth or Dare en de avond wordt interessant.";
+"notif.sat.title" = "Zaterdag = chaos 🔥";
+"notif.sat.body" = "Wie durft er vanavond? Start een spel en ontdek het.";
+"notif.wed.title" = "Geheimpje midden in de week 🤫";
+"notif.wed.body" = "Er is één vraag waarvan je vrienden bang zijn dat je hem stelt. Vind hem.";
+"notif.comeback.title" = "Nog een appeltje te schillen 😈";
+"notif.comeback.loser" = "%@ is iedereen nog een opdracht schuldig. Tijd voor wraak?";
+"notif.comeback.name" = "%@ wacht op de volgende ronde…";
+"notif.comeback.generic" = "Je vrienden hebben nog steeds geheimen. Tijd voor een nieuwe ronde?";
+"notif.teaser.title" = "🌶️ Spicy wacht op je";
+"notif.teaser.body" = "De vragen die je nooit durfde te stellen staan in het Spicy-level. Probeer ze gratis.";
+"notif.trial.title" = "Je gratis proefperiode eindigt morgen";
+"notif.trial.body" = "Houd Spicy & Extreme ontgrendeld, of zeg op elk moment op in Instellingen voordat het verlengt.";
+
+"paywall.headline" = "Ontgrendel de 🔥 kant";
+"paywall.headline.heating" = "Het feestje wordt heet…";
+"paywall.headline.flirty" = "Je gratis Flirty-kaarten voor vandaag zijn op";
+"paywall.headline.locked" = "Dit level is voor Premium-spelers";
+"paywall.subtitle" = "Elk level, elke kaart, geen limieten. De vragen die iedereen stiekem wil stellen.";
+"paywall.f.levels" = "Flirty-, Spicy- & Extreme-levels";
+"paywall.f.cards" = "%ld+ waarheden & opdrachten";
+"paywall.f.custom" = "Schrijf je eigen kaarten";
+"paywall.f.noLimits" = "Geen dagelijkse limieten";
+"paywall.f.updates" = "Nieuwe kaarten bij elke update";
+"paywall.plan.yearly" = "Jaarlijks";
+"paywall.plan.weekly" = "Wekelijks";
+"paywall.plan.lifetime" = "Levenslang";
+"paywall.lifetimeDetail" = "Eén keer betalen, voor altijd van jou";
+"paywall.perWeekOnly" = "Maar %@ / week";
+"paywall.save" = "BESPAAR %ld%%";
+"paywall.bestValue" = "BESTE DEAL";
+"paywall.trialBadge" = "%ld DAGEN GRATIS";
+"paywall.perWeek" = "per week";
+"paywall.perMonth" = "per maand";
+"paywall.perYear" = "per jaar";
+"paywall.once" = "eenmalig";
+"paywall.tl.today" = "Vandaag";
+"paywall.tl.todayDetail" = "Direct toegang tot elk level en elke kaart.";
+"paywall.tl.reminder" = "Dag 2";
+"paywall.tl.reminderDetail" = "We sturen je een herinnering voordat je proefperiode afloopt.";
+"paywall.tl.end" = "Dag 3";
+"paywall.tl.endDetail" = "Je abonnement start. Zeg daarvoor op wanneer je wilt en je betaalt niets.";
+"paywall.cta.trial" = "Start mijn gratis proefperiode van %ld dagen";
+"paywall.cta.lifetime" = "Ontgrendel voor altijd";
+"paywall.continue" = "Doorgaan";
+"paywall.terms.trial" = "%1$ld dagen gratis, daarna %2$@. Wordt automatisch verlengd, altijd opzegbaar in Instellingen.";
+"paywall.terms" = "%@. Wordt automatisch verlengd, altijd opzegbaar in Instellingen.";
+"paywall.oneTime" = "Eenmalige aankoop. Geen abonnement.";
+"paywall.restore" = "Herstel";
+"paywall.terms.link" = "Voorwaarden";
+"paywall.privacy" = "Privacy";
+"paywall.unavailable" = "Prijzen konden niet worden geladen. Controleer je verbinding.";
+"paywall.retry" = "Probeer opnieuw";
+"paywall.error" = "Aankoop mislukt";
+
+"settings.title" = "Instellingen";
+"settings.premiumActive" = "Premium actief";
+"settings.trialEnds" = "Gratis proefperiode eindigt op %@";
+"settings.manage" = "Abonnement beheren";
+"settings.game" = "Spel";
+"settings.dareTimer" = "Timer van 60 seconden bij opdrachten";
+"settings.customCards" = "Je eigen kaarten";
+"settings.notifications" = "Meldingen";
+"settings.notificationsToggle" = "Feestherinneringen & nieuwe opdrachten";
+"settings.language" = "Taal";
+"settings.languageInfo" = "De app volgt de taal van je toestel. Tik om dit te wijzigen in Instellingen.";
+"settings.resetAge" = "Verberg 18+-levels";
+
+"custom.type" = "Soort";
+"custom.level" = "Level";
+"custom.placeholder" = "Schrijf je waarheid of opdracht…";
+"custom.add" = "Kaart toevoegen";
+"custom.hint" = "Tip: schrijf {partner} en de app vult de naam van een andere speler in.";
+"custom.yours" = "Jouw kaarten (%ld)";

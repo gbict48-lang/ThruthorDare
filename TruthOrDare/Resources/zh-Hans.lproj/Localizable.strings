@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Simplified Chinese. Keep every %@ / %ld / %1$ld placeholder intact. */
+
+"common.cancel" = "取消";
+"common.done" = "完成";
+"common.save" = "保存";
+
+"gender.man" = "男";
+"gender.woman" = "女";
+"gender.other" = "其他";
+"gender.plural.man" = "男生";
+"gender.plural.woman" = "女生";
+"gender.plural.other" = "非二元";
+
+"level.chill.title" = "轻松";
+"level.chill.subtitle" = "热身局，好笑又无害。";
+"level.party.title" = "派对";
+"level.party.subtitle" = "疯狂、吵闹、超社死。";
+"level.flirty.title" = "暧昧";
+"level.flirty.subtitle" = "心动、夸夸和暧昧张力。";
+"level.spicy.title" = "火辣";
+"level.spicy.subtitle" = "性感秘密和大胆挑战。";
+"level.extreme.title" = "极限";
+"level.extreme.subtitle" = "毫无底线，勇者专属。";
+
+"mode.turns" = "轮流来";
+"mode.bottle" = "转瓶子";
+
+"onboarding.tagline" = "让每个人秘密都藏不住的派对游戏。";
+"onboarding.social" = "为难忘的夜晚而生";
+"onboarding.levels.title" = "从轻松到极限";
+"onboarding.next" = "下一步";
+"onboarding.letsgo" = "开玩吧 🔥";
+
+"players.title" = "谁来玩？";
+"players.subtitle" = "性别和喜欢的对象决定暧昧挑战里谁和谁配对。";
+"players.add" = "添加玩家";
+"players.new" = "新玩家";
+"players.name" = "名字";
+"players.namePlaceholder" = "输入名字";
+"players.gender" = "我是";
+"players.attractedTo" = "我喜欢";
+"players.attractedHint" = "只用于暧昧、火辣和极限模式的配对，绝不外泄。";
+"players.into" = "喜欢";
+"players.everyone" = "所有人";
+"players.nobody" = "没人";
+"players.remove" = "移除玩家";
+"players.needTwo" = "至少添加 2 名玩家才能开始";
+
+"home.subtitle" = "选好等级，混乱开始";
+"home.banner.trial" = "免费试用高级版 3 天";
+"home.banner.unlock" = "解锁全部等级";
+"home.banner.sub" = "暧昧、火辣和极限——大家心里都想问的问题";
+"home.players" = "玩家（%ld）";
+"home.editPlayers" = "编辑";
+"home.levels" = "等级";
+"home.mode" = "游戏模式";
+"home.start" = "开始游戏";
+"home.freeToday" = "今日免费 %ld 张";
+
+"age.title" = "你满 18 岁了吗？";
+"age.message" = "火辣和极限包含成人内容。只和满 18 岁、并且能接受的人一起玩。";
+"age.confirm" = "是的，我已满 18 岁";
+"age.deny" = "没有";
+
+"game.truth" = "真心话";
+"game.dare" = "大冒险";
+"game.random" = "随机来";
+"game.turn" = "轮到%@了";
+"game.choose" = "真心话还是大冒险？";
+"game.forcedDare" = "连选 2 次真心话……这次必须大冒险 😈";
+"game.forPlayer" = "给%@";
+"game.with" = "和%@一起";
+"game.swap" = "换一个";
+"game.someone" = "某人";
+"game.done" = "完成 ✅";
+"game.chicken" = "怂了 🐔";
+"game.legendary" = "传奇 +2";
+"game.reroll" = "重抽（%ld）";
+"game.round" = "第 %ld 轮";
+"game.startTimer" = "开始 60 秒倒计时";
+"game.timeUp" = "时间到！";
+"game.endConfirm" = "结束游戏？";
+"game.endShowResults" = "查看结果";
+"game.endQuit" = "直接退出";
+
+"penalty.title" = "%@怂了！";
+"penalty.noEscape" = "惩罚不能跳过，规则就是规则。";
+"penalty.fallback" = "让大家给你选一个搞笑惩罚。";
+
+"hotseat.title" = "灵魂拷问";
+"hotseat.body" = "每个人问%@一个问题。不准跳过，不准撒谎。撑过去 +2 分。";
+"hotseat.done" = "撑过去了 😮‍💨";
+
+"bottle.tap" = "点击转瓶";
+"bottle.spinning" = "转动中…";
+
+"scores.title" = "积分榜";
+"results.winner" = "%@赢了！";
+"results.loser" = "%@垫底了……下次欠大家一个大冒险 😈";
+"results.unlock" = "下次解锁火辣和极限";
+"results.close" = "返回首页";
+
+"notifPrompt.title" = "绝不错过任何派对";
+"notifPrompt.body" = "周五、周六晚上以及有新挑战上线时提醒你。";
+"notifPrompt.yes" = "好，提醒我";
+"notifPrompt.no" = "以后再说";
+
+"notif.fri.title" = "周五晚上啦 🍾";
+"notif.fri.body" = "朋友在吗？来一轮真心话大冒险，今晚马上变有趣。";
+"notif.sat.title" = "周六 = 混乱 🔥";
+"notif.sat.body" = "今晚谁最敢？开一局就知道了。";
+"notif.wed.title" = "周三小秘密 🤫";
+"notif.wed.body" = "有个问题，你的朋友们最怕你问。去把它找出来。";
+"notif.comeback.title" = "还没完呢 😈";
+"notif.comeback.loser" = "%@还欠大家一个大冒险。复仇时间到？";
+"notif.comeback.name" = "%@在等下一轮……";
+"notif.comeback.generic" = "你的朋友还有秘密没说。再来一轮？";
+"notif.teaser.title" = "🌶️ 火辣等级在等你";
+"notif.teaser.body" = "那些你不好意思问的问题，都在火辣等级里。免费试试。";
+"notif.trial.title" = "你的免费试用明天结束";
+"notif.trial.body" = "继续解锁火辣和极限，或在续订前随时到设置里取消。";
+
+"paywall.headline" = "解锁 🔥 的那一面";
+"paywall.headline.heating" = "派对越来越热了……";
+"paywall.headline.flirty" = "今天的免费暧昧卡已用完";
+"paywall.headline.locked" = "此等级仅限高级版玩家";
+"paywall.subtitle" = "全部等级，全部卡牌，无限畅玩。大家心里都想问的问题。";
+"paywall.f.levels" = "暧昧、火辣和极限等级";
+"paywall.f.cards" = "%ld+ 条真心话和大冒险";
+"paywall.f.custom" = "自己写卡牌";
+"paywall.f.noLimits" = "无每日限制";
+"paywall.f.updates" = "每次更新都有新卡";
+"paywall.plan.yearly" = "年度";
+"paywall.plan.weekly" = "每周";
+"paywall.plan.lifetime" = "终身";
+"paywall.lifetimeDetail" = "一次付费，永久拥有";
+"paywall.perWeekOnly" = "每周仅需 %@";
+"paywall.save" = "省 %ld%%";
+"paywall.bestValue" = "最划算";
+"paywall.trialBadge" = "免费 %ld 天";
+"paywall.perWeek" = "每周";
+"paywall.perMonth" = "每月";
+"paywall.perYear" = "每年";
+"paywall.once" = "一次性";
+"paywall.tl.today" = "今天";
+"paywall.tl.todayDetail" = "立即畅玩所有等级和卡牌。";
+"paywall.tl.reminder" = "第 2 天";
+"paywall.tl.reminderDetail" = "试用结束前我们会提醒你。";
+"paywall.tl.end" = "第 3 天";
+"paywall.tl.endDetail" = "订阅开始。在此之前随时取消，不花一分钱。";
+"paywall.cta.trial" = "开始 %ld 天免费试用";
+"paywall.cta.lifetime" = "永久解锁";
+"paywall.continue" = "继续";
+"paywall.terms.trial" = "免费 %1$ld 天，之后 %2$@。自动续订，可随时在设置中取消。";
+"paywall.terms" = "%@。自动续订，可随时在设置中取消。";
+"paywall.oneTime" = "一次性购买，无订阅。";
+"paywall.restore" = "恢复购买";
+"paywall.terms.link" = "条款";
+"paywall.privacy" = "隐私";
+"paywall.unavailable" = "价格加载失败，请检查网络连接。";
+"paywall.retry" = "重试";
+"paywall.error" = "购买失败";
+
+"settings.title" = "设置";
+"settings.premiumActive" = "高级版已激活";
+"settings.trialEnds" = "免费试用将于 %@ 结束";
+"settings.manage" = "管理订阅";
+"settings.game" = "游戏";
+"settings.dareTimer" = "大冒险 60 秒计时";
+"settings.customCards" = "我的卡牌";
+"settings.notifications" = "通知";
+"settings.notificationsToggle" = "派对提醒和新挑战";
+"settings.language" = "语言";
+"settings.languageInfo" = "应用跟随设备语言。点击前往设置更改。";
+"settings.resetAge" = "隐藏 18+ 等级";
+
+"custom.type" = "类型";
+"custom.level" = "等级";
+"custom.placeholder" = "写下你的真心话或大冒险……";
+"custom.add" = "添加卡牌";
+"custom.hint" = "提示：写上 {partner}，应用会自动填入另一位玩家的名字。";
+"custom.yours" = "我的卡牌（%ld）";

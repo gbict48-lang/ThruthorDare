@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Português. */
+
+"common.cancel" = "Cancelar";
+"common.done" = "OK";
+"common.save" = "Salvar";
+
+"gender.man" = "Homem";
+"gender.woman" = "Mulher";
+"gender.other" = "Outro";
+"gender.plural.man" = "Homens";
+"gender.plural.woman" = "Mulheres";
+"gender.plural.other" = "Pessoas não binárias";
+
+"level.chill.title" = "De boa";
+"level.chill.subtitle" = "Aquecimento. Engraçado e inofensivo.";
+"level.party.title" = "Festa";
+"level.party.subtitle" = "Doido, barulhento e constrangedor.";
+"level.flirty.title" = "Paquera";
+"level.flirty.subtitle" = "Crushes, elogios e tensão.";
+"level.spicy.title" = "Picante";
+"level.spicy.subtitle" = "Segredos sexy e desafios ousados.";
+"level.extreme.title" = "Extremo";
+"level.extreme.subtitle" = "Sem filtro. Só para os corajosos.";
+
+"mode.turns" = "Por turnos";
+"mode.bottle" = "Girar a garrafa";
+
+"onboarding.tagline" = "O jogo de festa que revela os segredos de todo mundo.";
+"onboarding.social" = "Feito para noites inesquecíveis";
+"onboarding.levels.title" = "Do de boa ao extremo";
+"onboarding.next" = "Próximo";
+"onboarding.letsgo" = "Bora jogar 🔥";
+
+"players.title" = "Quem vai jogar?";
+"players.subtitle" = "Gênero e de quem você curte definem os pares nos desafios de paquera.";
+"players.add" = "Adicionar jogador";
+"players.new" = "Novo jogador";
+"players.name" = "Nome";
+"players.namePlaceholder" = "Digite um nome";
+"players.gender" = "Eu sou";
+"players.attractedTo" = "Eu curto";
+"players.attractedHint" = "Usado só para formar pares em Paquera, Picante e Extremo. Nunca é compartilhado.";
+"players.into" = "curte";
+"players.everyone" = "todo mundo";
+"players.nobody" = "ninguém";
+"players.remove" = "Remover jogador";
+"players.needTwo" = "Adicione pelo menos 2 jogadores para começar";
+
+"home.subtitle" = "Escolha os níveis e que comece o caos";
+"home.banner.trial" = "Teste o Premium grátis por 3 dias";
+"home.banner.unlock" = "Desbloqueie todos os níveis";
+"home.banner.sub" = "Paquera, Picante e Extremo: as perguntas que todo mundo quer fazer em segredo";
+"home.players" = "Jogadores (%ld)";
+"home.editPlayers" = "Editar";
+"home.levels" = "Níveis";
+"home.mode" = "Modo de jogo";
+"home.start" = "Começar jogo";
+"home.freeToday" = "%ld grátis hoje";
+
+"age.title" = "Você tem 18 anos ou mais?";
+"age.message" = "Picante e Extremo têm temas adultos. Jogue só com pessoas maiores de 18 que estejam à vontade com isso.";
+"age.confirm" = "Sim, tenho 18+";
+"age.deny" = "Não";
+
+"game.truth" = "Verdade";
+"game.dare" = "Desafio";
+"game.random" = "Me surpreenda";
+"game.turn" = "Vez de %@";
+"game.choose" = "Verdade ou desafio?";
+"game.forcedDare" = "2 verdades seguidas… agora é desafio, sem escolha 😈";
+"game.forPlayer" = "Para %@";
+"game.with" = "com %@";
+"game.swap" = "Trocar";
+"game.someone" = "alguém";
+"game.done" = "Feito ✅";
+"game.chicken" = "Arreguei 🐔";
+"game.legendary" = "Lendário +2";
+"game.reroll" = "Trocar carta (%ld)";
+"game.round" = "Rodada %ld";
+"game.startTimer" = "Iniciar timer de 60 s";
+"game.timeUp" = "Acabou o tempo!";
+"game.endConfirm" = "Encerrar o jogo?";
+"game.endShowResults" = "Ver resultados";
+"game.endQuit" = "Sair sem resultados";
+
+"penalty.title" = "%@ arregou!";
+"penalty.noEscape" = "Não dá para pular o castigo. Regras são regras.";
+"penalty.fallback" = "O grupo escolhe um castigo engraçado para você.";
+
+"hotseat.title" = "CADEIRA QUENTE";
+"hotseat.body" = "Cada um faz uma pergunta para %@. Sem pular, sem mentir. +2 pontos se sobreviver.";
+"hotseat.done" = "Sobrevivi 😮‍💨";
+
+"bottle.tap" = "Toque para girar";
+"bottle.spinning" = "Girando…";
+
+"scores.title" = "Placar";
+"results.winner" = "%@ venceu!";
+"results.loser" = "%@ ficou em último… e deve um desafio para todo mundo na próxima 😈";
+"results.unlock" = "Desbloqueie Picante e Extremo para a próxima";
+"results.close" = "Voltar ao início";
+
+"notifPrompt.title" = "Não perca nenhuma festa";
+"notifPrompt.body" = "Receba um aviso nas noites de sexta e sábado e quando saírem desafios novos.";
+"notifPrompt.yes" = "Sim, me avise";
+"notifPrompt.no" = "Agora não";
+
+"notif.fri.title" = "Sexta à noite 🍾";
+"notif.fri.body" = "Amigos em casa? Uma rodada de Verdade ou Desafio e a noite fica interessante.";
+"notif.sat.title" = "Sábado = caos 🔥";
+"notif.sat.body" = "Quem tem coragem hoje? Comece um jogo e descubra.";
+"notif.wed.title" = "Segredo do meio da semana 🤫";
+"notif.wed.body" = "Tem uma pergunta que seus amigos morrem de medo que você faça. Encontre.";
+"notif.comeback.title" = "Assunto pendente 😈";
+"notif.comeback.loser" = "%@ ainda deve um desafio para todo mundo. Hora da vingança?";
+"notif.comeback.name" = "%@ está esperando a próxima rodada…";
+"notif.comeback.generic" = "Seus amigos ainda têm segredos. Bora mais uma rodada?";
+"notif.teaser.title" = "🌶️ O Picante está te esperando";
+"notif.teaser.body" = "As perguntas que você tinha vergonha de fazer estão no nível Picante. Teste grátis.";
+"notif.trial.title" = "Seu teste grátis termina amanhã";
+"notif.trial.body" = "Mantenha Picante e Extremo desbloqueados, ou cancele quando quiser nos Ajustes antes da renovação.";
+
+"paywall.headline" = "Desbloqueie o lado 🔥";
+"paywall.headline.heating" = "A festa está esquentando…";
+"paywall.headline.flirty" = "Você já usou as cartas grátis de Paquera de hoje";
+"paywall.headline.locked" = "Este nível é para jogadores Premium";
+"paywall.subtitle" = "Todos os níveis, todas as cartas, sem limites. As perguntas que todo mundo quer fazer em segredo.";
+"paywall.f.levels" = "Níveis Paquera, Picante e Extremo";
+"paywall.f.cards" = "Mais de %ld verdades e desafios";
+"paywall.f.custom" = "Crie suas próprias cartas";
+"paywall.f.noLimits" = "Sem limites diários";
+"paywall.f.updates" = "Cartas novas a cada atualização";
+"paywall.plan.yearly" = "Anual";
+"paywall.plan.weekly" = "Semanal";
+"paywall.plan.lifetime" = "Vitalício";
+"paywall.lifetimeDetail" = "Pague uma vez, seu para sempre";
+"paywall.perWeekOnly" = "Só %@ / semana";
+"paywall.save" = "ECONOMIZE %ld%%";
+"paywall.bestValue" = "MELHOR OPÇÃO";
+"paywall.trialBadge" = "%ld DIAS GRÁTIS";
+"paywall.perWeek" = "por semana";
+"paywall.perMonth" = "por mês";
+"paywall.perYear" = "por ano";
+"paywall.once" = "pagamento único";
+"paywall.tl.today" = "Hoje";
+"paywall.tl.todayDetail" = "Acesso imediato a todos os níveis e cartas.";
+"paywall.tl.reminder" = "Dia 2";
+"paywall.tl.reminderDetail" = "Vamos te lembrar antes do fim do teste.";
+"paywall.tl.end" = "Dia 3";
+"paywall.tl.endDetail" = "Sua assinatura começa. Cancele quando quiser antes disso e não pague nada.";
+"paywall.cta.trial" = "Começar meu teste grátis de %ld dias";
+"paywall.cta.lifetime" = "Desbloquear para sempre";
+"paywall.continue" = "Continuar";
+"paywall.terms.trial" = "%1$ld dias grátis, depois %2$@. Renovação automática, cancele quando quiser nos Ajustes.";
+"paywall.terms" = "%@. Renovação automática, cancele quando quiser nos Ajustes.";
+"paywall.oneTime" = "Compra única. Sem assinatura.";
+"paywall.restore" = "Restaurar";
+"paywall.terms.link" = "Termos";
+"paywall.privacy" = "Privacidade";
+"paywall.unavailable" = "Não foi possível carregar os preços. Verifique sua conexão.";
+"paywall.retry" = "Tentar de novo";
+"paywall.error" = "A compra falhou";
+
+"settings.title" = "Ajustes";
+"settings.premiumActive" = "Premium ativo";
+"settings.trialEnds" = "O teste grátis termina em %@";
+"settings.manage" = "Gerenciar assinatura";
+"settings.game" = "Jogo";
+"settings.dareTimer" = "Timer de 60 segundos nos desafios";
+"settings.customCards" = "Suas próprias cartas";
+"settings.notifications" = "Notificações";
+"settings.notificationsToggle" = "Lembretes de festa e desafios novos";
+"settings.language" = "Idioma";
+"settings.languageInfo" = "O app segue o idioma do seu aparelho. Toque para mudar nos Ajustes.";
+"settings.resetAge" = "Ocultar níveis 18+";
+
+"custom.type" = "Tipo";
+"custom.level" = "Nível";
+"custom.placeholder" = "Escreva sua verdade ou desafio…";
+"custom.add" = "Adicionar carta";
+"custom.hint" = "Dica: escreva {partner} e o app coloca o nome de outro jogador.";
+"custom.yours" = "Suas cartas (%ld)";

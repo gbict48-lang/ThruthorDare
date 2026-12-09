@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Arabic. Keep every %@ / %ld / %1$ld placeholder intact. */
+
+"common.cancel" = "إلغاء";
+"common.done" = "تم";
+"common.save" = "حفظ";
+
+"gender.man" = "رجل";
+"gender.woman" = "امرأة";
+"gender.other" = "آخر";
+"gender.plural.man" = "الرجال";
+"gender.plural.woman" = "النساء";
+"gender.plural.other" = "غير ثنائيي الجنس";
+
+"level.chill.title" = "هادئ";
+"level.chill.subtitle" = "إحماء. مضحك وبريء.";
+"level.party.title" = "حفلة";
+"level.party.subtitle" = "جنون وصخب وإحراج.";
+"level.flirty.title" = "غزل";
+"level.flirty.subtitle" = "إعجاب ومجاملات وتوتر لطيف.";
+"level.spicy.title" = "حار";
+"level.spicy.subtitle" = "أسرار مثيرة وتحديات جريئة.";
+"level.extreme.title" = "متطرف";
+"level.extreme.subtitle" = "بلا فلتر. للشجعان فقط.";
+
+"mode.turns" = "بالدور";
+"mode.bottle" = "لف الزجاجة";
+
+"onboarding.tagline" = "لعبة الحفلات التي تكشف أسرار الجميع.";
+"onboarding.social" = "مصممة لليالٍ لا تُنسى";
+"onboarding.levels.title" = "من الهادئ إلى المتطرف";
+"onboarding.next" = "التالي";
+"onboarding.letsgo" = "يلا نلعب 🔥";
+
+"players.title" = "مين بيلعب؟";
+"players.subtitle" = "الجنس ومن تنجذب إليه يحددان من يتشارك في تحديات الغزل.";
+"players.add" = "إضافة لاعب";
+"players.new" = "لاعب جديد";
+"players.name" = "الاسم";
+"players.namePlaceholder" = "اكتب اسمًا";
+"players.gender" = "أنا";
+"players.attractedTo" = "أنجذب إلى";
+"players.attractedHint" = "يُستخدم فقط لاختيار الشركاء في مستويات الغزل والحار والمتطرف. لا تتم مشاركته أبدًا.";
+"players.into" = "ينجذب إلى";
+"players.everyone" = "الجميع";
+"players.nobody" = "لا أحد";
+"players.remove" = "حذف اللاعب";
+"players.needTwo" = "أضف لاعبَين على الأقل للبدء";
+
+"home.subtitle" = "اختر المستويات وخلّي الفوضى تبدأ";
+"home.banner.trial" = "جرّب Premium مجانًا لمدة 3 أيام";
+"home.banner.unlock" = "افتح كل المستويات";
+"home.banner.sub" = "غزل وحار ومتطرف — الأسئلة التي يريدها الجميع سرًا";
+"home.players" = "اللاعبون (%ld)";
+"home.editPlayers" = "تعديل";
+"home.levels" = "المستويات";
+"home.mode" = "وضع اللعب";
+"home.start" = "ابدأ اللعبة";
+"home.freeToday" = "%ld مجانًا اليوم";
+
+"age.title" = "هل عمرك 18 سنة أو أكثر؟";
+"age.message" = "مستويا الحار والمتطرف فيهما مواضيع للكبار. العب فقط مع أشخاص فوق 18 ومرتاحين لذلك.";
+"age.confirm" = "نعم، عمري 18+";
+"age.deny" = "لا";
+
+"game.truth" = "صراحة";
+"game.dare" = "جرأة";
+"game.random" = "فاجئني";
+"game.turn" = "دور %@";
+"game.choose" = "صراحة ولا جرأة؟";
+"game.forcedDare" = "صراحتان متتاليتان… الجرأة إجبارية الآن 😈";
+"game.forPlayer" = "لـ %@";
+"game.with" = "مع %@";
+"game.swap" = "بدّل";
+"game.someone" = "شخص ما";
+"game.done" = "تم ✅";
+"game.chicken" = "جبان 🐔";
+"game.legendary" = "أسطوري +2";
+"game.reroll" = "إعادة السحب (%ld)";
+"game.round" = "الجولة %ld";
+"game.startTimer" = "ابدأ مؤقت 60 ثانية";
+"game.timeUp" = "انتهى الوقت!";
+"game.endConfirm" = "إنهاء اللعبة؟";
+"game.endShowResults" = "اعرض النتائج";
+"game.endQuit" = "خروج بدون نتائج";
+
+"penalty.title" = "%@ انسحب وجبُن!";
+"penalty.noEscape" = "لا يمكن تخطي العقوبات. القوانين قوانين.";
+"penalty.fallback" = "خلّي المجموعة تختار لك عقوبة مضحكة.";
+
+"hotseat.title" = "الكرسي الساخن";
+"hotseat.body" = "كل واحد يسأل %@ سؤالًا واحدًا. لا تخطي ولا كذب. +2 نقطة لمن ينجو.";
+"hotseat.done" = "نجوت 😮‍💨";
+
+"bottle.tap" = "اضغط للف";
+"bottle.spinning" = "تدور…";
+
+"scores.title" = "لوحة النتائج";
+"results.winner" = "%@ فاز!";
+"results.loser" = "%@ في المركز الأخير… ويدين للجميع بتحدٍّ في المرة القادمة 😈";
+"results.unlock" = "افتح الحار والمتطرف للمرة القادمة";
+"results.close" = "العودة للرئيسية";
+
+"notifPrompt.title" = "لا تفوّت أي حفلة";
+"notifPrompt.body" = "سننبّهك ليالي الجمعة والسبت وعند نزول تحديات جديدة.";
+"notifPrompt.yes" = "نعم، نبّهني";
+"notifPrompt.no" = "ليس الآن";
+
+"notif.fri.title" = "إنها ليلة الجمعة 🍾";
+"notif.fri.body" = "أصدقاؤك عندك؟ جولة واحدة من صراحة ولا جرأة والليلة تصير ممتعة.";
+"notif.sat.title" = "السبت = فوضى 🔥";
+"notif.sat.body" = "مين الأشجع الليلة؟ ابدأ لعبة واكتشف.";
+"notif.wed.title" = "سر منتصف الأسبوع 🤫";
+"notif.wed.body" = "في سؤال واحد أصدقاؤك خايفين تسأله. ابحث عنه.";
+"notif.comeback.title" = "حساب لم يُصفَّ بعد 😈";
+"notif.comeback.loser" = "%@ ما زال يدين للجميع بتحدٍّ. وقت الانتقام؟";
+"notif.comeback.name" = "%@ ينتظر الجولة القادمة…";
+"notif.comeback.generic" = "أصدقاؤك ما زال عندهم أسرار. وقت جولة جديدة؟";
+"notif.teaser.title" = "🌶️ المستوى الحار بانتظارك";
+"notif.teaser.body" = "الأسئلة التي استحيت أن تسألها موجودة في المستوى الحار. جرّبها مجانًا.";
+"notif.trial.title" = "تجربتك المجانية تنتهي غدًا";
+"notif.trial.body" = "أبقِ الحار والمتطرف مفتوحين، أو ألغِ في أي وقت من الإعدادات قبل التجديد.";
+
+"paywall.headline" = "افتح الجانب 🔥";
+"paywall.headline.heating" = "الحفلة بدأت تسخن…";
+"paywall.headline.flirty" = "استخدمت بطاقات الغزل المجانية لليوم";
+"paywall.headline.locked" = "هذا المستوى للاعبي Premium";
+"paywall.subtitle" = "كل المستويات، كل البطاقات، بلا حدود. الأسئلة التي يريد الجميع طرحها سرًا.";
+"paywall.f.levels" = "مستويات الغزل والحار والمتطرف";
+"paywall.f.cards" = "أكثر من %ld سؤال صراحة وتحدي جرأة";
+"paywall.f.custom" = "اكتب بطاقاتك الخاصة";
+"paywall.f.noLimits" = "بلا حدود يومية";
+"paywall.f.updates" = "بطاقات جديدة في كل تحديث";
+"paywall.plan.yearly" = "سنوي";
+"paywall.plan.weekly" = "أسبوعي";
+"paywall.plan.lifetime" = "مدى الحياة";
+"paywall.lifetimeDetail" = "ادفع مرة واحدة، ويبقى لك للأبد";
+"paywall.perWeekOnly" = "فقط %@ / أسبوع";
+"paywall.save" = "وفّر %ld%%";
+"paywall.bestValue" = "الأفضل قيمة";
+"paywall.trialBadge" = "%ld أيام مجانًا";
+"paywall.perWeek" = "أسبوعيًا";
+"paywall.perMonth" = "شهريًا";
+"paywall.perYear" = "سنويًا";
+"paywall.once" = "مرة واحدة";
+"paywall.tl.today" = "اليوم";
+"paywall.tl.todayDetail" = "وصول فوري لكل المستويات والبطاقات.";
+"paywall.tl.reminder" = "اليوم 2";
+"paywall.tl.reminderDetail" = "سنذكّرك قبل انتهاء تجربتك.";
+"paywall.tl.end" = "اليوم 3";
+"paywall.tl.endDetail" = "يبدأ اشتراكك. ألغِ في أي وقت قبل ذلك ولن تدفع شيئًا.";
+"paywall.cta.trial" = "ابدأ تجربتي المجانية لمدة %ld أيام";
+"paywall.cta.lifetime" = "افتح للأبد";
+"paywall.continue" = "متابعة";
+"paywall.terms.trial" = "%1$ld أيام مجانًا، ثم %2$@. يتجدد تلقائيًا، ويمكنك الإلغاء في أي وقت من الإعدادات.";
+"paywall.terms" = "%@. يتجدد تلقائيًا، ويمكنك الإلغاء في أي وقت من الإعدادات.";
+"paywall.oneTime" = "شراء لمرة واحدة. بدون اشتراك.";
+"paywall.restore" = "استعادة";
+"paywall.terms.link" = "الشروط";
+"paywall.privacy" = "الخصوصية";
+"paywall.unavailable" = "تعذّر تحميل الأسعار. تحقق من اتصالك.";
+"paywall.retry" = "حاول مجددًا";
+"paywall.error" = "فشل الشراء";
+
+"settings.title" = "الإعدادات";
+"settings.premiumActive" = "Premium مفعّل";
+"settings.trialEnds" = "تنتهي التجربة المجانية في %@";
+"settings.manage" = "إدارة الاشتراك";
+"settings.game" = "اللعبة";
+"settings.dareTimer" = "مؤقت 60 ثانية للجرأة";
+"settings.customCards" = "بطاقاتك الخاصة";
+"settings.notifications" = "الإشعارات";
+"settings.notificationsToggle" = "تذكيرات الحفلات وتحديات جديدة";
+"settings.language" = "اللغة";
+"settings.languageInfo" = "التطبيق يتبع لغة جهازك. اضغط لتغييرها في الإعدادات.";
+"settings.resetAge" = "إخفاء مستويات 18+";
+
+"custom.type" = "النوع";
+"custom.level" = "المستوى";
+"custom.placeholder" = "اكتب سؤال الصراحة أو تحدي الجرأة…";
+"custom.add" = "إضافة بطاقة";
+"custom.hint" = "نصيحة: اكتب {partner} وسيضع التطبيق اسم لاعب آخر مكانها.";
+"custom.yours" = "بطاقاتك (%ld)";

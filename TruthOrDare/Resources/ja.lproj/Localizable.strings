@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Japanese. Keep every %@ / %ld / %1$ld placeholder intact. */
+
+"common.cancel" = "キャンセル";
+"common.done" = "完了";
+"common.save" = "保存";
+
+"gender.man" = "男性";
+"gender.woman" = "女性";
+"gender.other" = "その他";
+"gender.plural.man" = "男性";
+"gender.plural.woman" = "女性";
+"gender.plural.other" = "ノンバイナリー";
+
+"level.chill.title" = "ゆるめ";
+"level.chill.subtitle" = "ウォームアップ。笑えて平和。";
+"level.party.title" = "パーティー";
+"level.party.subtitle" = "ハチャメチャで恥ずかしいやつ。";
+"level.flirty.title" = "ドキドキ";
+"level.flirty.subtitle" = "好きな人、褒め言葉、甘い緊張感。";
+"level.spicy.title" = "スパイシー";
+"level.spicy.subtitle" = "セクシーな秘密と大胆な挑戦。";
+"level.extreme.title" = "エクストリーム";
+"level.extreme.subtitle" = "フィルターなし。勇者だけどうぞ。";
+
+"mode.turns" = "順番に回す";
+"mode.bottle" = "ボトルを回す";
+
+"onboarding.tagline" = "みんなの秘密がバレちゃうパーティーゲーム。";
+"onboarding.social" = "忘れられない夜のために";
+"onboarding.levels.title" = "ゆるめからエクストリームまで";
+"onboarding.next" = "次へ";
+"onboarding.letsgo" = "さあ、遊ぼう 🔥";
+
+"players.title" = "誰が遊ぶ？";
+"players.subtitle" = "性別と好きなタイプで、ドキドキ系の挑戦のペアが決まるよ。";
+"players.add" = "プレイヤーを追加";
+"players.new" = "新しいプレイヤー";
+"players.name" = "名前";
+"players.namePlaceholder" = "名前を入力";
+"players.gender" = "わたしは";
+"players.attractedTo" = "好きなのは";
+"players.attractedHint" = "ドキドキ・スパイシー・エクストリームでペアを決めるためだけに使うよ。誰にも共有されません。";
+"players.into" = "好き：";
+"players.everyone" = "誰でも";
+"players.nobody" = "誰も";
+"players.remove" = "プレイヤーを削除";
+"players.needTwo" = "2人以上追加してスタート";
+
+"home.subtitle" = "レベルを選んで、カオスを始めよう";
+"home.banner.trial" = "プレミアムを3日間無料で試す";
+"home.banner.unlock" = "全レベルを解放";
+"home.banner.sub" = "ドキドキ・スパイシー・エクストリーム — みんなが本当は聞きたい質問";
+"home.players" = "プレイヤー（%ld）";
+"home.editPlayers" = "編集";
+"home.levels" = "レベル";
+"home.mode" = "ゲームモード";
+"home.start" = "ゲーム開始";
+"home.freeToday" = "今日はあと%ld枚無料";
+
+"age.title" = "18歳以上？";
+"age.message" = "スパイシーとエクストリームには大人向けの内容が含まれます。18歳以上で、みんながOKな場合だけ遊んでね。";
+"age.confirm" = "うん、18歳以上";
+"age.deny" = "いいえ";
+
+"game.truth" = "本音";
+"game.dare" = "挑戦";
+"game.random" = "おまかせ";
+"game.turn" = "%@の番";
+"game.choose" = "本音？それとも挑戦？";
+"game.forcedDare" = "2回連続で本音…次は強制で挑戦 😈";
+"game.forPlayer" = "%@へ";
+"game.with" = "%@と";
+"game.swap" = "チェンジ";
+"game.someone" = "誰か";
+"game.done" = "クリア ✅";
+"game.chicken" = "ビビった 🐔";
+"game.legendary" = "伝説級 +2";
+"game.reroll" = "引き直し（%ld）";
+"game.round" = "ラウンド%ld";
+"game.startTimer" = "60秒タイマー開始";
+"game.timeUp" = "タイムアップ！";
+"game.endConfirm" = "ゲームを終わる？";
+"game.endShowResults" = "結果を見る";
+"game.endQuit" = "結果を見ずに終わる";
+
+"penalty.title" = "%@がビビって逃げた！";
+"penalty.noEscape" = "罰ゲームはスキップ不可。ルールはルール。";
+"penalty.fallback" = "みんなで面白い罰ゲームを決めてもらおう。";
+
+"hotseat.title" = "ホットシート";
+"hotseat.body" = "全員が%@に1つずつ質問。スキップもウソもなし。乗り切ったら+2ポイント。";
+"hotseat.done" = "乗り切った 😮‍💨";
+
+"bottle.tap" = "タップで回す";
+"bottle.spinning" = "回転中…";
+
+"scores.title" = "スコアボード";
+"results.winner" = "%@の勝ち！";
+"results.loser" = "%@が最下位…次回はみんなに挑戦1つの借りだね 😈";
+"results.unlock" = "次回はスパイシー＆エクストリームを解放しよう";
+"results.close" = "ホームに戻る";
+
+"notifPrompt.title" = "パーティーを見逃さない";
+"notifPrompt.body" = "金曜・土曜の夜や、新しい挑戦が追加されたときにお知らせするよ。";
+"notifPrompt.yes" = "うん、通知して";
+"notifPrompt.no" = "今はいい";
+
+"notif.fri.title" = "花金だよ 🍾";
+"notif.fri.body" = "友達来てる？Truth or Dareを1ラウンドやれば、夜が一気に面白くなる。";
+"notif.sat.title" = "土曜日＝カオス 🔥";
+"notif.sat.body" = "今夜いちばん度胸があるのは誰？ゲームを始めて確かめよう。";
+"notif.wed.title" = "週の真ん中の秘密 🤫";
+"notif.wed.body" = "友達が「聞かれたくない」と思ってる質問がひとつある。見つけ出そう。";
+"notif.comeback.title" = "まだ決着ついてないよ 😈";
+"notif.comeback.loser" = "%@はまだみんなに挑戦1つの借りがある。リベンジの時間？";
+"notif.comeback.name" = "%@が次のラウンドを待ってるよ…";
+"notif.comeback.generic" = "友達にはまだ秘密がある。新しいラウンド、いっとく？";
+"notif.teaser.title" = "🌶️ スパイシーが待ってるよ";
+"notif.teaser.body" = "恥ずかしくて聞けなかった質問は、スパイシーレベルにあるよ。無料で試してみて。";
+"notif.trial.title" = "無料トライアルは明日で終了";
+"notif.trial.body" = "スパイシー＆エクストリームをそのまま楽しむか、更新前なら設定からいつでも解約できるよ。";
+
+"paywall.headline" = "🔥 な世界を解放";
+"paywall.headline.heating" = "パーティーが盛り上がってきた…";
+"paywall.headline.flirty" = "今日の無料ドキドキカードを使い切ったよ";
+"paywall.headline.locked" = "このレベルはプレミアム専用";
+"paywall.subtitle" = "全レベル、全カード、制限なし。みんなが本当は聞きたい質問がここに。";
+"paywall.f.levels" = "ドキドキ・スパイシー・エクストリーム";
+"paywall.f.cards" = "%ld以上の本音＆挑戦";
+"paywall.f.custom" = "オリジナルカードを作れる";
+"paywall.f.noLimits" = "1日の制限なし";
+"paywall.f.updates" = "アップデートごとに新カード追加";
+"paywall.plan.yearly" = "年間";
+"paywall.plan.weekly" = "週間";
+"paywall.plan.lifetime" = "買い切り";
+"paywall.lifetimeDetail" = "1回払えばずっと使える";
+"paywall.perWeekOnly" = "週あたりたった%@";
+"paywall.save" = "%ld%%お得";
+"paywall.bestValue" = "いちばんお得";
+"paywall.trialBadge" = "%ld日間無料";
+"paywall.perWeek" = "毎週";
+"paywall.perMonth" = "毎月";
+"paywall.perYear" = "毎年";
+"paywall.once" = "1回のみ";
+"paywall.tl.today" = "今日";
+"paywall.tl.todayDetail" = "全レベル・全カードにすぐアクセス。";
+"paywall.tl.reminder" = "2日目";
+"paywall.tl.reminderDetail" = "トライアル終了前にお知らせするよ。";
+"paywall.tl.end" = "3日目";
+"paywall.tl.endDetail" = "サブスク開始。それまでに解約すれば料金はかかりません。";
+"paywall.cta.trial" = "%ld日間の無料トライアルを始める";
+"paywall.cta.lifetime" = "ずっと解放する";
+"paywall.continue" = "続ける";
+"paywall.terms.trial" = "%1$ld日間無料、その後%2$@。自動更新、設定からいつでも解約できます。";
+"paywall.terms" = "%@。自動更新、設定からいつでも解約できます。";
+"paywall.oneTime" = "1回きりの購入。サブスクではありません。";
+"paywall.restore" = "復元";
+"paywall.terms.link" = "利用規約";
+"paywall.privacy" = "プライバシー";
+"paywall.unavailable" = "価格を読み込めませんでした。接続を確認してね。";
+"paywall.retry" = "もう一度試す";
+"paywall.error" = "購入に失敗しました";
+
+"settings.title" = "設定";
+"settings.premiumActive" = "プレミアム有効";
+"settings.trialEnds" = "無料トライアル終了日：%@";
+"settings.manage" = "サブスクを管理";
+"settings.game" = "ゲーム";
+"settings.dareTimer" = "挑戦用の60秒タイマー";
+"settings.customCards" = "オリジナルカード";
+"settings.notifications" = "通知";
+"settings.notificationsToggle" = "パーティーのリマインダー＆新しい挑戦";
+"settings.language" = "言語";
+"settings.languageInfo" = "アプリは端末の言語に従います。タップして設定で変更できます。";
+"settings.resetAge" = "18+レベルを非表示";
+
+"custom.type" = "タイプ";
+"custom.level" = "レベル";
+"custom.placeholder" = "本音か挑戦を書いてね…";
+"custom.add" = "カードを追加";
+"custom.hint" = "ヒント：{partner}と書くと、ほかのプレイヤーの名前が自動で入るよ。";
+"custom.yours" = "あなたのカード（%ld）";

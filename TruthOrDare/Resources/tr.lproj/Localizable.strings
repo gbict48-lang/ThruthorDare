@@ -1,0 +1,182 @@
+/* Truth or Dare?? — Türkçe. Keep every %@ / %ld / %1$ld placeholder intact when translating. */
+
+"common.cancel" = "İptal";
+"common.done" = "Tamam";
+"common.save" = "Kaydet";
+
+"gender.man" = "Erkek";
+"gender.woman" = "Kadın";
+"gender.other" = "Diğer";
+"gender.plural.man" = "Erkekler";
+"gender.plural.woman" = "Kadınlar";
+"gender.plural.other" = "Non-binary";
+
+"level.chill.title" = "Rahat";
+"level.chill.subtitle" = "Isınma turu. Komik ve zararsız.";
+"level.party.title" = "Parti";
+"level.party.subtitle" = "Çılgın, gürültülü ve utandırıcı.";
+"level.flirty.title" = "Flört";
+"level.flirty.subtitle" = "Hoşlantılar, iltifatlar ve gerilim.";
+"level.spicy.title" = "Ateşli";
+"level.spicy.subtitle" = "Seksi sırlar ve cüretkâr görevler.";
+"level.extreme.title" = "Ekstrem";
+"level.extreme.subtitle" = "Filtre yok. Sadece cesurlar için.";
+
+"mode.turns" = "Sırayla";
+"mode.bottle" = "Şişe çevir";
+
+"onboarding.tagline" = "Herkesin sırlarını ortaya döken parti oyunu.";
+"onboarding.social" = "Unutulmaz geceler için";
+"onboarding.levels.title" = "Rahattan ekstreme";
+"onboarding.next" = "İleri";
+"onboarding.letsgo" = "Hadi oynayalım 🔥";
+
+"players.title" = "Kimler oynuyor?";
+"players.subtitle" = "Flört görevlerinde kimin kiminle eşleşeceğini cinsiyet ve ilgi alanın belirler.";
+"players.add" = "Oyuncu ekle";
+"players.new" = "Yeni oyuncu";
+"players.name" = "İsim";
+"players.namePlaceholder" = "Bir isim gir";
+"players.gender" = "Ben";
+"players.attractedTo" = "İlgilendiğim";
+"players.attractedHint" = "Sadece Flört, Ateşli ve Ekstrem seviyelerinde eş bulmak için kullanılır. Asla paylaşılmaz.";
+"players.into" = "ilgi:";
+"players.everyone" = "herkes";
+"players.nobody" = "kimse";
+"players.remove" = "Oyuncuyu kaldır";
+"players.needTwo" = "Başlamak için en az 2 oyuncu ekle";
+
+"home.subtitle" = "Seviyeleri seç ve kaos başlasın";
+"home.banner.trial" = "Premium'u 3 gün ücretsiz dene";
+"home.banner.unlock" = "Tüm seviyelerin kilidini aç";
+"home.banner.sub" = "Flört, Ateşli ve Ekstrem — herkesin gizlice sormak istediği sorular";
+"home.players" = "Oyuncular (%ld)";
+"home.editPlayers" = "Düzenle";
+"home.levels" = "Seviyeler";
+"home.mode" = "Oyun modu";
+"home.start" = "Oyunu başlat";
+"home.freeToday" = "Bugün %ld ücretsiz";
+
+"age.title" = "18 yaşında veya daha büyük müsün?";
+"age.message" = "Ateşli ve Ekstrem seviyeleri yetişkin temaları içerir. Sadece 18 yaşını doldurmuş ve bundan rahatsız olmayan kişilerle oyna.";
+"age.confirm" = "Evet, 18+ yaşındayım";
+"age.deny" = "Hayır";
+
+"game.truth" = "Doğruluk";
+"game.dare" = "Cesaret";
+"game.random" = "Sürpriz yap";
+"game.turn" = "Sıra: %@";
+"game.choose" = "Doğruluk mu cesaret mi?";
+"game.forcedDare" = "Üst üste 2 doğruluk… şimdi cesaret zorunlu 😈";
+"game.forPlayer" = "Oyuncu: %@";
+"game.with" = "Partner: %@";
+"game.swap" = "Değiştir";
+"game.someone" = "biri";
+"game.done" = "Yaptım ✅";
+"game.chicken" = "Korktum 🐔";
+"game.legendary" = "Efsane +2";
+"game.reroll" = "Yeni kart (%ld)";
+"game.round" = "Tur %ld";
+"game.startTimer" = "60 sn sayacı başlat";
+"game.timeUp" = "Süre doldu!";
+"game.endConfirm" = "Oyun bitsin mi?";
+"game.endShowResults" = "Sonuçları göster";
+"game.endQuit" = "Sonuçsuz çık";
+
+"penalty.title" = "%@ korktu!";
+"penalty.noEscape" = "Cezalar atlanamaz. Kural kuraldır.";
+"penalty.fallback" = "Grup sana komik bir ceza seçsin.";
+
+"hotseat.title" = "SICAK KOLTUK";
+"hotseat.body" = "Herkes bir soru soruyor, cevaplayan: %@. Atlamak yok, yalan yok. Hayatta kalırsan +2 puan.";
+"hotseat.done" = "Hayatta kaldım 😮‍💨";
+
+"bottle.tap" = "Çevirmek için dokun";
+"bottle.spinning" = "Dönüyor…";
+
+"scores.title" = "Puan tablosu";
+"results.winner" = "Kazanan: %@!";
+"results.loser" = "Sonuncu: %@… bir dahaki sefere herkese bir cesaret borçlu 😈";
+"results.unlock" = "Bir dahaki sefere Ateşli ve Ekstrem'in kilidini aç";
+"results.close" = "Ana sayfaya dön";
+
+"notifPrompt.title" = "Hiçbir partiyi kaçırma";
+"notifPrompt.body" = "Cuma ve cumartesi akşamları ve yeni görevler geldiğinde haber al.";
+"notifPrompt.yes" = "Evet, haber ver";
+"notifPrompt.no" = "Şimdi değil";
+
+"notif.fri.title" = "Cuma akşamı geldi 🍾";
+"notif.fri.body" = "Arkadaşların mı geldi? Bir tur Truth or Dare?? ve gece ilginçleşir.";
+"notif.sat.title" = "Cumartesi = kaos 🔥";
+"notif.sat.body" = "Bu gece kim yeterince cesur? Bir oyun başlat ve öğren.";
+"notif.wed.title" = "Hafta ortası sırrı 🤫";
+"notif.wed.body" = "Arkadaşlarının sormandan korktuğu bir soru var. Onu bul.";
+"notif.comeback.title" = "Yarım kalan iş 😈";
+"notif.comeback.loser" = "%@ hâlâ herkese bir cesaret borçlu. İntikam zamanı mı?";
+"notif.comeback.name" = "%@ bir sonraki turu bekliyor…";
+"notif.comeback.generic" = "Arkadaşlarının hâlâ sırları var. Yeni bir tura ne dersin?";
+"notif.teaser.title" = "🌶️ Ateşli seni bekliyor";
+"notif.teaser.body" = "Sormaya utandığın sorular Ateşli seviyesinde. Ücretsiz dene.";
+"notif.trial.title" = "Ücretsiz denemen yarın bitiyor";
+"notif.trial.body" = "Ateşli ve Ekstrem açık kalsın ya da yenilenmeden önce Ayarlar'dan istediğin zaman iptal et.";
+
+"paywall.headline" = "🔥 tarafın kilidini aç";
+"paywall.headline.heating" = "Parti kızışıyor…";
+"paywall.headline.flirty" = "Bugünkü ücretsiz Flört kartlarını kullandın";
+"paywall.headline.locked" = "Bu seviye Premium oyuncular için";
+"paywall.subtitle" = "Tüm seviyeler, tüm kartlar, sınır yok. Herkesin gizlice sormak istediği sorular.";
+"paywall.f.levels" = "Flört, Ateşli ve Ekstrem seviyeleri";
+"paywall.f.cards" = "%ld+ doğruluk ve cesaret kartı";
+"paywall.f.custom" = "Kendi kartlarını yaz";
+"paywall.f.noLimits" = "Günlük sınır yok";
+"paywall.f.updates" = "Her güncellemede yeni kartlar";
+"paywall.plan.yearly" = "Yıllık";
+"paywall.plan.weekly" = "Haftalık";
+"paywall.plan.lifetime" = "Ömür boyu";
+"paywall.lifetimeDetail" = "Bir kez öde, sonsuza dek senin";
+"paywall.perWeekOnly" = "Haftalık sadece %@";
+"paywall.save" = "%%%ld TASARRUF";
+"paywall.bestValue" = "EN AVANTAJLI";
+"paywall.trialBadge" = "%ld GÜN ÜCRETSİZ";
+"paywall.perWeek" = "haftalık";
+"paywall.perMonth" = "aylık";
+"paywall.perYear" = "yıllık";
+"paywall.once" = "tek seferlik";
+"paywall.tl.today" = "Bugün";
+"paywall.tl.todayDetail" = "Tüm seviyelere ve kartlara anında erişim.";
+"paywall.tl.reminder" = "2. gün";
+"paywall.tl.reminderDetail" = "Denemen bitmeden sana hatırlatacağız.";
+"paywall.tl.end" = "3. gün";
+"paywall.tl.endDetail" = "Aboneliğin başlar. Ondan önce istediğin zaman iptal et, hiçbir şey ödeme.";
+"paywall.cta.trial" = "%ld günlük ücretsiz denememi başlat";
+"paywall.cta.lifetime" = "Sonsuza dek aç";
+"paywall.continue" = "Devam";
+"paywall.terms.trial" = "%1$ld gün ücretsiz, ardından %2$@. Otomatik yenilenir, istediğin zaman Ayarlar'dan iptal et.";
+"paywall.terms" = "%@. Otomatik yenilenir, istediğin zaman Ayarlar'dan iptal et.";
+"paywall.oneTime" = "Tek seferlik satın alma. Abonelik yok.";
+"paywall.restore" = "Geri yükle";
+"paywall.terms.link" = "Koşullar";
+"paywall.privacy" = "Gizlilik";
+"paywall.unavailable" = "Fiyatlar yüklenemedi. Bağlantını kontrol et.";
+"paywall.retry" = "Tekrar dene";
+"paywall.error" = "Satın alma başarısız";
+
+"settings.title" = "Ayarlar";
+"settings.premiumActive" = "Premium aktif";
+"settings.trialEnds" = "Ücretsiz deneme bitişi: %@";
+"settings.manage" = "Aboneliği yönet";
+"settings.game" = "Oyun";
+"settings.dareTimer" = "60 saniyelik cesaret sayacı";
+"settings.customCards" = "Kendi kartların";
+"settings.notifications" = "Bildirimler";
+"settings.notificationsToggle" = "Parti hatırlatmaları ve yeni görevler";
+"settings.language" = "Dil";
+"settings.languageInfo" = "Uygulama cihazının dilini kullanır. Ayarlar'dan değiştirmek için dokun.";
+"settings.resetAge" = "18+ seviyeleri gizle";
+
+"custom.type" = "Tür";
+"custom.level" = "Seviye";
+"custom.placeholder" = "Doğruluk sorunu ya da cesaret görevini yaz…";
+"custom.add" = "Kart ekle";
+"custom.hint" = "İpucu: {partner} yaz, uygulama başka bir oyuncunun adını yerleştirsin.";
+"custom.yours" = "Kartların (%ld)";

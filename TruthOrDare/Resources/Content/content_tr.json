@@ -1,0 +1,1886 @@
+{
+ "cards": [
+  {
+   "id": "ch-t-01",
+   "l": "chill",
+   "k": "t",
+   "x": "Çalma listendeki en utanç verici şarkı hangisi?"
+  },
+  {
+   "id": "ch-t-02",
+   "l": "chill",
+   "k": "t",
+   "x": "Bugüne kadar yediğin en tuhaf şey ne?"
+  },
+  {
+   "id": "ch-t-03",
+   "l": "chill",
+   "k": "t",
+   "x": "Kimsenin bilmediği bir alışkanlığın ne?"
+  },
+  {
+   "id": "ch-t-04",
+   "l": "chill",
+   "k": "t",
+   "x": "Okulda yaşadığın en utanç verici an neydi?"
+  },
+  {
+   "id": "ch-t-05",
+   "l": "chill",
+   "k": "t",
+   "x": "Bir günlüğüne buradaki biriyle hayatını değiştirebilseydin, kim olurdu?"
+  },
+  {
+   "id": "ch-t-06",
+   "l": "chill",
+   "k": "t",
+   "x": "Hâlâ yaptığın en çocukça şey ne?"
+  },
+  {
+   "id": "ch-t-07",
+   "l": "chill",
+   "k": "t",
+   "x": "Aldığın en kötü hediye neydi?"
+  },
+  {
+   "id": "ch-t-08",
+   "l": "chill",
+   "k": "t",
+   "x": "Bir şeyden kaçmak için hiç hasta numarası yaptın mı? Neydi o?"
+  },
+  {
+   "id": "ch-t-09",
+   "l": "chill",
+   "k": "t",
+   "x": "En mantıksız korkun ne?"
+  },
+  {
+   "id": "ch-t-10",
+   "l": "chill",
+   "k": "t",
+   "x": "Hatırladığın en garip rüya ne?"
+  },
+  {
+   "id": "ch-t-11",
+   "l": "chill",
+   "k": "t",
+   "x": "İlk ünlü aşkın kimdi?"
+  },
+  {
+   "id": "ch-t-12",
+   "l": "chill",
+   "k": "t",
+   "x": "Duş almadan en uzun ne kadar kaldın?"
+  },
+  {
+   "id": "ch-t-13",
+   "l": "chill",
+   "k": "t",
+   "x": "Çocukken söyleyip hiç itiraf etmediğin bir yalan ne?"
+  },
+  {
+   "id": "ch-t-14",
+   "l": "chill",
+   "k": "t",
+   "x": "Gizli gizli izlediğin, utandığın dizi hangisi?"
+  },
+  {
+   "id": "ch-t-15",
+   "l": "chill",
+   "k": "t",
+   "x": "Kendini yaraladığın en aptalca yol neydi?"
+  },
+  {
+   "id": "ch-t-16",
+   "l": "chill",
+   "k": "t",
+   "x": "Gizlice gurur duyduğun bir şey ne?"
+  },
+  {
+   "id": "ch-t-17",
+   "l": "chill",
+   "k": "t",
+   "x": "Telefonunda en son ne arattın?"
+  },
+  {
+   "id": "ch-t-18",
+   "l": "chill",
+   "k": "t",
+   "x": "Bir zombi kıyametinde buradakilerden en uzun kim hayatta kalırdı?"
+  },
+  {
+   "id": "ch-t-19",
+   "l": "chill",
+   "k": "t",
+   "x": "Hayatındaki en kötü saç kesimi hangisiydi?"
+  },
+  {
+   "id": "ch-t-20",
+   "l": "chill",
+   "k": "t",
+   "x": "Gereksiz bir şeye harcadığın en fazla para ne kadar?"
+  },
+  {
+   "id": "ch-t-21",
+   "l": "chill",
+   "k": "t",
+   "x": "Evde yalnızken yapıp başkalarının önünde asla yapmayacağın şey ne?"
+  },
+  {
+   "id": "ch-t-22",
+   "l": "chill",
+   "k": "t",
+   "x": "Seviyormuş gibi yaptığın bir yemek hangisi?"
+  },
+  {
+   "id": "ch-t-23",
+   "l": "chill",
+   "k": "t",
+   "x": "Hiç tamamen yanlış bir anda gülmeye başladın mı?"
+  },
+  {
+   "id": "ch-t-24",
+   "l": "chill",
+   "k": "t",
+   "x": "Ailenle başının en çok derde girdiği an neydi?"
+  },
+  {
+   "id": "ch-t-25",
+   "l": "chill",
+   "k": "t",
+   "x": "Kendinde değiştirmek istediğin bir şey ne?"
+  },
+  {
+   "id": "ch-t-26",
+   "l": "chill",
+   "k": "t",
+   "x": "Çocukken lakabın neydi?"
+  },
+  {
+   "id": "ch-t-27",
+   "l": "chill",
+   "k": "t",
+   "x": "İnternette paylaştığın en utanç verici, cringe şey neydi?"
+  },
+  {
+   "id": "ch-t-28",
+   "l": "chill",
+   "k": "t",
+   "x": "Sence bu odada en çok kim konuşuyor?"
+  },
+  {
+   "id": "ch-t-29",
+   "l": "chill",
+   "k": "t",
+   "x": "En büyük mutfak felaketin neydi?"
+  },
+  {
+   "id": "ch-t-30",
+   "l": "chill",
+   "k": "t",
+   "x": "Çocukken inandığın ama tamamen yanlış çıkan bir şey ne?"
+  },
+  {
+   "id": "ch-d-01",
+   "l": "chill",
+   "k": "d",
+   "x": "Bu odadaki birinin taklidini yap, biri kim olduğunu bilene kadar devam et."
+  },
+  {
+   "id": "ch-d-02",
+   "l": "chill",
+   "k": "d",
+   "x": "Sonraki 3 tur boyunca grubun seçtiği bir aksanla konuş."
+  },
+  {
+   "id": "ch-d-03",
+   "l": "chill",
+   "k": "d",
+   "x": "Galerindeki son fotoğrafı göster."
+  },
+  {
+   "id": "ch-d-04",
+   "l": "chill",
+   "k": "d",
+   "x": "Alfabeyi söylerken 15 squat yap."
+  },
+  {
+   "id": "ch-d-05",
+   "l": "chill",
+   "k": "d",
+   "x": "{partner} eline minik bir karalama çizsin."
+  },
+  {
+   "id": "ch-d-06",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar sadece soru cümleleriyle konuş."
+  },
+  {
+   "id": "ch-d-07",
+   "l": "chill",
+   "k": "d",
+   "x": "Odanın bir ucundan diğerine en iyi podyum yürüyüşünü yap."
+  },
+  {
+   "id": "ch-d-08",
+   "l": "chill",
+   "k": "d",
+   "x": "10 saniye boyunca dirseğini yalamaya çalış."
+  },
+  {
+   "id": "ch-d-09",
+   "l": "chill",
+   "k": "d",
+   "x": "Burnunun üstünde 10 saniye kaşık dengele."
+  },
+  {
+   "id": "ch-d-10",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir fıkra anlat. Kimse gülmezse bir tane daha."
+  },
+  {
+   "id": "ch-d-11",
+   "l": "chill",
+   "k": "d",
+   "x": "Oyun bitene kadar zil sesini ya da duvar kâğıdını grup seçsin."
+  },
+  {
+   "id": "ch-d-12",
+   "l": "chill",
+   "k": "d",
+   "x": "Müzik olmadan en iyi dans hareketini yap."
+  },
+  {
+   "id": "ch-d-13",
+   "l": "chill",
+   "k": "d",
+   "x": "20 saniye boyunca en sevdiğin hayvanı taklit et."
+  },
+  {
+   "id": "ch-d-14",
+   "l": "chill",
+   "k": "d",
+   "x": "Alfabeyi tersten, olabildiğince hızlı söyle."
+  },
+  {
+   "id": "ch-d-15",
+   "l": "chill",
+   "k": "d",
+   "x": "Bu odada olanları anlatan bir haber muhabiri gibi davran."
+  },
+  {
+   "id": "ch-d-16",
+   "l": "chill",
+   "k": "d",
+   "x": "{partner} saçını istediği gibi yapsın."
+  },
+  {
+   "id": "ch-d-17",
+   "l": "chill",
+   "k": "d",
+   "x": "Grup seni güldürmeye çalışırken 30 saniye plank yap."
+  },
+  {
+   "id": "ch-d-18",
+   "l": "chill",
+   "k": "d",
+   "x": "En son dinlediğin şarkının nakaratını söyle."
+  },
+  {
+   "id": "ch-d-19",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar fısıldayarak konuş."
+  },
+  {
+   "id": "ch-d-20",
+   "l": "chill",
+   "k": "d",
+   "x": "Sana en yakın eşyayı satan bir reklam sunucusu ol."
+  },
+  {
+   "id": "ch-d-21",
+   "l": "chill",
+   "k": "d",
+   "x": "Çoraplar hakkında 30 saniyelik motive edici bir konuşma yap."
+  },
+  {
+   "id": "ch-d-22",
+   "l": "chill",
+   "k": "d",
+   "x": "Yapabildiğin en çirkin suratı yap ve 10 saniye öyle kal."
+  },
+  {
+   "id": "ch-d-23",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir sonraki tura kadar {partner} ile bir kıyafet parçanı değiştir."
+  },
+  {
+   "id": "ch-d-24",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar robotmuş gibi davran."
+  },
+  {
+   "id": "ch-d-25",
+   "l": "chill",
+   "k": "d",
+   "x": "15 saniyede 10 meyve say."
+  },
+  {
+   "id": "ch-d-26",
+   "l": "chill",
+   "k": "d",
+   "x": "Elinde bir buz küpü (ya da soğuk bir şey) tut, eriyene ya da tur bitene kadar."
+  },
+  {
+   "id": "ch-d-27",
+   "l": "chill",
+   "k": "d",
+   "x": "Her oyuncuya farklı bir aksanla iltifat et."
+  },
+  {
+   "id": "ch-d-28",
+   "l": "chill",
+   "k": "d",
+   "x": "Sıra tekrar sana gelene kadar tek ayak üstünde zıpla."
+  },
+  {
+   "id": "ch-d-29",
+   "l": "chill",
+   "k": "d",
+   "x": "Kahramanı {partner} olan kısa bir rap uydur."
+  },
+  {
+   "id": "ch-d-30",
+   "l": "chill",
+   "k": "d",
+   "x": "Bir arkadaşına 'Ne yaptığını biliyorum' yaz ve cevabını göster."
+  },
+  {
+   "id": "pa-t-01",
+   "l": "party",
+   "k": "t",
+   "x": "Sarhoşken ya da çok yorgunken yaptığın en utanç verici şey ne?"
+  },
+  {
+   "id": "pa-t-02",
+   "l": "party",
+   "k": "t",
+   "x": "Ailenden sakladığın en büyük sır ne?"
+  },
+  {
+   "id": "pa-t-03",
+   "l": "party",
+   "k": "t",
+   "x": "Bir ceset saklaman gerekse buradan kimi arardın?"
+  },
+  {
+   "id": "pa-t-04",
+   "l": "party",
+   "k": "t",
+   "x": "Gittiğin en kötü randevu hangisiydi?"
+  },
+  {
+   "id": "pa-t-05",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç eski sevgilini internetten stalkladın mı? Ne buldun?"
+  },
+  {
+   "id": "pa-t-06",
+   "l": "party",
+   "k": "t",
+   "x": "Bu odadaki biri hakkında söylediğin en kötü şey ne?"
+  },
+  {
+   "id": "pa-t-07",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç yapmaman gereken bir şeyi yaparken yakalandın mı?"
+  },
+  {
+   "id": "pa-t-08",
+   "l": "party",
+   "k": "t",
+   "x": "Plandan kaçmak için söylediğin en kötü yalan neydi?"
+  },
+  {
+   "id": "pa-t-09",
+   "l": "party",
+   "k": "t",
+   "x": "Yaptığın en yasa dışı şey ne?"
+  },
+  {
+   "id": "pa-t-10",
+   "l": "party",
+   "k": "t",
+   "x": "Bu odada asansörde kiminle mahsur kalmayı en az isterdin?"
+  },
+  {
+   "id": "pa-t-11",
+   "l": "party",
+   "k": "t",
+   "x": "Yaydığın ve yalan çıkan bir dedikodu ne?"
+  },
+  {
+   "id": "pa-t-12",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç birinin mesajlarını haberi olmadan okudun mu?"
+  },
+  {
+   "id": "pa-t-13",
+   "l": "party",
+   "k": "t",
+   "x": "Birini en uzun ne kadar ghostladın?"
+  },
+  {
+   "id": "pa-t-14",
+   "l": "party",
+   "k": "t",
+   "x": "Arama geçmişindeki en utanç verici şey ne?"
+  },
+  {
+   "id": "pa-t-15",
+   "l": "party",
+   "k": "t",
+   "x": "Hangi arkadaşının sevgilisini gizliden gizliye sevmedin?"
+  },
+  {
+   "id": "pa-t-16",
+   "l": "party",
+   "k": "t",
+   "x": "Bir gece dışarıda yaptığın en çılgın şey ne?"
+  },
+  {
+   "id": "pa-t-17",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç sınavda ya da bir oyunda kopya çektin mi?"
+  },
+  {
+   "id": "pa-t-18",
+   "l": "party",
+   "k": "t",
+   "x": "En büyük red flag'in ne?"
+  },
+  {
+   "id": "pa-t-19",
+   "l": "party",
+   "k": "t",
+   "x": "Yanlış kişiye gönderdiğin en garip mesaj neydi?"
+  },
+  {
+   "id": "pa-t-20",
+   "l": "party",
+   "k": "t",
+   "x": "Burada müzik zevki en kötü olan kim?"
+  },
+  {
+   "id": "pa-t-21",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç bir hediyeyi beğenmiş gibi yapıp sonra satıp ya da başkasına hediye ettin mi?"
+  },
+  {
+   "id": "pa-t-22",
+   "l": "party",
+   "k": "t",
+   "x": "Yaptığın en çocukça intikam ne?"
+  },
+  {
+   "id": "pa-t-23",
+   "l": "party",
+   "k": "t",
+   "x": "Patronunun asla öğrenmesini istemeyeceğin bir şey ne?"
+  },
+  {
+   "id": "pa-t-24",
+   "l": "party",
+   "k": "t",
+   "x": "Bu odada en çok kim ünlü olur? En az kim?"
+  },
+  {
+   "id": "pa-t-25",
+   "l": "party",
+   "k": "t",
+   "x": "Bir ilişkide yaptığın en büyük hata ne?"
+  },
+  {
+   "id": "pa-t-26",
+   "l": "party",
+   "k": "t",
+   "x": "Hiç bir arkadaşının kardeşinden hoşlandın mı?"
+  },
+  {
+   "id": "pa-t-27",
+   "l": "party",
+   "k": "t",
+   "x": "Saçma bir şey yüzünden en çok ne zaman ağladın?"
+  },
+  {
+   "id": "pa-t-28",
+   "l": "party",
+   "k": "t",
+   "x": "Bu akşamki kıyafetlere göre herkesi en iyiden en kötüye sırala."
+  },
+  {
+   "id": "pa-t-29",
+   "l": "party",
+   "k": "t",
+   "x": "Burada kimsenin bilmediği gizli bir yeteneğin ne?"
+  },
+  {
+   "id": "pa-t-30",
+   "l": "party",
+   "k": "t",
+   "x": "En son ne hakkında yalan söyledin?"
+  },
+  {
+   "id": "pa-d-01",
+   "l": "party",
+   "k": "d",
+   "x": "Grup son gönderdiğin 5 mesajı yüksek sesle okusun."
+  },
+  {
+   "id": "pa-d-02",
+   "l": "party",
+   "k": "d",
+   "x": "Rehberinden rastgele birini ara ve ona 'İyi ki doğdun' şarkısını söyle."
+  },
+  {
+   "id": "pa-d-03",
+   "l": "party",
+   "k": "d",
+   "x": "Grubun seçtiği bir açıklamayla hikâye paylaş."
+  },
+  {
+   "id": "pa-d-04",
+   "l": "party",
+   "k": "d",
+   "x": "{partner} rehberindeki herhangi birine mesaj atsın (bir kez veto hakkın var)."
+  },
+  {
+   "id": "pa-d-05",
+   "l": "party",
+   "k": "d",
+   "x": "20 saniye boyunca en dramatik sahte ağlamanı yap."
+  },
+  {
+   "id": "pa-d-06",
+   "l": "party",
+   "k": "d",
+   "x": "Bu haftaki ekran süreni göster."
+  },
+  {
+   "id": "pa-d-07",
+   "l": "party",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar korsan gibi konuş."
+  },
+  {
+   "id": "pa-d-08",
+   "l": "party",
+   "k": "d",
+   "x": "Grup 30 saniye boyunca fotoğraflarına baksın."
+  },
+  {
+   "id": "pa-d-09",
+   "l": "party",
+   "k": "d",
+   "x": "Bir arkadaşını işletmek için ara ve onu 30 saniye hatta tut."
+  },
+  {
+   "id": "pa-d-10",
+   "l": "party",
+   "k": "d",
+   "x": "15 saniye twerk yap."
+  },
+  {
+   "id": "pa-d-11",
+   "l": "party",
+   "k": "d",
+   "x": "{partner} sana yeni bir lakap koysun, oyun bitene kadar herkes onu kullanmak zorunda."
+  },
+  {
+   "id": "pa-d-12",
+   "l": "party",
+   "k": "d",
+   "x": "Son mesajlaşmanı dramatik bir şekilde oku."
+  },
+  {
+   "id": "pa-d-13",
+   "l": "party",
+   "k": "d",
+   "x": "Telefonundaki en son ekran görüntüsünü göster."
+  },
+  {
+   "id": "pa-d-14",
+   "l": "party",
+   "k": "d",
+   "x": "Grup bir emoji seçsin, sonraki 3 mesajına sadece onunla cevap ver."
+  },
+  {
+   "id": "pa-d-15",
+   "l": "party",
+   "k": "d",
+   "x": "Grubun seçtiği bir aşk şarkısıyla {partner} için serenat yap."
+  },
+  {
+   "id": "pa-d-16",
+   "l": "party",
+   "k": "d",
+   "x": "Ünlü bir film sahnesini canlandır, diğerleri tahmin etsin."
+  },
+  {
+   "id": "pa-d-17",
+   "l": "party",
+   "k": "d",
+   "x": "1 dakika boyunca en iyi stand-up gösterini yap."
+  },
+  {
+   "id": "pa-d-18",
+   "l": "party",
+   "k": "d",
+   "x": "Biri seni 10 saniye gıdıklasın, gülmemeye çalış."
+  },
+  {
+   "id": "pa-d-19",
+   "l": "party",
+   "k": "d",
+   "x": "Grubun mutfaktan seçtiği bir şeyden bir kaşık ye."
+  },
+  {
+   "id": "pa-d-20",
+   "l": "party",
+   "k": "d",
+   "x": "24 saat boyunca profil fotoğrafını grubun seçtiği bir fotoğrafla değiştir."
+  },
+  {
+   "id": "pa-d-21",
+   "l": "party",
+   "k": "d",
+   "x": "En yakın arkadaşına şarkı söylediğin bir sesli mesaj gönder."
+  },
+  {
+   "id": "pa-d-22",
+   "l": "party",
+   "k": "d",
+   "x": "Bir tur boyunca {partner} ile telefonlarınızı değiştirin."
+  },
+  {
+   "id": "pa-d-23",
+   "l": "party",
+   "k": "d",
+   "x": "Oyun bitene kadar kıyafetlerini ters giy."
+  },
+  {
+   "id": "pa-d-24",
+   "l": "party",
+   "k": "d",
+   "x": "Grup alnına (silinebilir) kalemle bir kelime yazsın."
+  },
+  {
+   "id": "pa-d-25",
+   "l": "party",
+   "k": "d",
+   "x": "{partner} flört ederken nasıl görünüyor? En iyi taklidini yap."
+  },
+  {
+   "id": "pa-d-26",
+   "l": "party",
+   "k": "d",
+   "x": "En utanç verici selfie suratını tekrar yap ve fotoğraf çek."
+  },
+  {
+   "id": "pa-d-27",
+   "l": "party",
+   "k": "d",
+   "x": "{partner} için 30 saniyelik omuz masajı yap."
+  },
+  {
+   "id": "pa-d-28",
+   "l": "party",
+   "k": "d",
+   "x": "30 saniye içinde herkesi güldürmeye çalış. Başaramazsan 10 şınav çek."
+  },
+  {
+   "id": "pa-d-29",
+   "l": "party",
+   "k": "d",
+   "x": "Panoya en son kopyaladığın şeyi yüksek sesle oku."
+  },
+  {
+   "id": "pa-d-30",
+   "l": "party",
+   "k": "d",
+   "x": "Bir günlüğüne sonraki durumunu ya da biyografini grup seçsin."
+  },
+  {
+   "id": "fl-t-01",
+   "l": "flirty",
+   "k": "t",
+   "x": "Buradan kiminle randevuya çıkardın?"
+  },
+  {
+   "id": "fl-t-02",
+   "l": "flirty",
+   "k": "t",
+   "x": "Çekici bulduğun birinde ilk neyi fark edersin?"
+  },
+  {
+   "id": "fl-t-03",
+   "l": "flirty",
+   "k": "t",
+   "x": "Bir kişilikte seni en çok ne etkiler?"
+  },
+  {
+   "id": "fl-t-04",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç bu odadaki birinden hoşlandın mı?"
+  },
+  {
+   "id": "fl-t-05",
+   "l": "flirty",
+   "k": "t",
+   "x": "Sende gerçekten işe yaramış en klişe tavlama repliği ne?"
+  },
+  {
+   "id": "fl-t-06",
+   "l": "flirty",
+   "k": "t",
+   "x": "Mükemmel ilk randevunu anlat."
+  },
+  {
+   "id": "fl-t-07",
+   "l": "flirty",
+   "k": "t",
+   "x": "Birinin senin için yaptığı en romantik şey ne?"
+  },
+  {
+   "id": "fl-t-08",
+   "l": "flirty",
+   "k": "t",
+   "x": "Son hoşlandığın kişi kimdi ve bunu biliyor mu?"
+  },
+  {
+   "id": "fl-t-09",
+   "l": "flirty",
+   "k": "t",
+   "x": "{partner} hakkında en çekici bulduğun şey ne?"
+  },
+  {
+   "id": "fl-t-10",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç flörtöz bir mesaj atıp anında pişman oldun mu?"
+  },
+  {
+   "id": "fl-t-11",
+   "l": "flirty",
+   "k": "t",
+   "x": "Sevgi dilin ne?"
+  },
+  {
+   "id": "fl-t-12",
+   "l": "flirty",
+   "k": "t",
+   "x": "Uzun bir sarılma mı, yavaş bir öpücük mü?"
+  },
+  {
+   "id": "fl-t-13",
+   "l": "flirty",
+   "k": "t",
+   "x": "Bir randevuda seni en çok soğutan şey ne?"
+  },
+  {
+   "id": "fl-t-14",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç aşık olmaman gereken birine aşık oldun mu?"
+  },
+  {
+   "id": "fl-t-15",
+   "l": "flirty",
+   "k": "t",
+   "x": "Birine yaptığın en cesur hamle neydi?"
+  },
+  {
+   "id": "fl-t-16",
+   "l": "flirty",
+   "k": "t",
+   "x": "Bu odadan biriyle çıkmak zorunda olsaydın kim olurdu ve neden?"
+  },
+  {
+   "id": "fl-t-17",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hangi iltifat seni her seferinde kızartır?"
+  },
+  {
+   "id": "fl-t-18",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç buradaki biriyle ilgili rüya gördün mü?"
+  },
+  {
+   "id": "fl-t-19",
+   "l": "flirty",
+   "k": "t",
+   "x": "En unutulmaz öpücüğün hangisiydi?"
+  },
+  {
+   "id": "fl-t-20",
+   "l": "flirty",
+   "k": "t",
+   "x": "Birini anında daha çekici yapan şey ne?"
+  },
+  {
+   "id": "fl-t-21",
+   "l": "flirty",
+   "k": "t",
+   "x": "Kaç kişiyi öptün?"
+  },
+  {
+   "id": "fl-t-22",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç aynı anda iki kişiye aşık oldun mu?"
+  },
+  {
+   "id": "fl-t-23",
+   "l": "flirty",
+   "k": "t",
+   "x": "Havayı ısıtmak için hangi şarkıyı açarsın?"
+  },
+  {
+   "id": "fl-t-24",
+   "l": "flirty",
+   "k": "t",
+   "x": "Birini öptüğün en romantik yer neresiydi?"
+  },
+  {
+   "id": "fl-t-25",
+   "l": "flirty",
+   "k": "t",
+   "x": "Senden küçük ya da büyük biriyle çıkar mıydın? Kaç yaş fark?"
+  },
+  {
+   "id": "fl-t-26",
+   "l": "flirty",
+   "k": "t",
+   "x": "Hiç ilk adımı sen attın mı? Nasıl geçti?"
+  },
+  {
+   "id": "fl-t-27",
+   "l": "flirty",
+   "k": "t",
+   "x": "{partner} hakkında bilmesini istediğin bir şey var mı? Ne?"
+  },
+  {
+   "id": "fl-t-28",
+   "l": "flirty",
+   "k": "t",
+   "x": "İlk görüşte aşka inanır mısın? Sana oldu mu?"
+  },
+  {
+   "id": "fl-t-29",
+   "l": "flirty",
+   "k": "t",
+   "x": "Burada en flörtöz enerjiyi kim yayıyor?"
+  },
+  {
+   "id": "fl-t-30",
+   "l": "flirty",
+   "k": "t",
+   "x": "Gizli flört taktiğin ne?"
+  },
+  {
+   "id": "fl-d-01",
+   "l": "flirty",
+   "k": "d",
+   "x": "Göz göze bakarak en iyi tavlama repliğini söyle. Hedef: {partner}."
+  },
+  {
+   "id": "fl-d-02",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile 30 saniye boyunca gülmeden göz göze bakın."
+  },
+  {
+   "id": "fl-d-03",
+   "l": "flirty",
+   "k": "d",
+   "x": "Kulağına tatlı bir şey fısılda. Kime mi? {partner}."
+  },
+  {
+   "id": "fl-d-04",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için bir dış görünüş, bir de kişilik iltifatı et."
+  },
+  {
+   "id": "fl-d-05",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile 30 saniye ağır dans edin."
+  },
+  {
+   "id": "fl-d-06",
+   "l": "flirty",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar {partner} ile el ele tutuşun."
+  },
+  {
+   "id": "fl-d-07",
+   "l": "flirty",
+   "k": "d",
+   "x": "Yanağına bir öpücük kondur. Kimin mi? {partner}."
+  },
+  {
+   "id": "fl-d-08",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için bir flört uygulaması profili yazıyormuş gibi onu anlat."
+  },
+  {
+   "id": "fl-d-09",
+   "l": "flirty",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar kucağına otur. Kimin mi? {partner}."
+  },
+  {
+   "id": "fl-d-10",
+   "l": "flirty",
+   "k": "d",
+   "x": "Son hoşlandığın kişiye flörtöz bir emoji gönder."
+  },
+  {
+   "id": "fl-d-11",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} hoşlandığın biriyle son konuşmanı okusun."
+  },
+  {
+   "id": "fl-d-12",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için 4 dizelik bir aşk şiiri yaz ve yüksek sesle oku."
+  },
+  {
+   "id": "fl-d-13",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için 1 dakikalık el masajı yap."
+  },
+  {
+   "id": "fl-d-14",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile randevuya çıkmak isteseydin nasıl teklif ederdin? Canlandır."
+  },
+  {
+   "id": "fl-d-15",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile romantik bir film sahnesini canlandırın."
+  },
+  {
+   "id": "fl-d-16",
+   "l": "flirty",
+   "k": "d",
+   "x": "20 saniye boyunca sadece gözlerinle flört et. Hedef: {partner}."
+  },
+  {
+   "id": "fl-d-17",
+   "l": "flirty",
+   "k": "d",
+   "x": "Odanın bir ucundan diğerine en seksi yürüyüşünü yap."
+  },
+  {
+   "id": "fl-d-18",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile 20 saniye sarılın."
+  },
+  {
+   "id": "fl-d-19",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} bir şarkı seçsin, sen de onun için dans et."
+  },
+  {
+   "id": "fl-d-20",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} ile mükemmel bir randevuda yapacağın 3 şeyi söyle."
+  },
+  {
+   "id": "fl-d-21",
+   "l": "flirty",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar başını omzuna yasla. Kimin mi? {partner}."
+  },
+  {
+   "id": "fl-d-22",
+   "l": "flirty",
+   "k": "d",
+   "x": "Eline bir kalp çiz. Kimin mi? {partner}."
+  },
+  {
+   "id": "fl-d-23",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için bir lakap bul ve onu flörtöz bir sesle kullan."
+  },
+  {
+   "id": "fl-d-24",
+   "l": "flirty",
+   "k": "d",
+   "x": "Ellerini kullanmadan {partner} için bir atıştırmalık yedir."
+  },
+  {
+   "id": "fl-d-25",
+   "l": "flirty",
+   "k": "d",
+   "x": "Bir sonraki sırana kadar {partner} her konuştuğunda ona göz kırp."
+  },
+  {
+   "id": "fl-d-26",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} hakkındaki ilk izlenimini ona söyle."
+  },
+  {
+   "id": "fl-d-27",
+   "l": "flirty",
+   "k": "d",
+   "x": "Son gönderdiğin mesajı en baştan çıkarıcı sesinle yüksek sesle oku."
+  },
+  {
+   "id": "fl-d-28",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} için 3 farklı dilde iltifat et."
+  },
+  {
+   "id": "fl-d-29",
+   "l": "flirty",
+   "k": "d",
+   "x": "{partner} seninle bir selfie çeksin, pozu o seçsin."
+  },
+  {
+   "id": "fl-d-30",
+   "l": "flirty",
+   "k": "d",
+   "x": "Bir kraliyet üyesi gibi elini öp. Kimin mi? {partner}."
+  },
+  {
+   "id": "sp-t-01",
+   "l": "spicy",
+   "k": "t",
+   "x": "Kimseye anlatmadığın en büyük fantezin ne?"
+  },
+  {
+   "id": "sp-t-02",
+   "l": "spicy",
+   "k": "t",
+   "x": "Birlikte olduğun en sıra dışı yer neresiydi?"
+  },
+  {
+   "id": "sp-t-03",
+   "l": "spicy",
+   "k": "t",
+   "x": "{partner} adlı oyuncunun vücudunda en çekici bulduğun şey ne?"
+  },
+  {
+   "id": "sp-t-04",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç ateşli bir fotoğraf gönderdin mi? Pişman oldun mu?"
+  },
+  {
+   "id": "sp-t-05",
+   "l": "spicy",
+   "k": "t",
+   "x": "Yatakta denemek isteyip hiç isteyemediğin bir şey ne?"
+  },
+  {
+   "id": "sp-t-06",
+   "l": "spicy",
+   "k": "t",
+   "x": "En son ne zaman biriyle birlikte oldun?"
+  },
+  {
+   "id": "sp-t-07",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç 'arkadaştan öte' bir ilişki yaşadın mı?"
+  },
+  {
+   "id": "sp-t-08",
+   "l": "spicy",
+   "k": "t",
+   "x": "Öpülmeyi en çok sevdiğin yer neresi?"
+  },
+  {
+   "id": "sp-t-09",
+   "l": "spicy",
+   "k": "t",
+   "x": "Sence buradaki en iyi öpüşen kim?"
+  },
+  {
+   "id": "sp-t-10",
+   "l": "spicy",
+   "k": "t",
+   "x": "Birliktelik sırasında başına gelen en utanç verici şey ne?"
+  },
+  {
+   "id": "sp-t-11",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç samimi bir anda yakalandın mı?"
+  },
+  {
+   "id": "sp-t-12",
+   "l": "spicy",
+   "k": "t",
+   "x": "Seni en çok tahrik eden şey ne?"
+  },
+  {
+   "id": "sp-t-13",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç tek gecelik ilişki yaşadın mı? Tekrar yapar mısın?"
+  },
+  {
+   "id": "sp-t-14",
+   "l": "spicy",
+   "k": "t",
+   "x": "Baskın mı olmayı tercih edersin, teslim olan mı?"
+  },
+  {
+   "id": "sp-t-15",
+   "l": "spicy",
+   "k": "t",
+   "x": "Kendini en seksi hissettiğin kıyafet hangisi?"
+  },
+  {
+   "id": "sp-t-16",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç birinin sevgilisinden hoşlandın mı?"
+  },
+  {
+   "id": "sp-t-17",
+   "l": "spicy",
+   "k": "t",
+   "x": "1'den 10'a kadar, yatakta ne kadar maceracısın?"
+  },
+  {
+   "id": "sp-t-18",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiçbir fiziksel yakınlık olmadan en uzun ne kadar kaldın?"
+  },
+  {
+   "id": "sp-t-19",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç kendi cinsiyetinden birini öptün mü?"
+  },
+  {
+   "id": "sp-t-20",
+   "l": "spicy",
+   "k": "t",
+   "x": "Birinin dikkatini çekmek için yaptığın en çılgın şey ne?"
+  },
+  {
+   "id": "sp-t-21",
+   "l": "spicy",
+   "k": "t",
+   "x": "Birinin sana fısıldadığı en seksi şey neydi?"
+  },
+  {
+   "id": "sp-t-22",
+   "l": "spicy",
+   "k": "t",
+   "x": "Kimse asla öğrenmeyecek olsa {partner} ile birlikte olur muydun?"
+  },
+  {
+   "id": "sp-t-23",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç birini mutlu etmek için numara yaptın mı?"
+  },
+  {
+   "id": "sp-t-24",
+   "l": "spicy",
+   "k": "t",
+   "x": "Gönderdiğin en cüretkâr mesaj neydi?"
+  },
+  {
+   "id": "sp-t-25",
+   "l": "spicy",
+   "k": "t",
+   "x": "Işıklar açık mı, kapalı mı?"
+  },
+  {
+   "id": "sp-t-26",
+   "l": "spicy",
+   "k": "t",
+   "x": "Seni eriten gizli zaafın ne?"
+  },
+  {
+   "id": "sp-t-27",
+   "l": "spicy",
+   "k": "t",
+   "x": "Hiç sevgilinleyken başka birini düşündün mü?"
+  },
+  {
+   "id": "sp-t-28",
+   "l": "spicy",
+   "k": "t",
+   "x": "Birini öpmek isteyeceğin en riskli yer neresi?"
+  },
+  {
+   "id": "sp-t-29",
+   "l": "spicy",
+   "k": "t",
+   "x": "Sabah, öğleden sonra ya da gece: en çok ne zaman havadasın?"
+  },
+  {
+   "id": "sp-t-30",
+   "l": "spicy",
+   "k": "t",
+   "x": "Senin için havayı anında öldüren şey ne?"
+  },
+  {
+   "id": "sp-d-01",
+   "l": "spicy",
+   "k": "d",
+   "x": "Boynundan öp. Kimin mi? {partner}."
+  },
+  {
+   "id": "sp-d-02",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} için 1 dakikalık şehvetli bir sırt masajı yap."
+  },
+  {
+   "id": "sp-d-03",
+   "l": "spicy",
+   "k": "d",
+   "x": "En büyük fantezini kulağına fısılda. Kimin mi? {partner}."
+  },
+  {
+   "id": "sp-d-04",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} seni omuzlarının üstünde istediği yerden öpsün."
+  },
+  {
+   "id": "sp-d-05",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} için 20 saniyelik baştan çıkarıcı bir dans yap."
+  },
+  {
+   "id": "sp-d-06",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} ile 5 saniye dudaktan öpüş (ya da yanaktan, seçim senin)."
+  },
+  {
+   "id": "sp-d-07",
+   "l": "spicy",
+   "k": "d",
+   "x": "Gözlerini bağla ve sadece yüzüne dokunarak kim olduğunu tahmin et. Bu kişi: {partner}."
+  },
+  {
+   "id": "sp-d-08",
+   "l": "spicy",
+   "k": "d",
+   "x": "Bir kıyafet parçanı çıkar (aksesuarlar sayılmaz)."
+  },
+  {
+   "id": "sp-d-09",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} vücuduna ruj ya da kalemle bir kelime yazsın."
+  },
+  {
+   "id": "sp-d-10",
+   "l": "spicy",
+   "k": "d",
+   "x": "Hoşlandığın kişiye gönderdiğin son 3 emojiyi göster."
+  },
+  {
+   "id": "sp-d-11",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} ile nasıl öpüşeceğini detaylı anlat."
+  },
+  {
+   "id": "sp-d-12",
+   "l": "spicy",
+   "k": "d",
+   "x": "Dudağını ısır ve 15 saniye boyunca gözünü ayırma. Hedef: {partner}."
+  },
+  {
+   "id": "sp-d-13",
+   "l": "spicy",
+   "k": "d",
+   "x": "Bir tur boyunca yüzün ona dönük şekilde kucağına otur. Kimin mi? {partner}."
+  },
+  {
+   "id": "sp-d-14",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} boynuna iz bırakmadan bir öpücük kondursun."
+  },
+  {
+   "id": "sp-d-15",
+   "l": "spicy",
+   "k": "d",
+   "x": "Ağzındaki buz küpünü ağızdan ağıza aktar. Alan kişi: {partner}."
+  },
+  {
+   "id": "sp-d-16",
+   "l": "spicy",
+   "k": "d",
+   "x": "Bu ismi olabildiğince dramatik bir şekilde inleyerek söyle: {partner}."
+  },
+  {
+   "id": "sp-d-17",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} adlı oyuncunun kolunda parmağınla yavaşça aşağı doğru bir çizgi çek."
+  },
+  {
+   "id": "sp-d-18",
+   "l": "spicy",
+   "k": "d",
+   "x": "En seksi 'gel buraya' bakışını at. Hedef: {partner}."
+  },
+  {
+   "id": "sp-d-19",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} seni nereden öpmen gerektiğini seçsin (belden yukarı)."
+  },
+  {
+   "id": "sp-d-20",
+   "l": "spicy",
+   "k": "d",
+   "x": "Aldığın son flörtöz mesajı yüksek sesle oku."
+  },
+  {
+   "id": "sp-d-21",
+   "l": "spicy",
+   "k": "d",
+   "x": "15 saniye boyunca bir sandalyeye en iyi kucak dansı taklidini yap."
+  },
+  {
+   "id": "sp-d-22",
+   "l": "spicy",
+   "k": "d",
+   "x": "Sadece ağzını kullanarak çorabını çıkar. Kimin mi? {partner}."
+  },
+  {
+   "id": "sp-d-23",
+   "l": "spicy",
+   "k": "d",
+   "x": "Buradaki en ateşli bulduğun kişiyi öp (ya da ona söyle)."
+  },
+  {
+   "id": "sp-d-24",
+   "l": "spicy",
+   "k": "d",
+   "x": "Uzan ve {partner} sırtına bir kalp çizsin."
+  },
+  {
+   "id": "sp-d-25",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} için 3 öpücük: el, yanak ve boyundan yukarıda onun seçtiği bir yer."
+  },
+  {
+   "id": "sp-d-26",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} ile hemen burada bir kıyafet parçası değiştirin."
+  },
+  {
+   "id": "sp-d-27",
+   "l": "spicy",
+   "k": "d",
+   "x": "Gözlerini kapat; {partner} sana bir yerden dokunsun (belden yukarı), sen de neresi olduğunu tahmin et."
+  },
+  {
+   "id": "sp-d-28",
+   "l": "spicy",
+   "k": "d",
+   "x": "Aklına gelen en seksi cümleyi söyle. Kime mi? {partner}."
+  },
+  {
+   "id": "sp-d-29",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} için söyle: vücudunun ilk neresini öperdin?"
+  },
+  {
+   "id": "sp-d-30",
+   "l": "spicy",
+   "k": "d",
+   "x": "{partner} eline krem şanti ya da çikolata koysun, sen de yala."
+  },
+  {
+   "id": "ex-t-01",
+   "l": "extreme",
+   "k": "t",
+   "x": "Yatakta yaptığın en yoğun şey ne?"
+  },
+  {
+   "id": "ex-t-02",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç üçlü yaşadın mı ya da istedin mi? Buradan kimlerle?"
+  },
+  {
+   "id": "ex-t-03",
+   "l": "extreme",
+   "k": "t",
+   "x": "En çılgın birlikteliğini detaylı anlat."
+  },
+  {
+   "id": "ex-t-04",
+   "l": "extreme",
+   "k": "t",
+   "x": "İlgi duyduğun en fantezi dolu, en kinky şey ne?"
+  },
+  {
+   "id": "ex-t-05",
+   "l": "extreme",
+   "k": "t",
+   "x": "Bu odada geceyi en çok kiminle geçirmek isterdin?"
+  },
+  {
+   "id": "ex-t-06",
+   "l": "extreme",
+   "k": "t",
+   "x": "Sadece bu gece itiraf edeceğin bir fantezi ne?"
+  },
+  {
+   "id": "ex-t-07",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç bu odadaki biriyle birlikte oldun mu?"
+  },
+  {
+   "id": "ex-t-08",
+   "l": "extreme",
+   "k": "t",
+   "x": "Kaç kişiyle birlikte oldun? (Ya dürüst cevap ya ceza.)"
+  },
+  {
+   "id": "ex-t-09",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç rol yapma oyunu oynadın mı? Rolün neydi?"
+  },
+  {
+   "id": "ex-t-10",
+   "l": "extreme",
+   "k": "t",
+   "x": "Samimi olduğun en riskli halka açık yer neresiydi?"
+  },
+  {
+   "id": "ex-t-11",
+   "l": "extreme",
+   "k": "t",
+   "x": "Gönderdiğin en açık saçık mesaj neydi?"
+  },
+  {
+   "id": "ex-t-12",
+   "l": "extreme",
+   "k": "t",
+   "x": "Açık ilişkiyi dener misin?"
+  },
+  {
+   "id": "ex-t-13",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç samimi bir anı fotoğrafladın ya da videoya çektin mi?"
+  },
+  {
+   "id": "ex-t-14",
+   "l": "extreme",
+   "k": "t",
+   "x": "Yatakta yapıp arkadaşlarına asla anlatmadığın bir şey ne — şimdiye kadar?"
+  },
+  {
+   "id": "ex-t-15",
+   "l": "extreme",
+   "k": "t",
+   "x": "Bir gecede en fazla kaç kişiyi öptün?"
+  },
+  {
+   "id": "ex-t-16",
+   "l": "extreme",
+   "k": "t",
+   "x": "{partner} ne kadar iyi öpüşüyor? Biliyorsan puan ver, bilmiyorsan tahmin et."
+  },
+  {
+   "id": "ex-t-17",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç ayrıldıktan sonra eski sevgilinle birlikte oldun mu?"
+  },
+  {
+   "id": "ex-t-18",
+   "l": "extreme",
+   "k": "t",
+   "x": "En sevdiğin pozisyon hangisi ve neden?"
+  },
+  {
+   "id": "ex-t-19",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç oyuncak kullandın mı? Favorin hangisi?"
+  },
+  {
+   "id": "ex-t-20",
+   "l": "extreme",
+   "k": "t",
+   "x": "Biriyle tanışıp birlikte olmanız en hızlı ne kadar sürdü?"
+  },
+  {
+   "id": "ex-t-21",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç senden çok büyük ya da çok küçük biriyle birlikte oldun mu?"
+  },
+  {
+   "id": "ex-t-22",
+   "l": "extreme",
+   "k": "t",
+   "x": "Bu gece {partner} sana neler yapabilir? Neye izin verirdin?"
+  },
+  {
+   "id": "ex-t-23",
+   "l": "extreme",
+   "k": "t",
+   "x": "Aşk hayatınla ilgili en büyük sır ne?"
+  },
+  {
+   "id": "ex-t-24",
+   "l": "extreme",
+   "k": "t",
+   "x": "Daha önce yaptığın ve bu gece tekrar yapmak istediğin bir şey ne?"
+  },
+  {
+   "id": "ex-t-25",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hiç bir öğretmenden, patrondan ya da iş arkadaşından hoşlanıp harekete geçtin mi?"
+  },
+  {
+   "id": "ex-t-26",
+   "l": "extreme",
+   "k": "t",
+   "x": "Halka açık bir yerde en çok tahrik olduğun anı anlat."
+  },
+  {
+   "id": "ex-t-27",
+   "l": "extreme",
+   "k": "t",
+   "x": "Yatakta doğru kişi için bozacağın bir kuralın ne?"
+  },
+  {
+   "id": "ex-t-28",
+   "l": "extreme",
+   "k": "t",
+   "x": "Bir partide yaptığın en yaramaz şey ne?"
+  },
+  {
+   "id": "ex-t-29",
+   "l": "extreme",
+   "k": "t",
+   "x": "Hangisini tercih edersin: {partner} seni öpsün mü, yoksa soysun mu?"
+  },
+  {
+   "id": "ex-t-30",
+   "l": "extreme",
+   "k": "t",
+   "x": "'Bir gün' listendeki en çılgın mekân neresi?"
+  },
+  {
+   "id": "ex-d-01",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile 10 saniye öpüş (ya da ceza al)."
+  },
+  {
+   "id": "ex-d-02",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} seni 10 saniye boyunca istediği yerden öpsün (belden yukarı)."
+  },
+  {
+   "id": "ex-d-03",
+   "l": "extreme",
+   "k": "d",
+   "x": "İki kıyafet parçanı çıkar (aksesuarlar sayılmaz)."
+  },
+  {
+   "id": "ex-d-04",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} için 30 saniye kucak dansı yap."
+  },
+  {
+   "id": "ex-d-05",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile 1 dakikalığına başka bir odaya geç. Orada olan orada kalır."
+  },
+  {
+   "id": "ex-d-06",
+   "l": "extreme",
+   "k": "d",
+   "x": "Bir filmin final sahnesindeymiş gibi öp. Kimi mi? {partner}."
+  },
+  {
+   "id": "ex-d-07",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} gözlerini bağlasın ve seni seçtiği üç yerden öpsün (belden yukarı)."
+  },
+  {
+   "id": "ex-d-08",
+   "l": "extreme",
+   "k": "d",
+   "x": "Boynundan tatlı bir şey yala. Kimin mi? {partner}."
+  },
+  {
+   "id": "ex-d-09",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile 'cennette 7 dakika' oynayın (2 dakikaya kısaltılmış)."
+  },
+  {
+   "id": "ex-d-10",
+   "l": "extreme",
+   "k": "d",
+   "x": "Sadece dişlerini kullanarak bir kıyafet parçasını çıkar. Kimin mi? {partner}."
+  },
+  {
+   "id": "ex-d-11",
+   "l": "extreme",
+   "k": "d",
+   "x": "Bu gece onunla tam olarak ne yapacağını fısılda. Kime mi? {partner}."
+  },
+  {
+   "id": "ex-d-12",
+   "l": "extreme",
+   "k": "d",
+   "x": "Kimi öpmen gerektiğini grup seçsin."
+  },
+  {
+   "id": "ex-d-13",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ellerini kullanmadan {partner} ile 15 saniye öpüş."
+  },
+  {
+   "id": "ex-d-14",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} için bir kıyafet parçasıyla yavaş bir striptiz yap."
+  },
+  {
+   "id": "ex-d-15",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} boynuna krem şanti ya da çikolata koysun, sonra da yalasın."
+  },
+  {
+   "id": "ex-d-16",
+   "l": "extreme",
+   "k": "d",
+   "x": "Telefonundaki en cüretkâr fotoğrafı sadece ona göster. Kime mi? {partner}."
+  },
+  {
+   "id": "ex-d-17",
+   "l": "extreme",
+   "k": "d",
+   "x": "Yere uzan, {partner} elinden omzuna kadar öpücüklerle bir iz bıraksın."
+  },
+  {
+   "id": "ex-d-18",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile bir şarkının nakaratı boyunca vücut vücuda ağır dans edin."
+  },
+  {
+   "id": "ex-d-19",
+   "l": "extreme",
+   "k": "d",
+   "x": "Karnından öp. Kimin mi? {partner}."
+  },
+  {
+   "id": "ex-d-20",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ellerini bir eşarpla bağla ve fantezini fısılda. Kimin mi? {partner}."
+  },
+  {
+   "id": "ex-d-21",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} seçsin: öpmek, ısırmak ya da yalamak — ve nereden (belden yukarı)."
+  },
+  {
+   "id": "ex-d-22",
+   "l": "extreme",
+   "k": "d",
+   "x": "Ağızdan ağıza bir meyve parçası aktar. Alan kişi: {partner}."
+  },
+  {
+   "id": "ex-d-23",
+   "l": "extreme",
+   "k": "d",
+   "x": "Gözlerin bağlı otur, {partner} sana dokunsun; fazla gelince 'dur' de."
+  },
+  {
+   "id": "ex-d-24",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile en sevdiğin pozisyonu tamamen giyinik şekilde 5 saniye canlandır."
+  },
+  {
+   "id": "ex-d-25",
+   "l": "extreme",
+   "k": "d",
+   "x": "Grubun seçtiği birine ateşli bir mesaj gönder (bir veto hakları var)."
+  },
+  {
+   "id": "ex-d-26",
+   "l": "extreme",
+   "k": "d",
+   "x": "Burada en ateşli bulduğun iki kişiyi öp."
+  },
+  {
+   "id": "ex-d-27",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} vücudunun bir yerine adını yazsın."
+  },
+  {
+   "id": "ex-d-28",
+   "l": "extreme",
+   "k": "d",
+   "x": "Turun geri kalanında kucağına otur, elleri belinde olsun. Kimin mi? {partner}."
+  },
+  {
+   "id": "ex-d-29",
+   "l": "extreme",
+   "k": "d",
+   "x": "Bu gece kimsenin öpmediği bir yerinden öp. Kimi mi? {partner}."
+  },
+  {
+   "id": "ex-d-30",
+   "l": "extreme",
+   "k": "d",
+   "x": "{partner} ile tişörtlerinizi değiştirin — hemen burada, hemen şimdi."
+  }
+ ],
+ "penalties": [
+  {
+   "id": "pen-01",
+   "x": "Herkes sayarken 20 squat yap."
+  },
+  {
+   "id": "pen-02",
+   "x": "Grup senin telefonundan bir hikâye paylaşsın."
+  },
+  {
+   "id": "pen-03",
+   "x": "Sonraki 3 tur boyunca elinde çorap taşı."
+  },
+  {
+   "id": "pen-04",
+   "x": "Bir sonraki cesaret görevini sıradaki oyuncu seçsin."
+  },
+  {
+   "id": "pen-05",
+   "x": "45 saniye plank yap."
+  },
+  {
+   "id": "pen-06",
+   "x": "Annene 'Sana bir itirafım var…' yaz ve açıklamadan önce 30 saniye bekle."
+  },
+  {
+   "id": "pen-07",
+   "x": "Bir sonraki sırana kadar kendinden üçüncü şahıs olarak bahset."
+  },
+  {
+   "id": "pen-08",
+   "x": "Biri sana (silinebilir) bıyık çizsin."
+  },
+  {
+   "id": "pen-09",
+   "x": "Grubun seçtiği bir şeyden bir kaşık ye."
+  },
+  {
+   "id": "pen-10",
+   "x": "Grubun seçtiği bir şarkıyı yüksek sesle söyle."
+  },
+  {
+   "id": "pen-11",
+   "x": "Bir tur boyunca telefonunu solundaki kişiye ver."
+  },
+  {
+   "id": "pen-12",
+   "x": "20 saniye boyunca en iyi tavuk taklidini yap. Bunu hak ettin."
+  },
+  {
+   "id": "pen-13",
+   "x": "Bir sonraki doğruluk sorusunu senden sonraki oyuncu yerine de cevapla."
+  },
+  {
+   "id": "pen-14",
+   "x": "Grup yarına kadar telefonunun duvar kâğıdını değiştirsin."
+  },
+  {
+   "id": "pen-15",
+   "x": "Bir sonraki sırana kadar sadece kafiyeli konuş."
+  },
+  {
+   "id": "pen-16",
+   "x": "10 şınav çek. Dizler serbest, yorumlar dahil."
+  },
+  {
+   "id": "pen-17",
+   "x": "Birini ara ve ona bir fıkra anlat. Açıklama yok."
+  },
+  {
+   "id": "pen-18",
+   "x": "Herkes sana bir evet/hayır sorusu sorsun. Dürüstçe cevap ver."
+  },
+  {
+   "id": "pen-19",
+   "x": "3 tur boyunca ayakkabılarını ters ayağına giy."
+  },
+  {
+   "id": "pen-20",
+   "x": "Her oyuncuya tek tek iltifat et. Samimi görünsün."
+  }
+ ]
+}
