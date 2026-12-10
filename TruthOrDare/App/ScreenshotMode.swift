@@ -11,6 +11,13 @@ enum ScreenshotMode {
         return Int(args[i + 1])
     }
 
+    /// Plan to pre-select on the paywall shot: weekly, yearly or lifetime.
+    static var plan: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-uiPlan"), i + 1 < args.count else { return nil }
+        return args[i + 1]
+    }
+
     static let players: [Player] = [
         Player(name: "Emma", gender: .woman, interestedIn: [.man], avatar: "💋"),
         Player(name: "Liam", gender: .man, interestedIn: [.woman], avatar: "😎"),
@@ -71,6 +78,8 @@ struct ScreenshotRoot: View {
             GameView(engine: ScreenshotMode.game(.truth))
         case 5:
             PartyGameView(engine: ScreenshotMode.party())
+        case 7:
+            PaywallView(source: .home)
         case 6:
             let p = ScreenshotMode.players
             ResultsView(entries: [ScoreEntry(player: p[0], score: 24), ScoreEntry(player: p[1], score: 19),

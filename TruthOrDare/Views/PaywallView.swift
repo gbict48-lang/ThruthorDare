@@ -80,6 +80,12 @@ struct PaywallView: View {
 
     /// Pre-select the best plan that actually loaded: yearly → weekly → lifetime.
     private func pickDefault() {
+#if DEBUG
+        if let plan = ScreenshotMode.plan, let p = store.products.first(where: { $0.id.hasSuffix(plan) }) {
+            selectedID = p.id
+            return
+        }
+#endif
         if selectedProduct != nil { return }
         selectedID = (store.yearly ?? store.weekly ?? store.lifetime)?.id
     }

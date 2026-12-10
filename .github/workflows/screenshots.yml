@@ -60,6 +60,14 @@ jobs:
               xcrun simctl io "$UDID" screenshot "shots/raw/$LANG/$N.png"
             done
           done
+          # Paywall per plan, for the in-app purchase review screenshots.
+          mkdir -p shots/review
+          for PLAN in yearly weekly lifetime; do
+            xcrun simctl terminate "$UDID" "$BID" 2>/dev/null || true
+            xcrun simctl launch "$UDID" "$BID" -uiShot 7 -uiPlan $PLAN -AppleLanguages "(en)" -AppleLocale "en_US"
+            sleep 12
+            xcrun simctl io "$UDID" screenshot "shots/review/paywall-$PLAN.png"
+          done
           ls -R shots
 
       - name: Frame screenshots
