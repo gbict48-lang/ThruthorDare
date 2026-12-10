@@ -34,6 +34,10 @@ struct RootView: View {
             PaywallView(source: source)
         }
         .task {
+            if app.hasOnboarded && !app.notificationsAsked {
+                app.notificationsAsked = true
+                _ = await Notifier.requestPermission()
+            }
             Notifier.scheduleSpicyTeaser(isPremium: store.isPremium)
             if await Notifier.isAuthorized() { Notifier.scheduleWeekly() }
         }

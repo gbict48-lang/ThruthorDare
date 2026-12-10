@@ -57,6 +57,9 @@ struct PaywallView: View {
             if store.products.isEmpty { Task { await store.load() } }
         }
         .onChange(of: store.products.count) { _, _ in pickDefault() }
+        .onDisappear {
+            if !store.isPremium { Notifier.schedulePaywallFollowUp(isPremium: false) }
+        }
         .onChange(of: store.isPremium) { _, premium in
             if premium { Haptics.success(); dismiss() }
         }
@@ -261,8 +264,7 @@ struct PaywallView: View {
             }
             .buttonStyle(NeonButtonStyle(kind: .primary(Neon.yellow), height: 64, fontSize: 18))
             .disabled(store.purchaseInFlight)
-            .scaleEffect(pulse ? 1 : 0.98)
-            .animation(.easeInOut(duration: 1.1).repeatForever(), value: pulse)
+            .id(ctaTitle) // new view per title: no cross-fade glitches
 
             Text(ctaSubtitle)
                 .font(AppFont.medium(12))
@@ -285,7 +287,7 @@ struct PaywallView: View {
     }
 
     private var ctaTitle: String {
-        guard let p = selectedProduct else { return store.isLoading ? "…" : L("paywall.retry") }
+        guard let p = selectedProduct else { return store.isLoading ? L("paywall.loading") : L("paywall.retry") }
         if let days = store.trialDays(of: p) { return LF("paywall.cta.trial", days) }
         return p.subscription == nil ? L("paywall.cta.lifetime") : L("paywall.continue")
     }

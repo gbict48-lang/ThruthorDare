@@ -11,6 +11,14 @@ struct PlayerStats: Codable, Hashable {
 
 enum Verdict { case fail, pass, hype }
 
+/// Shown after every turn so scoring feels earned and transparent.
+struct PointsEvent: Identifiable, Equatable {
+    let id = UUID()
+    let player: Player
+    let total: Int
+    let parts: [String]
+}
+
 struct ScoreEntry: Identifiable {
     let player: Player
     let score: Int
@@ -29,6 +37,7 @@ final class GameEngine {
         case card(DealtCard)     // a card is on screen
         case penalty(String)     // chickened out: penalty that can't be refused
         case hotSeat             // special round: everyone asks the current player
+        case finished            // game length reached
     }
 
     let players: [Player]
@@ -47,6 +56,14 @@ final class GameEngine {
     private(set) var doubleActive = false
     private(set) var cardsDealt = 0
     private(set) var round = 1
+    private(set) var dareStreak: [UUID: Int] = [:]
+    /// Latest points popup (+5 Dare · Spicy · Hype…).
+    private(set) var lastPoints: PointsEvent?
+    /// Banner text for the current turn ("Last round!", "Lois leads with 12").
+    private(set) var announcement: String?
+    /// Set once when the free Flirty cards ran out mid-game.
+    private(set) var flirtyRanOut = false
+    let maxRounds: Int
     @ObservationIgnored private var lastPlayerID: UUID?
     @ObservationIgnored private var used: Set<String> = []
 
@@ -57,7 +74,8 @@ final class GameEngine {
     static let hotSeatEvery = 7
     static let passCost = 2
 
-    init(players: [Player], levels: Set<Level>, mode: GameMode, customCards: [Card]) {
+    init(players: [Player], levels: Set<Level>, mode: GameMode, customCards: [Card], maxRounds: Int = 0) {
+        self.maxRounds = maxRounds
         self.players = players
         self.levels = Level.allCases.filter { levels.contains($0) }
         self.mode = mode
@@ -69,6 +87,7 @@ final class GameEngine {
             turnsTaken[p.id] = 0
             rerollsLeft[p.id] = 1
             truthStreak[p.id] = 0
+            dareStreak[p.id] = 0
         }
         if mode == .bottle { phase = .spinning }
     }
@@ -80,6 +99,9 @@ final class GameEngine {
     var canDouble: Bool { !doubleUsed.contains(current.id) }
     var canPass: Bool { players.count > 1 && score(of: current) >= Self.passCost }
     var currentRerolls: Int { rerollsLeft[current.id] ?? 0 }
+    var isLastRound: Bool { maxRounds > 0 && round == maxRounds }
+    /// 0…1 progress through the game (0 when endless).
+    var progress: Double { maxRounds > 0 ? min(1, Double(round - 1) / Double(maxRounds)) : 0 }
 
     var leaderboard: [ScoreEntry] {
         players.map { ScoreEntry(player: $0, score: scores[$0.id] ?? 0) }.sorted { $0.score > $1.score }
@@ -165,36 +187,66 @@ final class GameEngine {
         }
     }
 
-    /// Group verdict after a card.
+    /// Group verdict after a card. Scoring psychology:
+    ///  • clear base (truth 1, dare 2) + level bonus → harder = more reward
+    ///  • Hype +2 (social approval), Fail −1
+    ///  • dare streak bonus (keep going!), comeback bonus for whoever is last (keeps losers engaged)
+    ///  • lucky card ×2 (variable reward) and double-or-nothing ×2 (risk)
     func verdict(_ v: Verdict) {
         guard case .card(let dealt) = phase else { return }
-        var points = dealt.card.kind == .dare ? 2 : 1
-        if dealt.card.level == .spicy || dealt.card.level == .extreme { points += 1 }
+        var parts: [String] = []
         var s = stats[current.id] ?? PlayerStats()
-        switch v {
-        case .fail:
+        let isDare = dealt.card.kind == .dare
+        var points: Int
+
+        if v == .fail {
             points = -1
+            parts.append(L("points.fail"))
             s.fails += 1
-        case .pass:
-            break
-        case .hype:
-            points += 2
-            s.hypes += 1
+            dareStreak[current.id] = 0
+        } else {
+            points = isDare ? 2 : 1
+            parts.append(isDare ? L("points.dare") : L("points.truth"))
+            let levelBonus: Int = {
+                switch dealt.card.level {
+                case .chill, .party: return 0
+                case .flirty: return 1
+                case .spicy: return 2
+                case .extreme: return 3
+                }
+            }()
+            if levelBonus > 0 { points += levelBonus; parts.append("\(dealt.card.level.emoji) +\(levelBonus)") }
+            if v == .hype { points += 2; parts.append(L("points.hype")); s.hypes += 1 }
+            if isDare {
+                s.dares += 1
+                dareStreak[current.id, default: 0] += 1
+                let streak = dareStreak[current.id] ?? 0
+                if streak >= 2 { points += 1; parts.append(LF("points.streak", streak)) }
+            } else {
+                s.truths += 1
+            }
+            if players.count > 2, let last = leaderboard.last, last.player.id == current.id,
+               (leaderboard.first?.score ?? 0) - last.score >= 4 {
+                points += 1
+                parts.append(L("points.comeback"))
+            }
+            if dealt.lucky { points *= 2; parts.append(L("points.lucky")) }
         }
-        if v != .fail {
-            if dealt.card.kind == .dare { s.dares += 1 } else { s.truths += 1 }
-        }
-        if doubleActive { points *= 2 }
+        if doubleActive { points *= 2; parts.append(L("points.double")) }
         doubleActive = false
         stats[current.id] = s
         scores[current.id, default: 0] += points
+        lastPoints = PointsEvent(player: current, total: points, parts: parts)
         v == .fail ? Haptics.warning() : Haptics.success()
         nextTurn()
     }
 
     func chickenOut() {
         let penalty = ContentStore.shared.penalties.randomElement()?.text ?? L("penalty.fallback")
-        scores[current.id, default: 0] -= doubleActive ? 4 : 2
+        let loss = doubleActive ? 4 : 2
+        scores[current.id, default: 0] -= loss
+        lastPoints = PointsEvent(player: current, total: -loss, parts: [L("points.chicken")])
+        dareStreak[current.id] = 0
         doubleActive = false
         stats[current.id, default: PlayerStats()].chickens += 1
         Haptics.warning()
@@ -204,7 +256,13 @@ final class GameEngine {
     func finishPenalty() { nextTurn() }
     func finishHotSeat() {
         scores[current.id, default: 0] += 2
+        lastPoints = PointsEvent(player: current, total: 2, parts: [L("hotseat.title")])
         nextTurn()
+    }
+
+    /// End early (from the menu) → results.
+    func finish() {
+        withAnimation(.spring) { phase = .finished }
     }
 
     func bottleLanded(on player: Player) {
@@ -216,6 +274,11 @@ final class GameEngine {
         turnsTaken[current.id, default: 0] += 1
         lastPlayerID = current.id
         round += 1
+        if maxRounds > 0 && round > maxRounds {
+            withAnimation(.spring) { phase = .finished }
+            return
+        }
+        announcement = makeAnnouncement()
         if mode == .bottle {
             withAnimation(.spring) { phase = .spinning }
             return
@@ -238,10 +301,21 @@ final class GameEngine {
 
     func bottleTarget() -> Player { pickNextPlayer() }
 
+    /// Social comparison every 5 rounds + "last round" tension.
+    private func makeAnnouncement() -> String? {
+        if isLastRound { return L("announce.lastRound") }
+        if maxRounds > 0 && round == maxRounds - 2 { return L("announce.threeLeft") }
+        if round % 5 == 0, let top = leaderboard.first, top.score > 0 {
+            return LF("announce.leader", top.player.name, top.score)
+        }
+        return nil
+    }
+
     // MARK: Dealing
 
     private func deal(kind: CardKind, for player: Player) -> DealtCard? {
         let allowed = levels.filter { canUse($0) }
+        if levels.contains(.flirty) && !allowed.contains(.flirty) && !flirtyRanOut { flirtyRanOut = true }
         guard !allowed.isEmpty else { return nil }
 
         let all = (ContentStore.shared.cards + customCards).filter { allowed.contains($0.level) && $0.kind == kind }
@@ -268,7 +342,8 @@ final class GameEngine {
         onUse(card.level)
 
         let partner = card.needsPartner ? partnerCandidates(for: player, level: card.level).randomElement() : nil
-        return DealtCard(card: card, player: player, partner: partner, text: Self.resolve(card.text, partner: partner))
+        return DealtCard(card: card, player: player, partner: partner,
+                         text: Self.resolve(card.text, partner: partner), lucky: Int.random(in: 0..<10) == 0)
     }
 
     /// Flirty+ levels: mutual matches first, then people the player is into. Lower levels: anyone else.
@@ -310,6 +385,10 @@ final class PartyEngine {
     private(set) var selected: Set<UUID> = []
     private(set) var round = 0
     private(set) var lastPenalty: (player: Player, text: String)?
+    private(set) var finished = false
+    /// Players who just lost their last finger this round.
+    private(set) var justOut: [Player] = []
+    let maxRounds: Int
     @ObservationIgnored private var used: Set<String> = []
 
     @ObservationIgnored var canUse: @MainActor (Level) -> Bool = { _ in true }
@@ -317,7 +396,8 @@ final class PartyEngine {
 
     static let lives = 5
 
-    init(kind: GameKind, players: [Player], levels: Set<Level>) {
+    init(kind: GameKind, players: [Player], levels: Set<Level>, maxRounds: Int = 0) {
+        self.maxRounds = maxRounds
         self.kind = kind
         self.players = players
         self.levels = Level.allCases.filter { levels.contains($0) }
@@ -328,14 +408,24 @@ final class PartyEngine {
 
     func livesLeft(_ p: Player) -> Int { max(0, Self.lives - (marks[p.id] ?? 0)) }
 
+    func isOut(_ p: Player) -> Bool { kind == .neverHaveIEver && livesLeft(p) == 0 }
+    var alivePlayers: [Player] { players.filter { !isOut($0) } }
+    var isLastRound: Bool { maxRounds > 0 && round == maxRounds }
+    var progress: Double { maxRounds > 0 ? min(1, Double(max(0, round - 1)) / Double(maxRounds)) : 0 }
+
+    /// NHIE: most fingers left wins. MLT: least picked wins.
     var leaderboard: [ScoreEntry] {
-        // Fewer marks = better.
-        players.map { ScoreEntry(player: $0, score: marks[$0.id] ?? 0) }.sorted { $0.score < $1.score }
+        if kind == .neverHaveIEver {
+            return players.map { ScoreEntry(player: $0, score: livesLeft($0)) }.sorted { $0.score > $1.score }
+        }
+        return players.map { ScoreEntry(player: $0, score: marks[$0.id] ?? 0) }.sorted { $0.score < $1.score }
     }
 
     /// Draws the next card. Returns false when no allowed level has cards (paywall).
     @discardableResult
     func next() -> Bool {
+        if maxRounds > 0 && round >= maxRounds { finished = true; return true }
+        if kind == .neverHaveIEver && players.count > 1 && alivePlayers.count <= 1 { finished = true; return true }
         let allowed = levels.filter { canUse($0) }
         let all = ContentStore.shared.cards.filter { allowed.contains($0.level) && $0.kind == cardKind }
         guard !all.isEmpty else { return false }
@@ -348,6 +438,7 @@ final class PartyEngine {
         onUse(c.level)
         selected = []
         lastPenalty = nil
+        justOut = []
         round += 1
         Haptics.heavy()
         withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
@@ -359,6 +450,7 @@ final class PartyEngine {
 
     /// NHIE: toggle "I have". MLT: pick the one most pointed at (single).
     func toggle(_ p: Player) {
+        guard !isOut(p) else { return }
         Haptics.tap()
         if kind == .mostLikely {
             selected = selected.contains(p.id) ? [] : [p.id]
@@ -371,11 +463,15 @@ final class PartyEngine {
 
     /// Commit this round: marks for the selected players; MLT winner gets a penalty.
     func commit() {
+        let before = Set(players.filter { isOut($0) }.map(\.id))
         for id in selected { marks[id, default: 0] += 1 }
+        justOut = players.filter { isOut($0) && !before.contains($0.id) }
         if kind == .mostLikely, let id = selected.first, let p = players.first(where: { $0.id == id }) {
             let pen = ContentStore.shared.penalties.randomElement()?.text ?? L("penalty.fallback")
             lastPenalty = (p, pen)
         }
         Haptics.success()
     }
+
+    func finish() { finished = true }
 }

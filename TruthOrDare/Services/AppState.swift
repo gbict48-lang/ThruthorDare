@@ -15,6 +15,9 @@ final class AppState {
     var dareTimerEnabled: Bool { didSet { UserDefaults.standard.set(dareTimerEnabled, forKey: "dareTimer") } }
     var notificationsAsked: Bool { didSet { UserDefaults.standard.set(notificationsAsked, forKey: "notifAsked") } }
     var gamesFinished: Int { didSet { UserDefaults.standard.set(gamesFinished, forKey: "gamesFinished") } }
+    var gameLength: GameLength { didSet { UserDefaults.standard.set(gameLength.rawValue, forKey: "gameLength") } }
+    /// Bumped when the free Flirty counter changes so views refresh.
+    private(set) var flirtyTick = 0
 
     // Paywall presentation (global so any screen can trigger it).
     var paywallSource: PaywallSource?
@@ -31,11 +34,13 @@ final class AppState {
         dareTimerEnabled = d.object(forKey: "dareTimer") as? Bool ?? true
         notificationsAsked = d.bool(forKey: "notifAsked")
         gamesFinished = d.integer(forKey: "gamesFinished")
+        gameLength = GameLength(rawValue: d.object(forKey: "gameLength") as? Int ?? 20) ?? .normal
     }
 
     // MARK: Free Flirty taste (resets daily)
 
     var flirtyFreeLeftToday: Int {
+        _ = flirtyTick
         let d = UserDefaults.standard
         let today = Self.dayStamp()
         if d.string(forKey: "flirtyDay") != today { return AppConfig.freeFlirtyCardsPerDay }
@@ -50,6 +55,8 @@ final class AppState {
             d.set(0, forKey: "flirtyUsed")
         }
         d.set(d.integer(forKey: "flirtyUsed") + 1, forKey: "flirtyUsed")
+        flirtyTick += 1
+        if flirtyFreeLeftToday == 0 { Notifier.scheduleFlirtyRefill() }
     }
 
     private static func dayStamp() -> String {

@@ -49,7 +49,14 @@ struct OnboardingView: View {
                 .rotationEffect(.degrees(float ? 8 : -8))
                 .offset(y: float ? -8 : 0)
                 .animation(.easeInOut(duration: 2).repeatForever(autoreverses: true), value: float)
-                .onAppear { float = true }
+                .onAppear {
+                    float = true
+                    // Ask right away: notifications are a big part of the fun (party nights).
+                    if !app.notificationsAsked {
+                        app.notificationsAsked = true
+                        Task { _ = await Notifier.requestPermission() }
+                    }
+                }
             Text(AppConfig.appName)
                 .font(AppFont.black(36))
                 .foregroundStyle(Neon.text)

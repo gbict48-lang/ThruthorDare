@@ -23,6 +23,12 @@ struct PartyGameView: View {
             VStack(spacing: 14) {
                 GameHeader(levelText: levelText, playerCount: engine.players.count, accent: accent,
                            onClose: { confirmEnd = true }, onScores: { showScores = true })
+                RoundProgress(round: max(1, engine.round), maxRounds: engine.maxRounds, progress: engine.progress, accent: accent)
+                if !engine.justOut.isEmpty {
+                    AnnouncementBanner(text: LF("never.out", engine.justOut.map(\.name).joined(separator: ", ")))
+                } else if engine.isLastRound {
+                    AnnouncementBanner(text: L("announce.lastRound"))
+                }
 
                 cardArea
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -37,22 +43,29 @@ struct PartyGameView: View {
             if let n = countdown { countdownOverlay(n) }
         }
         .neonBackground(accent, Neon.magenta)
-        .sheet(isPresented: $showScores) { ScoreSheet(entries: engine.leaderboard, lowerIsBetter: true) }
+        .sheet(isPresented: $showScores) { ScoreSheet(entries: engine.leaderboard, unit: unit) }
         .fullScreenCover(isPresented: $showResults) {
-            ResultsView(entries: engine.leaderboard,
-                        awards: [], players: engine.players) {
+            ResultsView(entries: engine.leaderboard, unit: unit, awards: [], players: engine.players) {
                 showResults = false
                 dismiss()
             }
         }
         .fullScreenCover(item: $paywall) { PaywallView(source: $0) }
         .confirmationDialog(L("game.endConfirm"), isPresented: $confirmEnd, titleVisibility: .visible) {
-            Button(L("game.endShowResults")) { showResults = true }
-            Button(L("game.endQuit"), role: .destructive) { dismiss() }
+            Button(L("game.endShowResults")) { engine.finish() }
+            Button(L("game.endQuit"), role: .destructive) {
+                Notifier.scheduleUnfinished(leader: nil)
+                dismiss()
+            }
             Button(L("common.cancel"), role: .cancel) {}
         }
         .onAppear { if engine.card == nil { draw() } }
+        .onChange(of: engine.finished) { _, done in
+            if done { DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { showResults = true } }
+        }
     }
+
+    private var unit: String { isNHIE ? L("unit.fingers") : L("unit.picked") }
 
     private var levelText: String {
         engine.levels.count == 1 ? "\(engine.levels[0].emoji) \(engine.levels[0].title)" : engine.levels.map(\.emoji).joined()
@@ -119,9 +132,13 @@ struct PartyGameView: View {
                                 Text(p.avatar).font(.system(size: 22))
                                 Text(p.name).font(AppFont.bold(12)).lineLimit(1)
                                 if isNHIE {
-                                    Text(String(repeating: "✋", count: max(0, engine.livesLeft(p))))
-                                        .font(.system(size: 8))
-                                        .lineLimit(1)
+                                    if engine.isOut(p) {
+                                        Text(L("never.outShort")).font(AppFont.display(10))
+                                    } else {
+                                        Text(String(repeating: "✋", count: max(0, engine.livesLeft(p))))
+                                            .font(.system(size: 8))
+                                            .lineLimit(1)
+                                    }
                                 } else {
                                     Text("\(engine.marks[p.id] ?? 0)").font(AppFont.display(11))
                                 }
@@ -129,9 +146,10 @@ struct PartyGameView: View {
                             .foregroundStyle(on ? Neon.ink : Neon.text)
                             .frame(width: 74, height: 78)
                             .background(on ? accent : Neon.raised, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-                            .opacity(isNHIE && engine.livesLeft(p) == 0 ? 0.4 : 1)
+                            .opacity(engine.isOut(p) ? 0.4 : 1)
                         }
                         .buttonStyle(PressableStyle())
+                        .disabled(engine.isOut(p))
                     }
                 }
             }

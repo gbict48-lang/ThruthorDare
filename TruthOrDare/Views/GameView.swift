@@ -12,6 +12,8 @@ struct GameView: View {
     @State private var confirmEnd = false
     @State private var paywall: PaywallSource?
     @State private var softPaywallShown = false
+    @State private var toast: PointsEvent?
+    @State private var showFlirtyToast = false
 
     private var accent: Color {
         switch engine.phase {
@@ -23,12 +25,22 @@ struct GameView: View {
     }
 
     var body: some View {
-        VStack(spacing: 14) {
+        VStack(spacing: 12) {
             GameHeader(levelText: levelText, playerCount: engine.players.count, accent: accent,
                        onClose: { confirmEnd = true }, onScores: { showScores = true })
 
-            if engine.phase != .spinning {
+            RoundProgress(round: engine.round, maxRounds: engine.maxRounds, progress: engine.progress, accent: accent)
+
+            if !store.isPremium && engine.levels.contains(.flirty) {
+                FlirtyCounter(left: app.flirtyFreeLeftToday) { paywall = .flirtyLimit }
+            }
+
+            if engine.phase != .spinning && engine.phase != .finished {
                 TurnLine(name: engine.current.name, avatar: engine.current.avatar, accent: accent)
+            }
+
+            if let text = engine.announcement, engine.phase == .choosing {
+                AnnouncementBanner(text: text)
             }
 
             content
@@ -38,24 +50,55 @@ struct GameView: View {
         }
         .padding(.horizontal, Neon.padding)
         .padding(.bottom, 8)
+        .overlay(alignment: .top) {
+            if let t = toast { PointsToast(event: t).padding(.top, 60).transition(.move(edge: .top).combined(with: .opacity)) }
+        }
+        .overlay(alignment: .bottom) {
+            if showFlirtyToast {
+                FlirtyOutToast(onUnlock: { showFlirtyToast = false; paywall = .flirtyLimit },
+                               onClose: { withAnimation { showFlirtyToast = false } })
+                    .padding(.horizontal, Neon.padding)
+                    .padding(.bottom, 170)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+        }
         .neonBackground(accent, Neon.violet)
-        .sheet(isPresented: $showScores) { ScoreSheet(entries: engine.leaderboard, lowerIsBetter: false) }
+        .sheet(isPresented: $showScores) { ScoreSheet(entries: engine.leaderboard, unit: L("unit.points")) }
         .fullScreenCover(isPresented: $showResults) {
-            ResultsView(entries: engine.leaderboard, awards: engine.awards, players: engine.players) {
+            ResultsView(entries: engine.leaderboard, unit: L("unit.points"), awards: engine.awards,
+                        players: engine.players) {
                 showResults = false
                 dismiss()
             }
         }
         .fullScreenCover(item: $paywall) { source in PaywallView(source: source) }
         .confirmationDialog(L("game.endConfirm"), isPresented: $confirmEnd, titleVisibility: .visible) {
-            Button(L("game.endShowResults")) { showResults = true }
-            Button(L("game.endQuit"), role: .destructive) { dismiss() }
+            Button(L("game.endShowResults")) { engine.finish() }
+            Button(L("game.endQuit"), role: .destructive) {
+                Notifier.scheduleUnfinished(leader: engine.leaderboard.first.flatMap { $0.score > 0 ? $0.player.name : nil })
+                dismiss()
+            }
             Button(L("common.cancel"), role: .cancel) {}
         }
         .onChange(of: engine.cardsDealt) { _, count in
             if !store.isPremium && !softPaywallShown && count == AppConfig.softPaywallAfterCards {
                 softPaywallShown = true
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { paywall = .heatingUp }
+            }
+        }
+        .onChange(of: engine.lastPoints) { _, event in
+            guard let event else { return }
+            withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) { toast = event }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.2) {
+                if toast?.id == event.id { withAnimation { toast = nil } }
+            }
+        }
+        .onChange(of: engine.flirtyRanOut) { _, out in
+            if out && !store.isPremium { withAnimation(.spring) { showFlirtyToast = true } }
+        }
+        .onChange(of: engine.phase) { _, phase in
+            if phase == .finished {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { showResults = true }
             }
         }
     }
@@ -86,19 +129,22 @@ struct GameView: View {
             BigMessageCard(emoji: "🔥", title: L("hotseat.title"), text: LF("hotseat.body", engine.current.name),
                            footnote: nil, color: Neon.yellow)
                 .transition(.scale.combined(with: .opacity))
+        case .finished:
+            BigMessageCard(emoji: "🏁", title: L("game.finished"), text: L("game.finishedBody"), footnote: nil, color: Neon.yellow)
         }
     }
 
     @ViewBuilder
     private var controls: some View {
         switch engine.phase {
-        case .spinning:
+        case .spinning, .finished:
             EmptyView()
         case .choosing:
             VStack(spacing: 10) {
                 HStack(spacing: 10) {
-                    SmallAction(icon: "multiply.circle.fill", text: L("game.double"), on: engine.doubleActive,
-                                color: Neon.yellow, enabled: engine.canDouble) { engine.toggleDouble() }
+                    SmallAction(icon: "multiply.circle.fill",
+                                text: engine.canDouble ? L("game.double") : L("game.doubleUsed"),
+                                on: engine.doubleActive, color: Neon.yellow, enabled: engine.canDouble) { engine.toggleDouble() }
                     SmallAction(icon: "dice.fill", text: L("game.random"), on: false, color: Neon.violet, enabled: true) {
                         if !engine.chooseRandom() { paywall = .flirtyLimit }
                     }
@@ -114,7 +160,8 @@ struct GameView: View {
         case .card(let dealt):
             VStack(spacing: 10) {
                 HStack(spacing: 10) {
-                    SmallAction(icon: "arrow.triangle.2.circlepath", text: LF("game.reroll", engine.currentRerolls),
+                    SmallAction(icon: "arrow.triangle.2.circlepath",
+                                text: engine.currentRerolls > 0 ? L("game.newCard") : L("game.newCardUsed"),
                                 on: false, color: Neon.violet, enabled: engine.currentRerolls > 0) { engine.reroll() }
                     SmallAction(icon: "arrowshape.turn.up.right.fill", text: LF("game.pass", GameEngine.passCost),
                                 on: false, color: Neon.violet, enabled: engine.canPass) { engine.passCard() }
@@ -126,24 +173,145 @@ struct GameView: View {
                             .background(Neon.raised, in: Circle())
                     }
                 }
-                Text(L("verdict.title")).font(AppFont.bold(12)).kerning(0.8).foregroundStyle(Neon.muted)
+                Text(LF("verdict.question", dealt.player.name))
+                    .font(AppFont.bold(12)).kerning(0.6).foregroundStyle(Neon.muted)
+                    .lineLimit(1).minimumScaleFactor(0.7)
                 HStack(spacing: 10) {
-                    VerdictButton(emoji: "❌", text: L("verdict.fail"), color: Neon.raised, textColor: Neon.text) { engine.verdict(.fail) }
-                    VerdictButton(emoji: "✅", text: L("verdict.pass"), color: Neon.truth, textColor: Neon.ink) { engine.verdict(.pass) }
-                    VerdictButton(emoji: "🔥", text: L("verdict.hype"), color: Neon.yellow, textColor: Neon.ink) { engine.verdict(.hype) }
+                    VerdictButton(emoji: "❌", text: L("verdict.fail"), points: "−1", color: Neon.raised, textColor: Neon.text) { engine.verdict(.fail) }
+                    VerdictButton(emoji: "✅", text: L("verdict.pass"), points: nil, color: Neon.truth, textColor: Neon.ink) { engine.verdict(.pass) }
+                    VerdictButton(emoji: "🔥", text: L("verdict.hype"), points: "+2", color: Neon.yellow, textColor: Neon.ink) { engine.verdict(.hype) }
                 }
-                Button(L("game.chicken")) { engine.chickenOut() }
-                    .font(AppFont.bold(14))
-                    .foregroundStyle(Neon.muted)
-                    .frame(minHeight: 36)
+                Button { engine.chickenOut() } label: {
+                    Text(L("game.chicken")).font(AppFont.bold(14)).foregroundStyle(Neon.muted)
+                        .frame(maxWidth: .infinity, minHeight: 36)
+                }
             }
         case .penalty:
-            Button(L("game.done")) { engine.finishPenalty() }
-                .buttonStyle(NeonButtonStyle(kind: .primary(Neon.dare), height: 64, fontSize: 20))
+            Button(L("penalty.done")) { engine.finishPenalty() }
+                .buttonStyle(NeonButtonStyle(kind: .primary(Neon.dare), height: 64, fontSize: 18))
         case .hotSeat:
             Button(L("hotseat.done")) { engine.finishHotSeat() }
                 .buttonStyle(NeonButtonStyle(kind: .primary(Neon.yellow), height: 64, fontSize: 20))
         }
+    }
+}
+
+// MARK: - Progress, toasts, counters
+
+struct RoundProgress: View {
+    let round: Int
+    let maxRounds: Int
+    let progress: Double
+    let accent: Color
+
+    var body: some View {
+        HStack(spacing: 10) {
+            Text(maxRounds > 0 ? LF("game.roundOf", min(round, maxRounds), maxRounds) : LF("game.round", round))
+                .font(AppFont.bold(12))
+                .foregroundStyle(Neon.muted)
+                .monospacedDigit()
+                .fixedSize()
+            if maxRounds > 0 {
+                GeometryReader { geo in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(Neon.raised)
+                        Capsule().fill(accent).frame(width: max(8, geo.size.width * progress))
+                            .animation(.spring, value: progress)
+                    }
+                }
+                .frame(height: 8)
+            }
+        }
+        .frame(height: 16)
+    }
+}
+
+struct AnnouncementBanner: View {
+    let text: String
+    var body: some View {
+        Text(text)
+            .font(AppFont.display(13))
+            .foregroundStyle(Neon.ink)
+            .multilineTextAlignment(.center)
+            .padding(.horizontal, 14).padding(.vertical, 8)
+            .frame(maxWidth: .infinity)
+            .background(Neon.yellow, in: Capsule())
+            .neonGlow(Neon.yellow, opacity: 0.4)
+            .transition(.scale.combined(with: .opacity))
+    }
+}
+
+/// "+5 for Lois — Dare 2 · 🌶️ +2 · Hype +2"
+struct PointsToast: View {
+    let event: PointsEvent
+    var body: some View {
+        let positive = event.total >= 0
+        VStack(spacing: 4) {
+            Text("\(positive ? "+" : "")\(event.total)  \(event.player.avatar) \(event.player.name)")
+                .font(AppFont.display(20))
+                .foregroundStyle(Neon.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(event.parts.joined(separator: " · "))
+                .font(AppFont.bold(12))
+                .foregroundStyle(Neon.ink.opacity(0.75))
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+        }
+        .padding(.horizontal, 18).padding(.vertical, 12)
+        .background(positive ? Neon.green : Neon.dare, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+        .neonGlow(positive ? Neon.green : Neon.dare, opacity: 0.5)
+        .padding(.horizontal, 30)
+        .allowsHitTesting(false)
+    }
+}
+
+struct FlirtyCounter: View {
+    let left: Int
+    let onUnlock: () -> Void
+    var body: some View {
+        Button(action: onUnlock) {
+            HStack(spacing: 8) {
+                Text("😏")
+                Text(left > 0 ? LF("flirty.left", left, AppConfig.freeFlirtyCardsPerDay) : L("flirty.none"))
+                    .font(AppFont.bold(12))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Spacer(minLength: 0)
+                HStack(spacing: 3) {
+                    ForEach(0..<AppConfig.freeFlirtyCardsPerDay, id: \.self) { i in
+                        Circle().fill(i < left ? Neon.violet : Neon.border).frame(width: 8, height: 8)
+                    }
+                }
+                Image(systemName: "lock.open.fill").font(.system(size: 11, weight: .bold)).foregroundStyle(Neon.yellow)
+            }
+            .foregroundStyle(Neon.text)
+            .padding(.horizontal, 12).padding(.vertical, 8)
+            .background(Neon.surface, in: Capsule())
+            .overlay(Capsule().stroke(Neon.violet.opacity(0.5), lineWidth: 1))
+        }
+        .buttonStyle(PressableStyle())
+    }
+}
+
+struct FlirtyOutToast: View {
+    let onUnlock: () -> Void
+    let onClose: () -> Void
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Text("😏 " + L("flirty.outTitle")).font(AppFont.display(14)).foregroundStyle(Neon.text)
+                Spacer()
+                Button(action: onClose) { Image(systemName: "xmark").foregroundStyle(Neon.muted) }
+            }
+            Text(L("flirty.outBody")).font(AppFont.medium(13)).foregroundStyle(Neon.muted)
+            Button(L("flirty.unlock"), action: onUnlock)
+                .buttonStyle(NeonButtonStyle(kind: .primary(Neon.violet), height: 44, fontSize: 14))
+        }
+        .padding(16)
+        .background(Neon.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Neon.violet, lineWidth: 2))
+        .neonGlow(Neon.violet, opacity: 0.4)
     }
 }
 
@@ -214,6 +382,7 @@ struct SmallAction: View {
 struct VerdictButton: View {
     let emoji: String
     let text: String
+    let points: String?
     let color: Color
     let textColor: Color
     let action: () -> Void
@@ -223,6 +392,7 @@ struct VerdictButton: View {
             VStack(spacing: 2) {
                 Text(emoji).font(.system(size: 22))
                 Text(text).font(AppFont.display(12)).lineLimit(1).minimumScaleFactor(0.6)
+                if let points { Text(points).font(AppFont.bold(11)).opacity(0.75) }
             }
             .foregroundStyle(textColor)
             .frame(maxWidth: .infinity, minHeight: 64)
@@ -290,6 +460,7 @@ struct CardFront: View {
                     .padding(.horizontal, 14).padding(.vertical, 6)
                     .background(Neon.bg, in: Capsule())
                 Spacer(minLength: 0)
+                if dealt.lucky { Badge(text: "⭐ " + L("game.lucky"), color: Neon.yellow) }
                 if doubleActive { Badge(text: "x2", color: Neon.yellow) }
                 Text(dealt.card.level.emoji).font(.system(size: 22))
             }
@@ -300,11 +471,13 @@ struct CardFront: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             if let partner = dealt.partner {
                 HStack(spacing: 8) {
-                    Text(partner.avatar)
-                    Text(LF("game.with", partner.name)).font(AppFont.bold(15)).foregroundStyle(Neon.ink).lineLimit(1)
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(L("game.partnerLabel").uppercased()).font(AppFont.bold(10)).kerning(0.6).foregroundStyle(Neon.ink.opacity(0.6))
+                        Text("\(partner.avatar) \(partner.name)").font(AppFont.bold(16)).foregroundStyle(Neon.ink).lineLimit(1)
+                    }
                     Spacer(minLength: 0)
                     Button(action: onSwap) {
-                        Label(L("game.swap"), systemImage: "arrow.left.arrow.right")
+                        Label(L("game.otherPartner"), systemImage: "person.2.fill")
                             .font(AppFont.bold(13))
                             .foregroundStyle(Neon.text)
                             .padding(.horizontal, 12).padding(.vertical, 8)
@@ -513,7 +686,7 @@ struct BottleShape: View {
 
 struct ScoreSheet: View {
     let entries: [ScoreEntry]
-    let lowerIsBetter: Bool
+    let unit: String
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -522,7 +695,7 @@ struct ScoreSheet: View {
             ScrollView {
                 VStack(spacing: 8) {
                     ForEach(Array(entries.enumerated()), id: \.element.id) { i, e in
-                        ScoreRow(rank: i, entry: e)
+                        ScoreRow(rank: i, entry: e, unit: unit)
                     }
                 }
             }
@@ -537,6 +710,7 @@ struct ScoreSheet: View {
 struct ScoreRow: View {
     let rank: Int
     let entry: ScoreEntry
+    var unit: String = ""
     var body: some View {
         HStack(spacing: 12) {
             Text(rank == 0 ? "👑" : "\(rank + 1)")
@@ -546,7 +720,10 @@ struct ScoreRow: View {
             Text(entry.player.avatar).font(.system(size: 24))
             Text(entry.player.name).font(AppFont.bold(16)).foregroundStyle(Neon.text).lineLimit(1)
             Spacer(minLength: 0)
-            Text("\(entry.score)").font(AppFont.display(18)).foregroundStyle(Neon.yellow).monospacedDigit()
+            VStack(alignment: .trailing, spacing: 0) {
+                Text("\(entry.score)").font(AppFont.display(18)).foregroundStyle(Neon.yellow).monospacedDigit()
+                if !unit.isEmpty { Text(unit).font(AppFont.medium(10)).foregroundStyle(Neon.muted) }
+            }
         }
         .padding(12)
         .background(Neon.raised, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
@@ -558,16 +735,25 @@ struct ResultsView: View {
     @Environment(Store.self) private var store
     @Environment(\.requestReview) private var requestReview
     let entries: [ScoreEntry]
+    let unit: String
     let awards: [(emoji: String, key: String, player: Player)]
     let players: [Player]
     let close: () -> Void
-    @State private var askNotifications = false
+    @State private var shareImage: Image?
 
     var body: some View {
         ZStack {
             ScrollView {
-                VStack(spacing: 20) {
-                    podium.padding(.top, 30)
+                VStack(spacing: 18) {
+                    PodiumView(entries: entries).padding(.top, 30)
+
+                    // Share is the first action: the podium as an image for the group chat.
+                    if let img = shareImage {
+                        ShareLink(item: img, preview: SharePreview(L("results.shareTitle"), image: img)) {
+                            Label(L("results.share"), systemImage: "camera.fill")
+                        }
+                        .buttonStyle(NeonButtonStyle(kind: .primary(Neon.truth), height: 52, fontSize: 15))
+                    }
 
                     if !awards.isEmpty {
                         VStack(spacing: 8) {
@@ -588,7 +774,7 @@ struct ResultsView: View {
                     }
 
                     VStack(spacing: 8) {
-                        ForEach(Array(entries.enumerated()), id: \.element.id) { i, e in ScoreRow(rank: i, entry: e) }
+                        ForEach(Array(entries.enumerated()), id: \.element.id) { i, e in ScoreRow(rank: i, entry: e, unit: unit) }
                     }
 
                     if let last = entries.last, entries.count > 1 {
@@ -598,23 +784,24 @@ struct ResultsView: View {
                             .multilineTextAlignment(.center)
                     }
 
-                    if askNotifications { notificationCard }
-
-                    ShareLink(item: shareText) {
-                        Label(L("results.share"), systemImage: "square.and.arrow.up")
-                    }
-                    .buttonStyle(NeonButtonStyle(kind: .ghost, height: 48, fontSize: 15))
-
                     if !store.isPremium {
-                        Button(L("results.unlock")) {
+                        Button {
                             close()
                             let appState = app
                             DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { appState.showPaywall(.heatingUp) }
+                        } label: {
+                            Text(L("results.unlock"))
+                                .font(AppFont.display(14))
+                                .multilineTextAlignment(.center)
+                                .foregroundStyle(Neon.ink)
+                                .padding(.horizontal, 16)
+                                .frame(maxWidth: .infinity, minHeight: 56)
+                                .background(Neon.yellow, in: RoundedRectangle(cornerRadius: Neon.buttonRadius, style: .continuous))
                         }
-                        .buttonStyle(NeonButtonStyle(kind: .primary(Neon.yellow)))
+                        .buttonStyle(PressableStyle())
                     }
 
-                    Button(L("results.close")) { close() }
+                    Button(L("results.playAgain")) { close() }
                         .buttonStyle(NeonButtonStyle(kind: .primary(Neon.magenta), height: 64, fontSize: 20))
                 }
                 .padding(.horizontal, Neon.padding)
@@ -627,15 +814,31 @@ struct ResultsView: View {
         .onAppear(perform: finishGame)
     }
 
-    private var shareText: String {
-        let lines = entries.enumerated().map { "\($0.offset == 0 ? "👑" : "\($0.offset + 1).") \($0.element.player.name): \($0.element.score)" }
-        return ([L("scores.title")] + lines + ["", "— \(AppConfig.appName) 🍾"]).joined(separator: "\n")
+    @MainActor
+    private func renderShareImage() {
+        let card = ShareResultCard(entries: entries, unit: unit, awards: awards)
+        let renderer = ImageRenderer(content: card)
+        renderer.scale = 3
+        if let ui = renderer.uiImage { shareImage = Image(uiImage: ui) }
     }
 
-    private var podium: some View {
+    private func finishGame() {
+        app.gamesFinished += 1
+        Usage.gameFinished()
+        Notifier.scheduleAfterGame(players: players, loserName: entries.count > 1 ? entries.last?.player.name : nil)
+        renderShareImage()
+        if app.gamesFinished == 2 || app.gamesFinished == 6 {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { requestReview() }
+        }
+    }
+}
+
+struct PodiumView: View {
+    let entries: [ScoreEntry]
+    var body: some View {
         let top = Array(entries.prefix(3))
         let order = top.count == 3 ? [top[1], top[0], top[2]] : top
-        return VStack(spacing: 12) {
+        VStack(spacing: 12) {
             if let w = entries.first {
                 Text(LF("results.winner", w.player.name))
                     .font(AppFont.black(26))
@@ -662,37 +865,38 @@ struct ResultsView: View {
             }
         }
     }
+}
 
-    private var notificationCard: some View {
-        VStack(spacing: 12) {
-            Text("🔔 " + L("notifPrompt.title")).font(AppFont.display(15)).foregroundStyle(Neon.text)
-            Text(L("notifPrompt.body")).font(AppFont.body(14)).foregroundStyle(Neon.muted).multilineTextAlignment(.center)
-            HStack(spacing: 10) {
-                Button(L("notifPrompt.no")) { askNotifications = false }
-                    .buttonStyle(NeonButtonStyle(kind: .secondary, height: 44, fontSize: 14))
-                Button(L("notifPrompt.yes")) {
-                    Task {
-                        _ = await Notifier.requestPermission()
-                        askNotifications = false
+/// Rendered to an image for sharing in group chats (free marketing).
+struct ShareResultCard: View {
+    let entries: [ScoreEntry]
+    let unit: String
+    let awards: [(emoji: String, key: String, player: Player)]
+
+    var body: some View {
+        VStack(spacing: 16) {
+            HStack(spacing: 8) {
+                Image(systemName: "flame.fill").foregroundStyle(Neon.magenta)
+                Text(AppConfig.appName.uppercased()).font(AppFont.bold(13)).kerning(1.7).foregroundStyle(Neon.muted)
+            }
+            PodiumView(entries: entries)
+            VStack(spacing: 6) {
+                ForEach(Array(entries.prefix(6).enumerated()), id: \.element.id) { i, e in ScoreRow(rank: i, entry: e, unit: unit) }
+            }
+            if !awards.isEmpty {
+                HStack(spacing: 8) {
+                    ForEach(awards.indices, id: \.self) { i in
+                        VStack(spacing: 2) {
+                            Text(awards[i].emoji).font(.system(size: 22))
+                            Text(awards[i].player.name).font(AppFont.bold(11)).foregroundStyle(Neon.text).lineLimit(1)
+                        }
+                        .frame(maxWidth: .infinity)
                     }
                 }
-                .buttonStyle(NeonButtonStyle(kind: .primary(Neon.truth), height: 44, fontSize: 14))
             }
         }
-        .padding(16)
-        .background(Neon.surface, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
-    }
-
-    private func finishGame() {
-        app.gamesFinished += 1
-        Notifier.scheduleComeback(players: players,
-                                  loserName: entries.count > 1 ? entries.last?.player.name : nil)
-        if !app.notificationsAsked {
-            app.notificationsAsked = true
-            askNotifications = true
-        }
-        if app.gamesFinished == 2 || app.gamesFinished == 6 {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { requestReview() }
-        }
+        .padding(24)
+        .frame(width: 390)
+        .background(NeonBackdrop(a: Neon.yellow, b: Neon.magenta))
     }
 }

@@ -144,6 +144,7 @@ struct SetupView: View {
                 VStack(alignment: .leading, spacing: 22) {
                     playersSection
                     levelsSection
+                    lengthSection
                     if kind == .truthOrDare { modeSection }
                 }
                 .padding(.horizontal, Neon.padding)
@@ -153,6 +154,7 @@ struct SetupView: View {
 
             Button(L("home.start")) {
                 Haptics.heavy()
+                Usage.gameStarted(kind: kind, levels: Array(usableLevels), players: app.players)
                 playing = true
             }
             .buttonStyle(NeonButtonStyle(kind: .primary(kind.accent), height: 64, fontSize: 20))
@@ -254,6 +256,30 @@ struct SetupView: View {
         }
     }
 
+    private var lengthSection: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            sectionTitle(L("home.length"))
+            HStack(spacing: 8) {
+                ForEach(GameLength.allCases) { len in
+                    Button {
+                        Haptics.tap()
+                        app.gameLength = len
+                    } label: {
+                        VStack(spacing: 2) {
+                            Text(len == .endless ? "∞" : "\(len.rounds)").font(AppFont.display(16))
+                            Text(len.title).font(AppFont.bold(11)).lineLimit(1).minimumScaleFactor(0.7)
+                        }
+                        .foregroundStyle(app.gameLength == len ? Neon.ink : Neon.text)
+                        .frame(maxWidth: .infinity, minHeight: 56)
+                        .background(app.gameLength == len ? kind.accent : Neon.raised,
+                                    in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    }
+                    .buttonStyle(PressableStyle())
+                }
+            }
+        }
+    }
+
     private func sectionTitle(_ text: String) -> some View {
         Text(text.uppercased()).font(AppFont.bold(12)).kerning(0.8).foregroundStyle(Neon.muted)
     }
@@ -312,7 +338,8 @@ struct SetupView: View {
 
     private func makeEngine() -> GameEngine {
         let engine = GameEngine(players: app.players, levels: usableLevels, mode: app.mode,
-                                customCards: store.isPremium ? app.customCards : [])
+                                customCards: store.isPremium ? app.customCards : [],
+                                maxRounds: app.gameLength.rounds)
         let g = gate()
         engine.canUse = g.canUse
         engine.onUse = g.onUse
@@ -320,7 +347,8 @@ struct SetupView: View {
     }
 
     private func makePartyEngine() -> PartyEngine {
-        let engine = PartyEngine(kind: kind, players: app.players, levels: usableLevels)
+        let engine = PartyEngine(kind: kind, players: app.players, levels: usableLevels,
+                                 maxRounds: app.gameLength.rounds)
         let g = gate()
         engine.canUse = g.canUse
         engine.onUse = g.onUse

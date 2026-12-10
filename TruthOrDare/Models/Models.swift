@@ -187,6 +187,16 @@ struct DealtCard: Identifiable, Equatable {
     let player: Player
     let partner: Player?
     let text: String
+    /// Variable reward: a "lucky card" counts double.
+    var lucky: Bool = false
+}
+
+/// How long a game lasts. 0 = endless.
+enum GameLength: Int, Codable, CaseIterable, Identifiable {
+    case short = 10, normal = 20, long = 35, endless = 0
+    var id: Int { rawValue }
+    var title: String { L("length.\(self)") }
+    var rounds: Int { rawValue }
 }
 
 enum GameMode: String, Codable, CaseIterable, Identifiable {
