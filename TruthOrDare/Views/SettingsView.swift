@@ -26,9 +26,8 @@ struct SettingsView: View {
                         Button(L("settings.manage")) { showManage = true }
                     } else {
                         Button {
+                            app.pendingPaywall = .settings
                             dismiss()
-                            let appState = app
-                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { appState.showPaywall(.settings) }
                         } label: {
                             Label(store.isEligibleForTrial ? L("home.banner.trial") : L("home.banner.unlock"),
                                   systemImage: "crown.fill")
@@ -44,9 +43,8 @@ struct SettingsView: View {
                         if store.isPremium {
                             showCustom = true
                         } else {
+                            app.pendingPaywall = .customCards
                             dismiss()
-                            let appState = app
-                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { appState.showPaywall(.customCards) }
                         }
                     } label: {
                         HStack {
@@ -58,8 +56,11 @@ struct SettingsView: View {
                 }
 
                 Section(L("settings.notifications")) {
-                    Toggle(L("settings.notificationsToggle"), isOn: $notificationsOn)
-                        .onChange(of: notificationsOn) { _, on in
+                    Toggle(L("settings.notificationsToggle"), isOn: Binding(
+                        get: { notificationsOn },
+                        set: { on in
+                            notificationsOn = on
+                            Notifier.enabled = on
                             Task {
                                 if on {
                                     let granted = await Notifier.requestPermission()
@@ -71,7 +72,7 @@ struct SettingsView: View {
                                     Notifier.cancelAll()
                                 }
                             }
-                        }
+                        }))
                 }
 
                 Section(L("settings.language")) {
@@ -107,7 +108,7 @@ struct SettingsView: View {
             }
             .manageSubscriptionsSheet(isPresented: $showManage)
             .navigationDestination(isPresented: $showCustom) { CustomCardsView() }
-            .task { notificationsOn = await Notifier.isAuthorized() }
+            .task { notificationsOn = Notifier.enabled ? await Notifier.isAuthorized() : false }
         }
     }
 }

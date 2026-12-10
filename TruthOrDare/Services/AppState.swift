@@ -21,6 +21,8 @@ final class AppState {
 
     // Paywall presentation (global so any screen can trigger it).
     var paywallSource: PaywallSource?
+    /// Paywall to open once the Settings sheet is fully dismissed.
+    var pendingPaywall: PaywallSource?
 
     init() {
         let d = UserDefaults.standard

@@ -166,7 +166,7 @@ final class GameEngine {
         Haptics.tap()
         withAnimation {
             phase = .card(DealtCard(card: dealt.card, player: current, partner: newPartner,
-                                    text: Self.resolve(dealt.card.text, partner: newPartner)))
+                                    text: Self.resolve(dealt.card.text, partner: newPartner), lucky: dealt.lucky))
         }
     }
 
@@ -180,10 +180,11 @@ final class GameEngine {
             partner = partnerCandidates(for: target, level: dealt.card.level).randomElement()
         }
         current = target
+        doubleActive = false
         Haptics.heavy()
         withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) {
             phase = .card(DealtCard(card: dealt.card, player: target, partner: partner,
-                                    text: Self.resolve(dealt.card.text, partner: partner)))
+                                    text: Self.resolve(dealt.card.text, partner: partner), lucky: dealt.lucky))
         }
     }
 
@@ -266,6 +267,7 @@ final class GameEngine {
     }
 
     func bottleLanded(on player: Player) {
+        guard phase == .spinning else { return }
         current = player
         withAnimation(.spring) { phase = .choosing }
     }
@@ -424,6 +426,7 @@ final class PartyEngine {
     /// Draws the next card. Returns false when no allowed level has cards (paywall).
     @discardableResult
     func next() -> Bool {
+        guard !finished else { return true }
         if maxRounds > 0 && round >= maxRounds { finished = true; return true }
         if kind == .neverHaveIEver && players.count > 1 && alivePlayers.count <= 1 { finished = true; return true }
         let allowed = levels.filter { canUse($0) }
@@ -438,7 +441,6 @@ final class PartyEngine {
         onUse(c.level)
         selected = []
         lastPenalty = nil
-        justOut = []
         round += 1
         Haptics.heavy()
         withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {

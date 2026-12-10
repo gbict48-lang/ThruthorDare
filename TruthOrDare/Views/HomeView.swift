@@ -44,7 +44,9 @@ struct HomeView: View {
             }
             .onAppear { float = true }
         }
-        .sheet(isPresented: $showSettings) { SettingsView() }
+        .sheet(isPresented: $showSettings, onDismiss: {
+            if let s = app.pendingPaywall { app.pendingPaywall = nil; app.showPaywall(s) }
+        }) { SettingsView() }
     }
 
     private var brandRow: some View {
@@ -326,13 +328,13 @@ struct SetupView: View {
     }
 
     private func gate() -> (canUse: @MainActor (Level) -> Bool, onUse: @MainActor (Level) -> Void) {
-        let premium = store.isPremium
+        let store = store
         let appState = app
         return ({ level in
-            if !level.isPremium || premium { return true }
+            if !level.isPremium || store.isPremium { return true }
             return level == .flirty && appState.flirtyFreeLeftToday > 0
         }, { level in
-            if level == .flirty && !premium { appState.consumeFlirtyFree() }
+            if level == .flirty && !store.isPremium { appState.consumeFlirtyFree() }
         })
     }
 

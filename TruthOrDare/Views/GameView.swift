@@ -83,7 +83,10 @@ struct GameView: View {
         .onChange(of: engine.cardsDealt) { _, count in
             if !store.isPremium && !softPaywallShown && count == AppConfig.softPaywallAfterCards {
                 softPaywallShown = true
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { paywall = .heatingUp }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+                    if !showScores && !confirmEnd && !showResults && engine.phase != .finished { paywall = .heatingUp }
+                    else { softPaywallShown = false }
+                }
             }
         }
         .onChange(of: engine.lastPoints) { _, event in
@@ -561,7 +564,6 @@ struct BigMessageCard: View {
 struct DareTimer: View {
     @State private var remaining = 60
     @State private var running = false
-    private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
     var body: some View {
         Button {
@@ -587,11 +589,14 @@ struct DareTimer: View {
             .padding(.horizontal, 12).padding(.vertical, 8)
             .background(Neon.ink.opacity(0.12), in: Capsule())
         }
-        .onReceive(ticker) { _ in
-            guard running, remaining > 0 else { return }
-            remaining -= 1
-            if remaining <= 5 && remaining > 0 { Haptics.tap() }
-            if remaining == 0 { running = false; Haptics.warning() }
+        .task(id: running) {
+            while running && remaining > 0 {
+                try? await Task.sleep(for: .seconds(1))
+                guard running, !Task.isCancelled else { break }
+                remaining -= 1
+                if remaining <= 5 && remaining > 0 { Haptics.tap() }
+                if remaining == 0 { running = false; Haptics.warning() }
+            }
         }
     }
 }

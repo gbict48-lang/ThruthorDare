@@ -125,8 +125,9 @@ struct NeonButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         let label = configuration.label
             .font(AppFont.display(fontSize))
-            .lineLimit(1)
-            .minimumScaleFactor(0.6)
+            .lineLimit(2)
+            .multilineTextAlignment(.center)
+            .minimumScaleFactor(0.7)
             .padding(.horizontal, 16)
             .frame(maxWidth: .infinity, minHeight: height)
 
@@ -248,7 +249,7 @@ struct ConfettiView: View {
     }
 }
 
-enum Haptics {
+@MainActor enum Haptics {
     static func tap() { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
     static func heavy() { UIImpactFeedbackGenerator(style: .heavy).impactOccurred() }
     static func success() { UINotificationFeedbackGenerator().notificationOccurred(.success) }

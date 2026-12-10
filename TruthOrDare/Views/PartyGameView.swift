@@ -181,6 +181,7 @@ struct PartyGameView: View {
                 if pending {
                     DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
                         revealedPenaltyPending = false
+                        guard !engine.finished else { return }
                         draw()
                     }
                 }
@@ -198,7 +199,10 @@ struct PartyGameView: View {
         }
         if !store.isPremium && !softPaywallShown && engine.round == AppConfig.softPaywallAfterCards {
             softPaywallShown = true
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { paywall = .heatingUp }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+                if !showScores && !confirmEnd && !showResults && !engine.finished { paywall = .heatingUp }
+                else { softPaywallShown = false }
+            }
         }
     }
 

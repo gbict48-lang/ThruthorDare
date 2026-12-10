@@ -38,8 +38,10 @@ struct RootView: View {
                 app.notificationsAsked = true
                 _ = await Notifier.requestPermission()
             }
-            Notifier.scheduleSpicyTeaser(isPremium: store.isPremium)
-            if await Notifier.isAuthorized() { Notifier.scheduleWeekly() }
+            if await Notifier.isAuthorized() {
+                Notifier.scheduleSpicyTeaser(isPremium: store.isPremium)
+                Notifier.scheduleWeekly()
+            }
         }
     }
 }

@@ -50,9 +50,18 @@ enum Usage {
 enum Notifier {
     private static var center: UNUserNotificationCenter { .current() }
 
+    /// In-app switch (Settings). When off, nothing gets scheduled even if iOS allows it.
+    static var enabled: Bool {
+        get { UserDefaults.standard.object(forKey: "notifEnabled") as? Bool ?? true }
+        set { UserDefaults.standard.set(newValue, forKey: "notifEnabled") }
+    }
+
     static func requestPermission() async -> Bool {
         let granted = (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
-        if granted { scheduleWeekly() }
+        if granted {
+            scheduleWeekly()
+            scheduleSpicyTeaser(isPremium: UserDefaults.standard.bool(forKey: "premiumCache"))
+        }
         return granted
     }
 
@@ -183,6 +192,7 @@ enum Notifier {
         content.title = title
         content.body = body
         content.sound = .default
+        guard enabled else { return }
         center.add(UNNotificationRequest(identifier: id, content: content, trigger: trigger))
     }
 }

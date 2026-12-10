@@ -64,6 +64,7 @@ final class Store {
         trialEndDate = trialEnd
         UserDefaults.standard.set(active, forKey: "premiumCache")
         Notifier.scheduleTrialReminder(endDate: trialEnd)
+        if active { Notifier.scheduleSpicyTeaser(isPremium: true) }
     }
 
     @discardableResult
