@@ -46,9 +46,7 @@ struct OnboardingView: View {
             Spacer()
             Text("🍾")
                 .font(.system(size: 120))
-                .rotationEffect(.degrees(float ? 8 : -8))
-                .offset(y: float ? -8 : 0)
-                .animation(.easeInOut(duration: 2).repeatForever(autoreverses: true), value: float)
+                .bobbing(from: -8, to: 8, lift: 8)
                 .onAppear {
                     float = true
                     // Ask right away: notifications are a big part of the fun (party nights).

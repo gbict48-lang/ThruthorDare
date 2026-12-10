@@ -114,9 +114,7 @@ struct GameKindCard: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             Text(kind.emoji)
                 .font(.system(size: 64))
-                .rotationEffect(.degrees(float ? -8 : 6))
-                .offset(y: float ? -6 : 2)
-                .animation(.easeInOut(duration: 2).repeatForever(autoreverses: true), value: float)
+                .bobbing(from: 6, to: -8, lift: 8)
                 .frame(width: 92)
         }
         .padding(.leading, 20)

@@ -90,8 +90,7 @@ struct PaywallView: View {
         VStack(spacing: 8) {
             Text("👑")
                 .font(.system(size: 56))
-                .scaleEffect(pulse ? 1.06 : 0.96)
-                .animation(.easeInOut(duration: 1.3).repeatForever(), value: pulse)
+                .pulsing(from: 0.96, to: 1.06, duration: 1.3)
             Text(headline)
                 .font(AppFont.display(26))
                 .foregroundStyle(Neon.text)

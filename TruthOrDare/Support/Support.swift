@@ -286,3 +286,23 @@ enum SeenCards {
         UserDefaults.standard.set(Array(cache), forKey: key)
     }
 }
+
+// MARK: - Looping decorations
+// phaseAnimator keeps the loop inside the view's own render effects, so it never
+// drags the layout along (a repeatForever on a value can animate the view's
+// position from its pre-layout spot, which left emojis floating over text).
+extension View {
+    /// Gentle rock + float, for decorative emojis.
+    func bobbing(from a: Double, to b: Double, lift: CGFloat, duration: Double = 2) -> some View {
+        phaseAnimator([false, true]) { content, up in
+            content.rotationEffect(.degrees(up ? b : a)).offset(y: up ? -lift : 0)
+        } animation: { _ in .easeInOut(duration: duration) }
+    }
+
+    /// Breathing scale.
+    func pulsing(from a: CGFloat, to b: CGFloat, duration: Double) -> some View {
+        phaseAnimator([false, true]) { content, up in
+            content.scaleEffect(up ? b : a)
+        } animation: { _ in .easeInOut(duration: duration) }
+    }
+}

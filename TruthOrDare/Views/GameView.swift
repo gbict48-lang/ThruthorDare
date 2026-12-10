@@ -422,9 +422,7 @@ struct CardBack: View {
         VStack(spacing: 18) {
             Text("🍾")
                 .font(.system(size: 100))
-                .rotationEffect(.degrees(float ? 6 : -6))
-                .offset(y: float ? -8 : 0)
-                .animation(.easeInOut(duration: 2).repeatForever(autoreverses: true), value: float)
+                .bobbing(from: -6, to: 6, lift: 8)
             Text(AppConfig.appName.uppercased())
                 .font(AppFont.display(16))
                 .kerning(1.6)
@@ -517,9 +515,9 @@ struct Sparkles: View {
             Image(systemName: "sparkle").font(.system(size: 12, weight: .bold))
         }
         .foregroundStyle(.white)
-        .opacity(on ? 1 : 0.4)
-        .scaleEffect(on ? 1 : 0.8)
-        .animation(.easeInOut(duration: 1.2).repeatForever(autoreverses: true), value: on)
+        .phaseAnimator([false, true]) { content, up in
+            content.opacity(up ? 1 : 0.4).scaleEffect(up ? 1 : 0.8)
+        } animation: { _ in .easeInOut(duration: 1.2) }
         .onAppear { on = true }
         .allowsHitTesting(false)
     }
@@ -537,8 +535,7 @@ struct BigMessageCard: View {
         VStack(spacing: 16) {
             Text(emoji)
                 .font(.system(size: 80))
-                .scaleEffect(pulse ? 1.1 : 0.92)
-                .animation(.easeInOut(duration: 0.8).repeatForever(), value: pulse)
+                .pulsing(from: 0.92, to: 1.1, duration: 0.8)
                 .onAppear { pulse = true }
             Text(title)
                 .font(AppFont.display(22))
@@ -828,6 +825,9 @@ struct ResultsView: View {
     }
 
     private func finishGame() {
+#if DEBUG
+        if ScreenshotMode.shot != nil { renderShareImage(); return }
+#endif
         app.gamesFinished += 1
         Usage.gameFinished()
         Notifier.scheduleAfterGame(players: players, loserName: entries.count > 1 ? entries.last?.player.name : nil)
