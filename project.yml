@@ -52,6 +52,12 @@ targets:
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UIRequiresFullScreen: true
         UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIAppFonts:
+          - Unbounded-Bold.ttf
+          - Unbounded-Black.ttf
+          - DMSans-Regular.ttf
+          - DMSans-Medium.ttf
+          - DMSans-Bold.ttf
 
 schemes:
   TruthOrDare:

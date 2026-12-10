@@ -180,3 +180,37 @@
 "custom.add" = "Kaart toevoegen";
 "custom.hint" = "Tip: schrijf {partner} en de app vult de naam van een andere speler in.";
 "custom.yours" = "Jouw kaarten (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "Wat gaan we spelen?";
+"kind.truthOrDare.title" = "Waarheid of Durven";
+"kind.truthOrDare.subtitle" = "De klassieker. Geheimen, opdrachten en geen genade.";
+"kind.neverHaveIEver.title" = "Ik heb nog nooit";
+"kind.neverHaveIEver.subtitle" = "5 vingers. Wie heeft het meest gedaan?";
+"kind.mostLikely.title" = "Wie zou het eerst";
+"kind.mostLikely.subtitle" = "3, 2, 1… iedereen wijst!";
+"game.turnOf" = "Aan de beurt:";
+"game.double" = "Dubbel of niks";
+"game.doubleOn" = "x2 — dubbel of niks!";
+"game.pass" = "Doorgeven (-%ld)";
+"verdict.title" = "DE GROEP BESLIST";
+"verdict.fail" = "Mislukt";
+"verdict.pass" = "Gedaan";
+"verdict.hype" = "Hype";
+"never.whoHas" = "TIK IEDEREEN DIE HET WEL HEEFT GEDAAN";
+"likely.whoWon" = "WIE KREEG DE MEESTE VINGERS?";
+"likely.countdown" = "Aftellen 3-2-1";
+"likely.point" = "Wijzen!";
+"likely.penaltyFor" = "Straf voor %@:";
+"party.next" = "Volgende kaart";
+"award.daredevil" = "Waaghals";
+"award.hype" = "Hype-koning";
+"award.honest" = "Eerlijkste speler";
+"award.chicken" = "Grootste bangerik";
+"results.share" = "Deel uitslag";
+"players.duplicate" = "Die naam staat al in de lijst.";
+"players.letsPlay" = "Spelen!";
+"paywall.f.modes" = "Ik heb nog nooit & Wie zou het eerst — alle levels";
+"paywall.notNow" = "Nu niet";
+"paywall.pending" = "Je aankoop wacht op goedkeuring.";
+"paywall.unverified" = "De aankoop kon niet worden geverifieerd. Probeer het opnieuw.";

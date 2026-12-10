@@ -66,18 +66,52 @@ enum Level: String, Codable, CaseIterable, Identifiable, Hashable {
     /// From this level on, partners are chosen by attraction.
     var usesAttraction: Bool { self == .flirty || self == .spicy || self == .extreme }
 
-    var colors: [Color] {
+    /// Neon accent per level.
+    var accent: Color {
         switch self {
-        case .chill: return [Color(hex: 0x38BDF8), Color(hex: 0x6366F1)]
-        case .party: return [Color(hex: 0x34D399), Color(hex: 0x06B6D4)]
-        case .flirty: return [Color(hex: 0xF472B6), Color(hex: 0xA855F7)]
-        case .spicy: return [Color(hex: 0xF43F5E), Color(hex: 0xEC4899)]
-        case .extreme: return [Color(hex: 0xF97316), Color(hex: 0xDC2626)]
+        case .chill: return Neon.truth
+        case .party: return Neon.yellow
+        case .flirty: return Neon.violet
+        case .spicy: return Neon.magenta
+        case .extreme: return Neon.dare
         }
     }
 
-    var gradient: LinearGradient {
-        LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+    /// Intensity 1–5 flames.
+    var flames: Int {
+        switch self {
+        case .chill: return 1
+        case .party: return 2
+        case .flirty: return 3
+        case .spicy: return 4
+        case .extreme: return 5
+        }
+    }
+}
+
+// MARK: - Game kinds
+
+enum GameKind: String, Codable, CaseIterable, Identifiable {
+    case truthOrDare, neverHaveIEver, mostLikely
+
+    var id: String { rawValue }
+    var title: String { L("kind.\(rawValue).title") }
+    var subtitle: String { L("kind.\(rawValue).subtitle") }
+
+    var accent: Color {
+        switch self {
+        case .truthOrDare: return Neon.magenta
+        case .neverHaveIEver: return Neon.violet
+        case .mostLikely: return Neon.yellow
+        }
+    }
+
+    var emoji: String {
+        switch self {
+        case .truthOrDare: return "🍾"
+        case .neverHaveIEver: return "🙊"
+        case .mostLikely: return "👉"
+        }
     }
 }
 
@@ -86,8 +120,26 @@ enum Level: String, Codable, CaseIterable, Identifiable, Hashable {
 enum CardKind: String, Codable, Hashable {
     case truth = "t"
     case dare = "d"
+    case never = "n"
+    case likely = "m"
 
-    var title: String { self == .truth ? L("game.truth") : L("game.dare") }
+    var title: String {
+        switch self {
+        case .truth: return L("game.truth")
+        case .dare: return L("game.dare")
+        case .never: return L("kind.neverHaveIEver.title")
+        case .likely: return L("kind.mostLikely.title")
+        }
+    }
+
+    var color: Color {
+        switch self {
+        case .truth: return Neon.truth
+        case .dare: return Neon.dare
+        case .never: return Neon.violet
+        case .likely: return Neon.yellow
+        }
+    }
 }
 
 struct Card: Codable, Identifiable, Hashable {

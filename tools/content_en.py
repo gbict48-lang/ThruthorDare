@@ -542,6 +542,158 @@ for _lvl, _kinds in EXTRA.items():
     for _k, _items in _kinds.items():
         C[_lvl][_k] = C[_lvl][_k] + _items
 
+# ---- Never Have I Ever ("n") and Who's Most Likely To ("m") ----
+PARTY = {
+"chill": {
+"n": [
+"Never have I ever fallen asleep in class or at work.",
+"Never have I ever pretended to be on the phone to avoid someone.",
+"Never have I ever eaten food that fell on the floor.",
+"Never have I ever sung in the shower like it was a concert.",
+"Never have I ever forgotten someone's name right after they told me.",
+"Never have I ever laughed so hard I cried in public.",
+"Never have I ever stalked a celebrity's social media for hours.",
+"Never have I ever cut my own hair.",
+"Never have I ever waved back at someone who wasn't waving at me.",
+"Never have I ever binge-watched a whole series in one weekend.",
+"Never have I ever lied about my age.",
+"Never have I ever cried during a cartoon."
+],
+"m": [
+"Who's most likely to become famous?",
+"Who's most likely to get lost in their own city?",
+"Who's most likely to survive a zombie apocalypse?",
+"Who's most likely to forget their own birthday?",
+"Who's most likely to become a millionaire?",
+"Who's most likely to laugh at the worst possible moment?",
+"Who's most likely to adopt ten cats?",
+"Who's most likely to talk their way out of a speeding ticket?",
+"Who's most likely to fall asleep at a party?",
+"Who's most likely to become a reality TV star?",
+"Who's most likely to cry at a wedding?",
+"Who's most likely to win a game show?"
+]},
+"party": {
+"n": [
+"Never have I ever ghosted someone.",
+"Never have I ever snooped through someone's phone.",
+"Never have I ever sent a text to the wrong person.",
+"Never have I ever lied to get out of a party.",
+"Never have I ever been kicked out of a bar or club.",
+"Never have I ever stayed out until sunrise.",
+"Never have I ever pretended to like a gift.",
+"Never have I ever been caught lying by my parents.",
+"Never have I ever had a crush on a friend's sibling.",
+"Never have I ever talked badly about someone in this room.",
+"Never have I ever faked being sick to skip school or work.",
+"Never have I ever cheated in a game to win."
+],
+"m": [
+"Who's most likely to start drama at a party?",
+"Who's most likely to text their ex tonight?",
+"Who's most likely to get a tattoo they regret?",
+"Who's most likely to dance on a table?",
+"Who's most likely to lose their phone on a night out?",
+"Who's most likely to get kicked out of a club?",
+"Who's most likely to show up late to their own wedding?",
+"Who's most likely to start a fight over a game?",
+"Who's most likely to spill a secret by accident?",
+"Who's most likely to wake up somewhere unexpected?",
+"Who's most likely to become an influencer?",
+"Who's most likely to talk to strangers all night?"
+]},
+"flirty": {
+"n": [
+"Never have I ever had a crush on someone in this room.",
+"Never have I ever kissed someone on a first date.",
+"Never have I ever been on a blind date.",
+"Never have I ever flirted to get something for free.",
+"Never have I ever slid into someone's DMs.",
+"Never have I ever written a love letter.",
+"Never have I ever fallen for a friend.",
+"Never have I ever kissed someone I just met.",
+"Never have I ever used a dating app.",
+"Never have I ever been in love with two people at once.",
+"Never have I ever stalked a crush's profile for hours.",
+"Never have I ever dreamed about someone in this room."
+],
+"m": [
+"Who's most likely to fall in love on vacation?",
+"Who's most likely to flirt with the waiter?",
+"Who's most likely to have a secret crush in this room?",
+"Who's most likely to get married first?",
+"Who's most likely to send a love letter?",
+"Who's most likely to date two people at the same time?",
+"Who's most likely to kiss someone tonight?",
+"Who's most likely to fall for a celebrity?",
+"Who's most likely to write a breakup text?",
+"Who's most likely to be the best kisser here?",
+"Who's most likely to fall for their best friend?",
+"Who's most likely to have the most exes?"
+]},
+"spicy": {
+"n": [
+"Never have I ever sent a spicy photo.",
+"Never have I ever had a one-night stand.",
+"Never have I ever kissed someone of the same gender.",
+"Never have I ever been caught making out.",
+"Never have I ever hooked up with an ex.",
+"Never have I ever skinny-dipped.",
+"Never have I ever had a friends-with-benefits.",
+"Never have I ever flirted with someone while in a relationship.",
+"Never have I ever had a crush on a teacher or boss.",
+"Never have I ever made out in a car.",
+"Never have I ever played strip poker.",
+"Never have I ever woken up next to someone whose name I forgot."
+],
+"m": [
+"Who's most likely to have a secret hookup?",
+"Who's most likely to send a spicy text tonight?",
+"Who's most likely to go skinny-dipping?",
+"Who's most likely to have the wildest past?",
+"Who's most likely to hook up at a wedding?",
+"Who's most likely to own lingerie for special occasions?",
+"Who's most likely to make the first move?",
+"Who's most likely to have a crush on someone's partner?",
+"Who's most likely to kiss a stranger at a party?",
+"Who's most likely to have a friends-with-benefits right now?",
+"Who's most likely to be the loudest in bed?",
+"Who's most likely to try role-play?"
+]},
+"extreme": {
+"n": [
+"Never have I ever hooked up in a public place.",
+"Never have I ever had a threesome.",
+"Never have I ever been tied up.",
+"Never have I ever hooked up with someone in this room.",
+"Never have I ever been caught in the act.",
+"Never have I ever joined the mile-high club.",
+"Never have I ever filmed an intimate moment.",
+"Never have I ever used toys with a partner.",
+"Never have I ever had sex on a first date.",
+"Never have I ever hooked up with two people in one week.",
+"Never have I ever had an open relationship.",
+"Never have I ever done something in bed I'd never tell my friends."
+],
+"m": [
+"Who's most likely to have the highest body count?",
+"Who's most likely to join the mile-high club?",
+"Who's most likely to have a secret kink?",
+"Who's most likely to hook up with someone in this room?",
+"Who's most likely to have a threesome?",
+"Who's most likely to get caught in the act?",
+"Who's most likely to own the most toys?",
+"Who's most likely to start a strip game tonight?",
+"Who's most likely to have the wildest fantasy?",
+"Who's most likely to hook up in a public place?",
+"Who's most likely to send a nude by accident?",
+"Who's most likely to be the dirtiest talker?"
+]},
+}
+for _lvl, _kinds in PARTY.items():
+    for _k, _items in _kinds.items():
+        C[_lvl][_k] = _items
+
 PENALTIES = [
 "Do 20 squats while everyone counts.",
 "Let the group post a story from your phone.",

@@ -74,11 +74,17 @@ final class Store {
             let result = try await product.purchase()
             switch result {
             case .success(let verification):
-                guard case .verified(let transaction) = verification else { return false }
+                guard case .verified(let transaction) = verification else {
+                    errorMessage = L("paywall.unverified")
+                    return false
+                }
                 await transaction.finish()
                 await refreshEntitlements()
                 return isPremium
-            case .userCancelled, .pending:
+            case .pending:
+                errorMessage = L("paywall.pending")
+                return false
+            case .userCancelled:
                 return false
             @unknown default:
                 return false

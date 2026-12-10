@@ -180,3 +180,37 @@
 "custom.add" = "Add card";
 "custom.hint" = "Tip: write {partner} and the app fills in another player's name.";
 "custom.yours" = "Your cards (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "What are we playing?";
+"kind.truthOrDare.title" = "Truth or Dare";
+"kind.truthOrDare.subtitle" = "The classic. Secrets, dares and zero mercy.";
+"kind.neverHaveIEver.title" = "Never Have I Ever";
+"kind.neverHaveIEver.subtitle" = "5 fingers. Who's done the most?";
+"kind.mostLikely.title" = "Who's Most Likely To";
+"kind.mostLikely.subtitle" = "3, 2, 1… everyone points!";
+"game.turnOf" = "It's the turn of";
+"game.double" = "Double or nothing";
+"game.doubleOn" = "x2 — double or nothing!";
+"game.pass" = "Pass it (-%ld)";
+"verdict.title" = "THE GROUP DECIDES";
+"verdict.fail" = "Fail";
+"verdict.pass" = "Done";
+"verdict.hype" = "Hype";
+"never.whoHas" = "TAP EVERYONE WHO HAS";
+"likely.whoWon" = "WHO GOT THE MOST FINGERS?";
+"likely.countdown" = "Count down 3-2-1";
+"likely.point" = "Point!";
+"likely.penaltyFor" = "Penalty for %@:";
+"party.next" = "Next card";
+"award.daredevil" = "Daredevil";
+"award.hype" = "Hype king";
+"award.honest" = "Most honest";
+"award.chicken" = "Biggest chicken";
+"results.share" = "Share results";
+"players.duplicate" = "That name is already on the list.";
+"players.letsPlay" = "Let's play!";
+"paywall.f.modes" = "Never Have I Ever & Most Likely To — all levels";
+"paywall.notNow" = "Not now";
+"paywall.pending" = "Your purchase is waiting for approval.";
+"paywall.unverified" = "The purchase couldn't be verified. Please try again.";

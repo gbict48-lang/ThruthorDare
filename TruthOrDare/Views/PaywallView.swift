@@ -1,68 +1,62 @@
 import SwiftUI
 import StoreKit
 
-/// Conversion levers used (all transparent, App Review 3.1.2 compliant):
+/// Conversion levers (all transparent, App Review 3.1.2 compliant):
 ///  • Curiosity gap: a real Spicy question, blurred.
-///  • Anchoring: yearly shown as a tiny weekly price + "save X%" vs weekly.
-///  • Default effect: best plan pre-selected.
+///  • Anchoring: yearly as a tiny weekly price + "save X%".
+///  • Default effect: best available plan pre-selected.
 ///  • Risk removal: 3-day trial with a clear timeline + reminder before billing.
 ///  • Decoy: lifetime one-time purchase makes yearly look cheap.
-///  • Delayed close button: user reads the offer first.
 struct PaywallView: View {
     let source: PaywallSource
     @Environment(Store.self) private var store
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
-    @State private var selectedID = AppConfig.yearlyID
-    @State private var showClose = false
+    @State private var selectedID: String?
     @State private var teaser = ""
-    @State private var glow = false
+    @State private var showClose = false
+    @State private var pulse = false
 
     var body: some View {
-        ZStack(alignment: .topLeading) {
-            Theme.background.ignoresSafeArea()
-            Circle()
-                .fill(RadialGradient(colors: [Color(hex: 0xFF3CAC).opacity(0.5), .clear], center: .center, startRadius: 5, endRadius: 280))
-                .frame(width: 560, height: 560)
-                .offset(x: -80, y: -220)
-                .blur(radius: 20)
-                .allowsHitTesting(false)
+        VStack(spacing: 0) {
+            // Top bar: close always inside the safe area.
+            HStack {
+                Spacer()
+                Button { dismiss() } label: { IconCircle(systemName: "xmark", tint: Neon.muted) }
+                    .opacity(showClose ? 1 : 0.25)
+                    .accessibilityLabel(L("paywall.notNow"))
+            }
+            .padding(.horizontal, Neon.padding)
+            .padding(.top, 6)
 
             ScrollView {
-                VStack(spacing: 20) {
+                VStack(spacing: 18) {
                     hero
                     teaserCard
                     features
                     plans
                     if selectedProduct.flatMap({ store.trialDays(of: $0) }) != nil { timeline }
-                    cta
-                    footer
                 }
-                .padding(.horizontal, 22)
-                .padding(.top, 56)
-                .padding(.bottom, 30)
+                .padding(.horizontal, Neon.padding)
+                .padding(.bottom, 12)
             }
             .scrollIndicators(.hidden)
 
-            Button { dismiss() } label: {
-                Image(systemName: "xmark")
-                    .font(.subheadline.weight(.bold))
-                    .foregroundStyle(.white.opacity(0.55))
-                    .frame(width: 36, height: 36)
-                    .background(.white.opacity(0.08), in: Circle())
-            }
-            .padding(.leading, 18)
-            .padding(.top, 8)
-            .opacity(showClose ? 1 : 0)
-            .disabled(!showClose)
+            cta
+                .padding(.horizontal, Neon.padding)
+                .padding(.top, 8)
         }
+        .neonBackground(Neon.magenta, Neon.yellow)
         .onAppear {
             teaser = ContentStore.shared.teaser(for: .spicy)
-            glow = true
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
-                withAnimation(.easeIn(duration: 0.4)) { showClose = true }
+            pulse = true
+            pickDefault()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+                withAnimation(.easeIn(duration: 0.3)) { showClose = true }
             }
+            if store.products.isEmpty { Task { await store.load() } }
         }
+        .onChange(of: store.products.count) { _, _ in pickDefault() }
         .onChange(of: store.isPremium) { _, premium in
             if premium { Haptics.success(); dismiss() }
         }
@@ -76,22 +70,31 @@ struct PaywallView: View {
 
     private var selectedProduct: Product? { store.products.first { $0.id == selectedID } }
 
+    /// Pre-select the best plan that actually loaded: yearly → weekly → lifetime.
+    private func pickDefault() {
+        if selectedProduct != nil { return }
+        selectedID = (store.yearly ?? store.weekly ?? store.lifetime)?.id
+    }
+
     // MARK: Sections
 
     private var hero: some View {
-        VStack(spacing: 10) {
+        VStack(spacing: 8) {
             Text("👑")
-                .font(.system(size: 64))
-                .shadow(color: .yellow.opacity(glow ? 0.8 : 0.2), radius: glow ? 24 : 6)
-                .animation(.easeInOut(duration: 1.4).repeatForever(), value: glow)
+                .font(.system(size: 56))
+                .scaleEffect(pulse ? 1.06 : 0.96)
+                .animation(.easeInOut(duration: 1.3).repeatForever(), value: pulse)
             Text(headline)
-                .font(.system(size: 32, weight: .black, design: .rounded))
+                .font(AppFont.display(26))
+                .foregroundStyle(Neon.text)
                 .multilineTextAlignment(.center)
+                .minimumScaleFactor(0.7)
             Text(L("paywall.subtitle"))
-                .font(.callout)
-                .foregroundStyle(.white.opacity(0.75))
+                .font(AppFont.body(15))
+                .foregroundStyle(Neon.muted)
                 .multilineTextAlignment(.center)
         }
+        .frame(maxWidth: .infinity)
     }
 
     private var headline: String {
@@ -106,24 +109,21 @@ struct PaywallView: View {
     private var teaserCard: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text("🌶️ " + Level.spicy.title.uppercased())
-                    .font(.caption.weight(.black))
-                    .kerning(1.5)
-                Spacer()
-                Image(systemName: "lock.fill").foregroundStyle(Theme.gold)
+                Badge(text: "🌶️ " + Level.spicy.title, color: Neon.bg, textColor: Neon.text)
+                Spacer(minLength: 0)
+                Image(systemName: "lock.fill").foregroundStyle(Neon.ink)
             }
             Text(teaser.isEmpty ? "••••••••••••••••••••••" : teaser)
-                .font(.title3.weight(.bold))
-                .blur(radius: 7)
+                .font(AppFont.bold(18))
+                .foregroundStyle(Neon.ink)
+                .blur(radius: 6)
                 .lineLimit(3)
                 .accessibilityHidden(true)
         }
-        .foregroundStyle(.white)
         .padding(18)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Level.spicy.gradient))
-        .rotationEffect(.degrees(-2))
-        .shadow(color: Color(hex: 0xF43F5E).opacity(0.5), radius: 18, y: 8)
+        .background(Neon.magenta, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
+        .neonGlow(Neon.magenta, opacity: 0.4)
     }
 
     private var features: some View {
@@ -131,21 +131,21 @@ struct PaywallView: View {
         return VStack(alignment: .leading, spacing: 12) {
             feature("🌶️", L("paywall.f.levels"))
             feature("🃏", LF("paywall.f.cards", total))
+            feature("🙊", L("paywall.f.modes"))
             feature("✍️", L("paywall.f.custom"))
             feature("🚫", L("paywall.f.noLimits"))
-            feature("✨", L("paywall.f.updates"))
         }
-        .padding(18)
+        .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .glass()
+        .background(Neon.surface, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
     }
 
     private func feature(_ icon: String, _ text: String) -> some View {
         HStack(spacing: 12) {
-            Text(icon).font(.title3).frame(width: 28)
-            Text(text).font(.subheadline.weight(.semibold))
-            Spacer()
-            Image(systemName: "checkmark.circle.fill").foregroundStyle(Color(hex: 0x34D399))
+            Text(icon).font(.system(size: 20)).frame(width: 28)
+            Text(text).font(AppFont.bold(15)).foregroundStyle(Neon.text).fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+            Image(systemName: "checkmark.circle.fill").foregroundStyle(Neon.green)
         }
     }
 
@@ -154,18 +154,18 @@ struct PaywallView: View {
         if store.products.isEmpty {
             VStack(spacing: 10) {
                 if store.isLoading {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(Neon.text)
                 } else {
-                    Text(L("paywall.unavailable")).font(.footnote).foregroundStyle(.white.opacity(0.7))
+                    Text(L("paywall.unavailable")).font(AppFont.medium(14)).foregroundStyle(Neon.muted).multilineTextAlignment(.center)
                     Button(L("paywall.retry")) { Task { await store.load() } }
+                        .buttonStyle(NeonButtonStyle(kind: .secondary, height: 44, fontSize: 14))
                 }
             }
-            .frame(maxWidth: .infinity, minHeight: 120)
+            .frame(maxWidth: .infinity, minHeight: 100)
         } else {
-            VStack(spacing: 10) {
+            VStack(spacing: 12) {
                 if let y = store.yearly {
-                    planRow(y,
-                            title: L("paywall.plan.yearly"),
+                    planRow(y, title: L("paywall.plan.yearly"),
                             detail: store.weeklyEquivalent(of: y).map { LF("paywall.perWeekOnly", $0) },
                             badge: store.yearlySavingsPercent.map { LF("paywall.save", $0) } ?? L("paywall.bestValue"))
                 }
@@ -176,6 +176,7 @@ struct PaywallView: View {
                     planRow(l, title: L("paywall.plan.lifetime"), detail: L("paywall.lifetimeDetail"), badge: nil)
                 }
             }
+            .padding(.top, 6)
         }
     }
 
@@ -186,47 +187,33 @@ struct PaywallView: View {
             Haptics.tap()
             withAnimation(.spring(response: 0.3)) { selectedID = product.id }
         } label: {
-            HStack(spacing: 14) {
+            HStack(spacing: 12) {
                 Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                    .font(.title2)
-                    .foregroundStyle(selected ? AnyShapeStyle(Theme.fire) : AnyShapeStyle(Color.white.opacity(0.4)))
-                VStack(alignment: .leading, spacing: 3) {
-                    HStack(spacing: 6) {
-                        Text(title).font(.headline)
-                        if let t = trial {
-                            Text(LF("paywall.trialBadge", t))
-                                .font(.caption2.weight(.black))
-                                .padding(.horizontal, 7).padding(.vertical, 3)
-                                .background(Color(hex: 0x34D399), in: Capsule())
-                                .foregroundStyle(.black)
-                        }
+                    .font(.system(size: 22, weight: .bold))
+                    .foregroundStyle(selected ? Neon.yellow : Neon.border)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(title).font(AppFont.display(15)).foregroundStyle(Neon.text)
+                    if let t = trial {
+                        Badge(text: LF("paywall.trialBadge", t), color: Neon.green)
                     }
                     if let d = detail {
-                        Text(d).font(.caption).foregroundStyle(.white.opacity(0.7))
+                        Text(d).font(AppFont.medium(13)).foregroundStyle(Neon.muted)
                     }
                 }
-                Spacer()
+                Spacer(minLength: 4)
                 VStack(alignment: .trailing, spacing: 2) {
-                    Text(product.displayPrice).font(.headline.weight(.heavy))
-                    Text(store.periodText(of: product)).font(.caption2).foregroundStyle(.white.opacity(0.6))
+                    Text(product.displayPrice).font(AppFont.display(16)).foregroundStyle(Neon.text)
+                        .lineLimit(1).minimumScaleFactor(0.7)
+                    Text(store.periodText(of: product)).font(AppFont.medium(12)).foregroundStyle(Neon.muted)
                 }
             }
-            .foregroundStyle(.white)
             .padding(16)
-            .background(Theme.card, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-            .overlay(
-                RoundedRectangle(cornerRadius: 18, style: .continuous)
-                    .stroke(selected ? AnyShapeStyle(Theme.fire) : AnyShapeStyle(Theme.stroke), lineWidth: selected ? 2.5 : 1)
-            )
+            .background(Neon.surface, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
+                .stroke(selected ? Neon.yellow : Neon.border, lineWidth: selected ? 2.5 : 1.5))
+            .neonGlow(Neon.yellow, opacity: selected ? 0.3 : 0)
             .overlay(alignment: .topTrailing) {
-                if let b = badge {
-                    Text(b)
-                        .font(.caption2.weight(.black))
-                        .padding(.horizontal, 9).padding(.vertical, 4)
-                        .background(Theme.gold, in: Capsule())
-                        .foregroundStyle(.black)
-                        .offset(x: -12, y: -10)
-                }
+                if let b = badge { Badge(text: b).offset(x: -14, y: -10) }
             }
         }
         .buttonStyle(PressableStyle())
@@ -234,55 +221,71 @@ struct PaywallView: View {
 
     private var timeline: some View {
         VStack(alignment: .leading, spacing: 14) {
-            timelineRow("lock.open.fill", L("paywall.tl.today"), L("paywall.tl.todayDetail"), color: Color(hex: 0x34D399))
-            timelineRow("bell.fill", L("paywall.tl.reminder"), L("paywall.tl.reminderDetail"), color: Color(hex: 0xFBBF24))
-            timelineRow("star.fill", L("paywall.tl.end"), L("paywall.tl.endDetail"), color: Color(hex: 0xFF3CAC))
+            timelineRow("lock.open.fill", L("paywall.tl.today"), L("paywall.tl.todayDetail"), color: Neon.green)
+            timelineRow("bell.fill", L("paywall.tl.reminder"), L("paywall.tl.reminderDetail"), color: Neon.yellow)
+            timelineRow("star.fill", L("paywall.tl.end"), L("paywall.tl.endDetail"), color: Neon.magenta)
         }
-        .padding(18)
+        .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .glass()
+        .background(Neon.surface, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
     }
 
     private func timelineRow(_ icon: String, _ title: String, _ detail: String, color: Color) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: icon)
-                .font(.subheadline)
-                .foregroundStyle(.black)
+                .font(.system(size: 13, weight: .bold))
+                .foregroundStyle(Neon.ink)
                 .frame(width: 30, height: 30)
                 .background(color, in: Circle())
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.subheadline.weight(.bold))
-                Text(detail).font(.caption).foregroundStyle(.white.opacity(0.7))
+                Text(title).font(AppFont.bold(15)).foregroundStyle(Neon.text)
+                Text(detail).font(AppFont.body(13)).foregroundStyle(Neon.muted).fixedSize(horizontal: false, vertical: true)
             }
         }
     }
 
     private var cta: some View {
-        VStack(spacing: 10) {
+        VStack(spacing: 8) {
             Button {
-                guard let product = selectedProduct else { return }
+                guard let product = selectedProduct else {
+                    Task { await store.load() }
+                    return
+                }
                 Haptics.heavy()
                 Task { await store.purchase(product) }
             } label: {
-                HStack {
-                    if store.purchaseInFlight { ProgressView().tint(.white) }
+                HStack(spacing: 10) {
+                    if store.purchaseInFlight { ProgressView().tint(Neon.ink) }
                     Text(ctaTitle)
                 }
             }
-            .buttonStyle(BigButtonStyle(gradient: Theme.fire))
-            .disabled(selectedProduct == nil || store.purchaseInFlight)
-            .scaleEffect(glow ? 1.0 : 0.97)
-            .animation(.easeInOut(duration: 1.1).repeatForever(), value: glow)
+            .buttonStyle(NeonButtonStyle(kind: .primary(Neon.yellow), height: 64, fontSize: 18))
+            .disabled(store.purchaseInFlight)
+            .scaleEffect(pulse ? 1 : 0.98)
+            .animation(.easeInOut(duration: 1.1).repeatForever(), value: pulse)
 
             Text(ctaSubtitle)
-                .font(.caption)
-                .foregroundStyle(.white.opacity(0.7))
+                .font(AppFont.medium(12))
+                .foregroundStyle(Neon.muted)
                 .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+
+            HStack(spacing: 16) {
+                Button(L("paywall.notNow")) { dismiss() }
+                Button(L("paywall.restore")) { Task { await store.restore() } }
+                Button(L("paywall.terms.link")) { openURL(AppConfig.termsURL) }
+                Button(L("paywall.privacy")) { openURL(AppConfig.privacyURL) }
+            }
+            .font(AppFont.bold(12))
+            .foregroundStyle(Neon.muted)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+            .padding(.bottom, 4)
         }
     }
 
     private var ctaTitle: String {
-        guard let p = selectedProduct else { return L("paywall.continue") }
+        guard let p = selectedProduct else { return store.isLoading ? "…" : L("paywall.retry") }
         if let days = store.trialDays(of: p) { return LF("paywall.cta.trial", days) }
         return p.subscription == nil ? L("paywall.cta.lifetime") : L("paywall.continue")
     }
@@ -294,15 +297,5 @@ struct PaywallView: View {
         let price = "\(p.displayPrice) \(store.periodText(of: p))"
         if let days = store.trialDays(of: p) { return LF("paywall.terms.trial", days, price) }
         return LF("paywall.terms", price)
-    }
-
-    private var footer: some View {
-        HStack(spacing: 18) {
-            Button(L("paywall.restore")) { Task { await store.restore() } }
-            Button(L("paywall.terms.link")) { openURL(AppConfig.termsURL) }
-            Button(L("paywall.privacy")) { openURL(AppConfig.privacyURL) }
-        }
-        .font(.caption.weight(.semibold))
-        .foregroundStyle(.white.opacity(0.55))
     }
 }

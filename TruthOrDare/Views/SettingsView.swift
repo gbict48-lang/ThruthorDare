@@ -18,7 +18,7 @@ struct SettingsView: View {
                 Section {
                     if store.isPremium {
                         Label(L("settings.premiumActive"), systemImage: "crown.fill")
-                            .foregroundStyle(Theme.gold)
+                            .foregroundStyle(Neon.yellow)
                         if let end = store.trialEndDate {
                             Text(LF("settings.trialEnds", end.formatted(date: .abbreviated, time: .omitted)))
                                 .font(.footnote)
@@ -32,7 +32,7 @@ struct SettingsView: View {
                         } label: {
                             Label(store.isEligibleForTrial ? L("home.banner.trial") : L("home.banner.unlock"),
                                   systemImage: "crown.fill")
-                                .foregroundStyle(Theme.gold)
+                                .foregroundStyle(Neon.yellow)
                         }
                     }
                     Button(L("paywall.restore")) { Task { await store.restore() } }
@@ -52,7 +52,7 @@ struct SettingsView: View {
                         HStack {
                             Label(L("settings.customCards"), systemImage: "square.and.pencil")
                             Spacer()
-                            if !store.isPremium { Image(systemName: "lock.fill").foregroundStyle(Theme.gold) }
+                            if !store.isPremium { Image(systemName: "lock.fill").foregroundStyle(Neon.yellow) }
                         }
                     }
                 }
@@ -97,7 +97,7 @@ struct SettingsView: View {
                 }
             }
             .scrollContentBackground(.hidden)
-            .background(Theme.background.ignoresSafeArea())
+            .background(Neon.bg.ignoresSafeArea())
             .navigationTitle(L("settings.title"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -154,7 +154,7 @@ struct CustomCardsView: View {
             }
         }
         .scrollContentBackground(.hidden)
-        .background(Theme.background.ignoresSafeArea())
+        .background(Neon.bg.ignoresSafeArea())
         .navigationTitle(L("settings.customCards"))
     }
 }

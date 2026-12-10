@@ -11,7 +11,7 @@ struct TruthOrDareApp: App {
                 .environment(app)
                 .environment(store)
                 .preferredColorScheme(.dark)
-                .tint(Color(hex: 0xFF3CAC))
+                .tint(Neon.magenta)
         }
     }
 }
@@ -22,17 +22,14 @@ struct RootView: View {
 
     var body: some View {
         @Bindable var app = app
-        ZStack {
-            Theme.background.ignoresSafeArea()
+        Group {
             if app.hasOnboarded {
-                HomeView()
-                    .transition(.opacity)
+                HomeView().transition(.opacity)
             } else {
-                OnboardingView()
-                    .transition(.opacity)
+                OnboardingView().transition(.opacity)
             }
         }
-        .animation(.easeInOut(duration: 0.4), value: app.hasOnboarded)
+        .animation(.easeInOut(duration: 0.35), value: app.hasOnboarded)
         .fullScreenCover(item: $app.paywallSource) { source in
             PaywallView(source: source)
         }
