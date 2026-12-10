@@ -33,19 +33,29 @@ struct PaywallView: View {
             .padding(.horizontal, Neon.padding)
             .padding(.top, 6)
 
-            ScrollView {
-                VStack(spacing: 18) {
-                    hero
-                    teaserCard
-                    lockedCounts
-                    features
-                    plans
-                    if selectedProduct.flatMap({ store.trialDays(of: $0) }) != nil { timeline }
+            ScrollViewReader { proxy in
+                ScrollView {
+                    VStack(spacing: 18) {
+                        hero
+                        teaserCard
+                        lockedCounts
+                        features
+                        plans.id("plans")
+                        if selectedProduct.flatMap({ store.trialDays(of: $0) }) != nil { timeline }
+                    }
+                    .padding(.horizontal, Neon.padding)
+                    .padding(.bottom, 12)
                 }
-                .padding(.horizontal, Neon.padding)
-                .padding(.bottom, 12)
+                .scrollIndicators(.hidden)
+#if DEBUG
+                .task {
+                    // Review screenshots: show the plans themselves.
+                    guard ScreenshotMode.plan != nil else { return }
+                    try? await Task.sleep(for: .seconds(5))
+                    proxy.scrollTo("plans", anchor: .center)
+                }
+#endif
             }
-            .scrollIndicators(.hidden)
 
             cta
                 .padding(.horizontal, Neon.padding)
