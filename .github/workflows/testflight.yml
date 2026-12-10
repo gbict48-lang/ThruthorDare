@@ -3,6 +3,7 @@ name: Build & TestFlight
 on:
   push:
     branches: [main]
+    paths-ignore: ["site/**", "docs/**", "appstore/**", "*.md"]
   pull_request:
   workflow_dispatch:
     inputs:

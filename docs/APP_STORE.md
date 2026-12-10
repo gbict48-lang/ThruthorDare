@@ -53,7 +53,7 @@ Kies daarna **18+**. Als App Store Connect een lagere leeftijd voorstelt, zet da
 
 - **Privacy Policy URL:**
   ```
-  https://github.com/gbict48-lang/ThruthorDare/blob/main/PRIVACY.md
+  https://gbict48-lang.github.io/ThruthorDare/privacy.html
   ```
 - Klik **Get Started** → "Do you or your third-party partners collect data from this app?" → **No, we do not collect data from this app**.
   Alles (spelers, scores, instellingen) blijft op het toestel. Aankopen lopen via Apple zelf en tellen hier niet mee.
@@ -131,8 +131,9 @@ PREMIUM
 Chill and Party are free forever, plus 3 Flirty cards every day. Premium unlocks Flirty, Spicy, Extreme, every game mode and custom cards. Weekly or yearly with a 3-day free trial, or a one-time lifetime purchase.
 
 Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel anytime in your Apple ID settings.
-Terms: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy: https://github.com/gbict48-lang/ThruthorDare/blob/main/PRIVACY.md
+Terms of Use: https://gbict48-lang.github.io/ThruthorDare/terms.html
+Apple EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://gbict48-lang.github.io/ThruthorDare/privacy.html
 
 Spicy and Extreme contain adult content and are only for players 18+. Play responsibly and only do what everyone is comfortable with.
 ```
@@ -173,8 +174,9 @@ PREMIUM
 Chill en Party zijn altijd gratis, plus elke dag 3 Flirty-kaarten. Premium ontgrendelt Flirty, Spicy, Extreme, alle spelvormen en eigen kaarten. Per week of per jaar met 3 dagen gratis proberen, of één keer betalen voor altijd.
 
 Abonnementen worden automatisch verlengd, tenzij je ten minste 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in je Apple ID-instellingen.
-Voorwaarden: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy: https://github.com/gbict48-lang/ThruthorDare/blob/main/PRIVACY.md
+Voorwaarden: https://gbict48-lang.github.io/ThruthorDare/terms.html
+Apple EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://gbict48-lang.github.io/ThruthorDare/privacy.html
 
 Spicy en Extreme bevatten inhoud voor volwassenen en zijn alleen voor spelers van 18+. Speel verantwoord en doe alleen wat iedereen oké vindt.
 ```
@@ -194,8 +196,8 @@ ik heb nog nooit,wie zou het eerst,feestspel,spelletjes,koppels,pikant,vragen,vr
 ### Overige velden
 | Veld | Invullen |
 |---|---|
-| Support URL | `https://github.com/gbict48-lang/ThruthorDare/issues` |
-| Marketing URL | leeg laten |
+| Support URL | `https://gbict48-lang.github.io/ThruthorDare/support.html` |
+| Marketing URL | `https://gbict48-lang.github.io/ThruthorDare/` |
 | Version | `1.0` |
 | Copyright | `2026 ` + je naam of bedrijfsnaam |
 | Routing App Coverage File | leeg laten |

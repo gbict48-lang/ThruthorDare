@@ -26,8 +26,8 @@ enum AppConfig {
     static let softPaywallAfterCards = 12
 
     // Required for subscriptions (App Review 3.1.2).
-    static let termsURL = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
-    static let privacyURL = URL(string: "https://github.com/gbict48-lang/ThruthorDare/blob/main/PRIVACY.md")!
+    static let termsURL = URL(string: "https://gbict48-lang.github.io/ThruthorDare/terms.html")!
+    static let privacyURL = URL(string: "https://gbict48-lang.github.io/ThruthorDare/privacy.html")!
 }
 
 extension Color {
