@@ -31,6 +31,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.gbict48.truthordare
+        TARGETED_DEVICE_FAMILY: "1" # iPhone only (XcodeGen's target preset would add iPad)
         PRODUCT_NAME: TruthOrDare
         INFOPLIST_FILE: TruthOrDare/Info.plist
         GENERATE_INFOPLIST_FILE: NO
