@@ -8505,6 +8505,726 @@
    "l": "spicy",
    "k": "d",
    "x": "Akşamı birbirinize en mahrem arzularınızı fısıldayarak geçirin."
+  },
+  {
+   "id": "ch-n-01",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç derste ya da işte uyuyakalmadım."
+  },
+  {
+   "id": "ch-n-02",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç birinden kaçmak için telefonda konuşuyormuş gibi yapmadım."
+  },
+  {
+   "id": "ch-n-03",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç yere düşen bir yemeği yemedim."
+  },
+  {
+   "id": "ch-n-04",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç duşta konser veriyormuş gibi şarkı söylemedim."
+  },
+  {
+   "id": "ch-n-05",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç birinin adını, bana söyledikten hemen sonra unutmadım."
+  },
+  {
+   "id": "ch-n-06",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç toplum içinde gözümden yaş gelene kadar gülmedim."
+  },
+  {
+   "id": "ch-n-07",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç bir ünlünün sosyal medyasını saatlerce stalklamadım."
+  },
+  {
+   "id": "ch-n-08",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç kendi saçımı kesmedim."
+  },
+  {
+   "id": "ch-n-09",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç bana el sallamayan birine el sallamadım."
+  },
+  {
+   "id": "ch-n-10",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç bir diziyi tek hafta sonunda bitirmedim."
+  },
+  {
+   "id": "ch-n-11",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç yaşım hakkında yalan söylemedim."
+  },
+  {
+   "id": "ch-n-12",
+   "l": "chill",
+   "k": "n",
+   "x": "Ben daha önce hiç çizgi film izlerken ağlamadım."
+  },
+  {
+   "id": "ch-m-01",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle ünlü olur?"
+  },
+  {
+   "id": "ch-m-02",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle kendi şehrinde kaybolur?"
+  },
+  {
+   "id": "ch-m-03",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir zombi kıyametinden sağ çıkar?"
+  },
+  {
+   "id": "ch-m-04",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle kendi doğum gününü unutur?"
+  },
+  {
+   "id": "ch-m-05",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle milyoner olur?"
+  },
+  {
+   "id": "ch-m-06",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle en olmadık anda kahkaha atar?"
+  },
+  {
+   "id": "ch-m-07",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle on kedi sahiplenir?"
+  },
+  {
+   "id": "ch-m-08",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle polisi ikna edip hız cezasından yırtar?"
+  },
+  {
+   "id": "ch-m-09",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir partide uyuyakalır?"
+  },
+  {
+   "id": "ch-m-10",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle realite şov yıldızı olur?"
+  },
+  {
+   "id": "ch-m-11",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir düğünde ağlar?"
+  },
+  {
+   "id": "ch-m-12",
+   "l": "chill",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir yarışma programını kazanır?"
+  },
+  {
+   "id": "pa-n-01",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç birine haber vermeden ortadan kaybolup onu ghostlamadım."
+  },
+  {
+   "id": "pa-n-02",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç birinin telefonunu gizlice karıştırmadım."
+  },
+  {
+   "id": "pa-n-03",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç yanlış kişiye mesaj atmadım."
+  },
+  {
+   "id": "pa-n-04",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç bir partiden kaçmak için yalan söylemedim."
+  },
+  {
+   "id": "pa-n-05",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç bir bardan ya da kulüpten atılmadım."
+  },
+  {
+   "id": "pa-n-06",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç güneş doğana kadar dışarıda kalmadım."
+  },
+  {
+   "id": "pa-n-07",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç bir hediyeyi beğenmiş gibi yapmadım."
+  },
+  {
+   "id": "pa-n-08",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç yalan söylerken aileme yakalanmadım."
+  },
+  {
+   "id": "pa-n-09",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç bir arkadaşımın kardeşinden hoşlanmadım."
+  },
+  {
+   "id": "pa-n-10",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç bu odadaki biri hakkında kötü konuşmadım."
+  },
+  {
+   "id": "pa-n-11",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç okulu ya da işi asmak için hasta taklidi yapmadım."
+  },
+  {
+   "id": "pa-n-12",
+   "l": "party",
+   "k": "n",
+   "x": "Ben daha önce hiç kazanmak için oyunda hile yapmadım."
+  },
+  {
+   "id": "pa-m-01",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir partide olay çıkarır?"
+  },
+  {
+   "id": "pa-m-02",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu gece eski sevgilisine mesaj atar?"
+  },
+  {
+   "id": "pa-m-03",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle pişman olacağı bir dövme yaptırır?"
+  },
+  {
+   "id": "pa-m-04",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle masada dans eder?"
+  },
+  {
+   "id": "pa-m-05",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle gece dışarıda telefonunu kaybeder?"
+  },
+  {
+   "id": "pa-m-06",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir kulüpten atılır?"
+  },
+  {
+   "id": "pa-m-07",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle kendi düğününe geç kalır?"
+  },
+  {
+   "id": "pa-m-08",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir oyun yüzünden kavga çıkarır?"
+  },
+  {
+   "id": "pa-m-09",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle yanlışlıkla bir sırrı ağzından kaçırır?"
+  },
+  {
+   "id": "pa-m-10",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle hiç beklenmedik bir yerde uyanır?"
+  },
+  {
+   "id": "pa-m-11",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle influencer olur?"
+  },
+  {
+   "id": "pa-m-12",
+   "l": "party",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bütün gece yabancılarla sohbet eder?"
+  },
+  {
+   "id": "fl-n-01",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç bu odadaki birinden hoşlanmadım."
+  },
+  {
+   "id": "fl-n-02",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç ilk buluşmada birini öpmedim."
+  },
+  {
+   "id": "fl-n-03",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç yüzünü bile görmediğim biriyle randevuya çıkmadım."
+  },
+  {
+   "id": "fl-n-04",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç bedavaya bir şey almak için flört etmedim."
+  },
+  {
+   "id": "fl-n-05",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç birine DM'den yürümedim."
+  },
+  {
+   "id": "fl-n-06",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç aşk mektubu yazmadım."
+  },
+  {
+   "id": "fl-n-07",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç bir arkadaşıma aşık olmadım."
+  },
+  {
+   "id": "fl-n-08",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç yeni tanıştığım birini öpmedim."
+  },
+  {
+   "id": "fl-n-09",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç bir flört uygulaması kullanmadım."
+  },
+  {
+   "id": "fl-n-10",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç aynı anda iki kişiye aşık olmadım."
+  },
+  {
+   "id": "fl-n-11",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç hoşlandığım birinin profilini saatlerce stalklamadım."
+  },
+  {
+   "id": "fl-n-12",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ben daha önce hiç bu odadaki birini rüyamda görmedim."
+  },
+  {
+   "id": "fl-m-01",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle tatilde aşık olur?"
+  },
+  {
+   "id": "fl-m-02",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle garsonla flört eder?"
+  },
+  {
+   "id": "fl-m-03",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu odada gizlice birinden hoşlanıyordur?"
+  },
+  {
+   "id": "fl-m-04",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle ilk evlenir?"
+  },
+  {
+   "id": "fl-m-05",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle aşk mektubu gönderir?"
+  },
+  {
+   "id": "fl-m-06",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle aynı anda iki kişiyle çıkar?"
+  },
+  {
+   "id": "fl-m-07",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu gece birini öper?"
+  },
+  {
+   "id": "fl-m-08",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir ünlüye aşık olur?"
+  },
+  {
+   "id": "fl-m-09",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle sevgilisinden mesajla ayrılır?"
+  },
+  {
+   "id": "fl-m-10",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle buradaki en iyi öpüşen kişidir?"
+  },
+  {
+   "id": "fl-m-11",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle en yakın arkadaşına aşık olur?"
+  },
+  {
+   "id": "fl-m-12",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kim büyük ihtimalle en çok eski sevgiliye sahiptir?"
+  },
+  {
+   "id": "sp-n-01",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç ateşli bir fotoğraf göndermedim."
+  },
+  {
+   "id": "sp-n-02",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç tek gecelik ilişki yaşamadım."
+  },
+  {
+   "id": "sp-n-03",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç kendi cinsiyetimden birini öpmedim."
+  },
+  {
+   "id": "sp-n-04",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç yiyişirken yakalanmadım."
+  },
+  {
+   "id": "sp-n-05",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç eski sevgilimle tekrar yatmadım."
+  },
+  {
+   "id": "sp-n-06",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç çıplak denize girmedim."
+  },
+  {
+   "id": "sp-n-07",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç seks arkadaşlığı yaşamadım."
+  },
+  {
+   "id": "sp-n-08",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç ilişkim varken başka biriyle flört etmedim."
+  },
+  {
+   "id": "sp-n-09",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç bir öğretmenimden ya da patronumdan hoşlanmadım."
+  },
+  {
+   "id": "sp-n-10",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç arabada yiyişmedim."
+  },
+  {
+   "id": "sp-n-11",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç soyunmalı poker oynamadım."
+  },
+  {
+   "id": "sp-n-12",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ben daha önce hiç adını unuttuğum birinin yanında uyanmadım."
+  },
+  {
+   "id": "sp-m-01",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle gizlice biriyle takılıyordur?"
+  },
+  {
+   "id": "sp-m-02",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu gece ateşli bir mesaj atar?"
+  },
+  {
+   "id": "sp-m-03",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle çıplak denize girer?"
+  },
+  {
+   "id": "sp-m-04",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle en çılgın geçmişe sahiptir?"
+  },
+  {
+   "id": "sp-m-05",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir düğünde biriyle birlikte olur?"
+  },
+  {
+   "id": "sp-m-06",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kimin büyük ihtimalle özel günler için seksi iç çamaşırları vardır?"
+  },
+  {
+   "id": "sp-m-07",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle ilk adımı atar?"
+  },
+  {
+   "id": "sp-m-08",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle birinin sevgilisinden hoşlanıyordur?"
+  },
+  {
+   "id": "sp-m-09",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bir partide bir yabancıyı öper?"
+  },
+  {
+   "id": "sp-m-10",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kimin büyük ihtimalle şu an bir seks arkadaşı vardır?"
+  },
+  {
+   "id": "sp-m-11",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle yatakta en gürültülü olandır?"
+  },
+  {
+   "id": "sp-m-12",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kim büyük ihtimalle rol yapma oyunlarını dener?"
+  },
+  {
+   "id": "ex-n-01",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç halka açık bir yerde sevişmedim."
+  },
+  {
+   "id": "ex-n-02",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç üçlü yapmadım."
+  },
+  {
+   "id": "ex-n-03",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç yatakta bağlanmadım."
+  },
+  {
+   "id": "ex-n-04",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç bu odadaki biriyle birlikte olmadım."
+  },
+  {
+   "id": "ex-n-05",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç seks yaparken yakalanmadım."
+  },
+  {
+   "id": "ex-n-06",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç uçakta sevişmedim."
+  },
+  {
+   "id": "ex-n-07",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç mahrem bir anımı kameraya çekmedim."
+  },
+  {
+   "id": "ex-n-08",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç partnerimle seks oyuncağı kullanmadım."
+  },
+  {
+   "id": "ex-n-09",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç ilk buluşmada seks yapmadım."
+  },
+  {
+   "id": "ex-n-10",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç bir hafta içinde iki farklı kişiyle yatmadım."
+  },
+  {
+   "id": "ex-n-11",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç açık ilişki yaşamadım."
+  },
+  {
+   "id": "ex-n-12",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ben daha önce hiç yatakta, arkadaşlarıma asla anlatmayacağım bir şey yapmadım."
+  },
+  {
+   "id": "ex-m-01",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle en çok kişiyle yatmıştır?"
+  },
+  {
+   "id": "ex-m-02",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle uçakta sevişir?"
+  },
+  {
+   "id": "ex-m-03",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kimin büyük ihtimalle gizli bir fetişi vardır?"
+  },
+  {
+   "id": "ex-m-04",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu odadaki biriyle birlikte olur?"
+  },
+  {
+   "id": "ex-m-05",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle üçlü yapar?"
+  },
+  {
+   "id": "ex-m-06",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle seks yaparken yakalanır?"
+  },
+  {
+   "id": "ex-m-07",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kimin büyük ihtimalle en çok seks oyuncağı vardır?"
+  },
+  {
+   "id": "ex-m-08",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle bu gece soyunmalı bir oyun başlatır?"
+  },
+  {
+   "id": "ex-m-09",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kimin büyük ihtimalle en çılgın fantezisi vardır?"
+  },
+  {
+   "id": "ex-m-10",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle halka açık bir yerde sevişir?"
+  },
+  {
+   "id": "ex-m-11",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle yanlışlıkla çıplak fotoğraf gönderir?"
+  },
+  {
+   "id": "ex-m-12",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kim büyük ihtimalle yatakta en açık saçık konuşandır?"
   }
  ],
  "penalties": [

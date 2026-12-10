@@ -180,3 +180,37 @@
 "custom.add" = "إضافة بطاقة";
 "custom.hint" = "نصيحة: اكتب {partner} وسيضع التطبيق اسم لاعب آخر مكانها.";
 "custom.yours" = "بطاقاتك (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "ماذا سنلعب؟";
+"kind.truthOrDare.title" = "صراحة أم جرأة";
+"kind.truthOrDare.subtitle" = "الكلاسيكية. أسرار وتحديات وبلا رحمة.";
+"kind.neverHaveIEver.title" = "لم يسبق لي أن";
+"kind.neverHaveIEver.subtitle" = "5 أصابع. مَن فعلها أكثر؟";
+"kind.mostLikely.title" = "مَن الأكثر احتمالًا أن…؟";
+"kind.mostLikely.subtitle" = "3، 2، 1… الكل يشير!";
+"game.turnOf" = "الدور على";
+"game.double" = "الضعف أو لا شيء";
+"game.doubleOn" = "x2 — الضعف أو لا شيء!";
+"game.pass" = "مرّرها (-%ld)";
+"verdict.title" = "المجموعة تقرر";
+"verdict.fail" = "فشل";
+"verdict.pass" = "تم";
+"verdict.hype" = "أسطوري";
+"never.whoHas" = "اضغط على كل من فعلها";
+"likely.whoWon" = "مَن حصل على أكثر الأصابع؟";
+"likely.countdown" = "عُدّ تنازليًا 3-2-1";
+"likely.point" = "أشيروا!";
+"likely.penaltyFor" = "عقوبة %@:";
+"party.next" = "البطاقة التالية";
+"award.daredevil" = "المغامر الجريء";
+"award.hype" = "ملك الحماس";
+"award.honest" = "الأكثر صراحة";
+"award.chicken" = "الأكثر جُبنًا";
+"results.share" = "شارك النتائج";
+"players.duplicate" = "هذا الاسم موجود في القائمة بالفعل.";
+"players.letsPlay" = "يلا نلعب!";
+"paywall.f.modes" = "لم يسبق لي أن ومَن الأكثر احتمالًا — كل المستويات";
+"paywall.notNow" = "ليس الآن";
+"paywall.pending" = "عملية الشراء بانتظار الموافقة.";
+"paywall.unverified" = "تعذّر التحقق من عملية الشراء. حاول مرة أخرى.";

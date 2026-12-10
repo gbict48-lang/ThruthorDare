@@ -180,3 +180,37 @@
 "custom.add" = "添加卡牌";
 "custom.hint" = "提示：写上 {partner}，应用会自动填入另一位玩家的名字。";
 "custom.yours" = "我的卡牌（%ld）";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "玩什么？";
+"kind.truthOrDare.title" = "真心话大冒险";
+"kind.truthOrDare.subtitle" = "经典玩法。秘密、挑战，绝不手软。";
+"kind.neverHaveIEver.title" = "我从来没有";
+"kind.neverHaveIEver.subtitle" = "5 根手指，谁做过的最多？";
+"kind.mostLikely.title" = "谁最有可能";
+"kind.mostLikely.subtitle" = "3、2、1……大家一起指！";
+"game.turnOf" = "轮到";
+"game.double" = "加倍或清零";
+"game.doubleOn" = "x2 — 加倍或清零！";
+"game.pass" = "跳过（-%ld）";
+"verdict.title" = "大家来裁决";
+"verdict.fail" = "失败";
+"verdict.pass" = "完成";
+"verdict.hype" = "太燃了";
+"never.whoHas" = "点选所有做过的人";
+"likely.whoWon" = "谁被指得最多？";
+"likely.countdown" = "倒数 3-2-1";
+"likely.point" = "指！";
+"likely.penaltyFor" = "%@ 的惩罚：";
+"party.next" = "下一张";
+"award.daredevil" = "最敢玩";
+"award.hype" = "气氛王";
+"award.honest" = "最诚实";
+"award.chicken" = "最怂";
+"results.share" = "分享结果";
+"players.duplicate" = "这个名字已经在列表里了。";
+"players.letsPlay" = "开玩吧！";
+"paywall.f.modes" = "我从来没有 & 谁最有可能 — 全部等级";
+"paywall.notNow" = "以后再说";
+"paywall.pending" = "你的购买正在等待批准。";
+"paywall.unverified" = "无法验证此次购买，请重试。";

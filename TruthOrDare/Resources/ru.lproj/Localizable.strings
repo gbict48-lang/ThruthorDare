@@ -180,3 +180,37 @@
 "custom.add" = "Добавить карту";
 "custom.hint" = "Совет: напиши {partner}, и приложение подставит имя другого игрока.";
 "custom.yours" = "Твои карты (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "Во что играем?";
+"kind.truthOrDare.title" = "Правда или действие";
+"kind.truthOrDare.subtitle" = "Классика. Секреты, задания и никакой пощады.";
+"kind.neverHaveIEver.title" = "Я никогда не";
+"kind.neverHaveIEver.subtitle" = "5 пальцев. Кто успел больше всех?";
+"kind.mostLikely.title" = "Кто скорее всего";
+"kind.mostLikely.subtitle" = "3, 2, 1… все показывают!";
+"game.turnOf" = "Сейчас ходит";
+"game.double" = "Всё или ничего";
+"game.doubleOn" = "x2 — всё или ничего!";
+"game.pass" = "Пас (-%ld)";
+"verdict.title" = "РЕШАЕТ КОМПАНИЯ";
+"verdict.fail" = "Провал";
+"verdict.pass" = "Выполнено";
+"verdict.hype" = "Огонь";
+"never.whoHas" = "ОТМЕТЬ ВСЕХ, КТО ЭТО ДЕЛАЛ";
+"likely.whoWon" = "НА КОГО ПОКАЗАЛИ БОЛЬШЕ ВСЕГО?";
+"likely.countdown" = "Отсчёт 3-2-1";
+"likely.point" = "Показывай!";
+"likely.penaltyFor" = "Штраф для %@:";
+"party.next" = "Следующая карта";
+"award.daredevil" = "Сорвиголова";
+"award.hype" = "Король движа";
+"award.honest" = "Честнее всех";
+"award.chicken" = "Главный трус";
+"results.share" = "Поделиться результатами";
+"players.duplicate" = "Это имя уже есть в списке.";
+"players.letsPlay" = "Поехали!";
+"paywall.f.modes" = "«Я никогда не» и «Кто скорее всего» — все уровни";
+"paywall.notNow" = "Не сейчас";
+"paywall.pending" = "Твоя покупка ожидает подтверждения.";
+"paywall.unverified" = "Не удалось подтвердить покупку. Попробуй ещё раз.";

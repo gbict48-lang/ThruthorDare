@@ -180,3 +180,37 @@
 "custom.add" = "Ajouter la carte";
 "custom.hint" = "Astuce : écris {partner} et l'app le remplace par le prénom d'un autre joueur.";
 "custom.yours" = "Tes cartes (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "On joue à quoi ?";
+"kind.truthOrDare.title" = "Action ou vérité";
+"kind.truthOrDare.subtitle" = "Le classique. Secrets, gages et zéro pitié.";
+"kind.neverHaveIEver.title" = "Je n'ai jamais";
+"kind.neverHaveIEver.subtitle" = "5 doigts. Qui en a fait le plus ?";
+"kind.mostLikely.title" = "Qui est le plus susceptible de";
+"kind.mostLikely.subtitle" = "3, 2, 1… tout le monde pointe du doigt !";
+"game.turnOf" = "C'est au tour de";
+"game.double" = "Quitte ou double";
+"game.doubleOn" = "x2 — quitte ou double !";
+"game.pass" = "Passer (-%ld)";
+"verdict.title" = "LE GROUPE DÉCIDE";
+"verdict.fail" = "Raté";
+"verdict.pass" = "Réussi";
+"verdict.hype" = "Hype";
+"never.whoHas" = "TOUCHE TOUS CEUX QUI L'ONT DÉJÀ FAIT";
+"likely.whoWon" = "QUI A LE PLUS DE DOIGTS POINTÉS ?";
+"likely.countdown" = "Compte à rebours 3-2-1";
+"likely.point" = "Pointez !";
+"likely.penaltyFor" = "Gage pour %@ :";
+"party.next" = "Carte suivante";
+"award.daredevil" = "Casse-cou";
+"award.hype" = "Roi de l'ambiance";
+"award.honest" = "Le plus honnête";
+"award.chicken" = "Plus grosse poule mouillée";
+"results.share" = "Partager les résultats";
+"players.duplicate" = "Ce prénom est déjà dans la liste.";
+"players.letsPlay" = "C'est parti !";
+"paywall.f.modes" = "Je n'ai jamais & Qui est le plus susceptible de — tous les niveaux";
+"paywall.notNow" = "Pas maintenant";
+"paywall.pending" = "Ton achat est en attente de validation.";
+"paywall.unverified" = "L'achat n'a pas pu être vérifié. Réessaie.";

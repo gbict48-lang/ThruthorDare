@@ -8505,6 +8505,726 @@
    "l": "spicy",
    "k": "d",
    "x": "Pasad la noche susurrándoos vuestros deseos más íntimos."
+  },
+  {
+   "id": "ch-n-01",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he quedado dormido en clase o en el trabajo."
+  },
+  {
+   "id": "ch-n-02",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he fingido estar hablando por teléfono para evitar a alguien."
+  },
+  {
+   "id": "ch-n-03",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he comido algo que se cayó al suelo."
+  },
+  {
+   "id": "ch-n-04",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he cantado en la ducha como si fuera un concierto."
+  },
+  {
+   "id": "ch-n-05",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he olvidado el nombre de alguien justo después de que me lo dijera."
+  },
+  {
+   "id": "ch-n-06",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he reído tanto en público que he acabado llorando."
+  },
+  {
+   "id": "ch-n-07",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he pasado horas cotilleando las redes de un famoso."
+  },
+  {
+   "id": "ch-n-08",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he cortado el pelo yo mismo."
+  },
+  {
+   "id": "ch-n-09",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he saludado a alguien que en realidad no me estaba saludando a mí."
+  },
+  {
+   "id": "ch-n-10",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca me he visto una serie entera en un fin de semana."
+  },
+  {
+   "id": "ch-n-11",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he mentido sobre mi edad."
+  },
+  {
+   "id": "ch-n-12",
+   "l": "chill",
+   "k": "n",
+   "x": "Yo nunca he llorado viendo dibujos animados."
+  },
+  {
+   "id": "ch-m-01",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se haga famoso?"
+  },
+  {
+   "id": "ch-m-02",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se pierda en su propia ciudad?"
+  },
+  {
+   "id": "ch-m-03",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que sobreviva a un apocalipsis zombi?"
+  },
+  {
+   "id": "ch-m-04",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se olvide de su propio cumpleaños?"
+  },
+  {
+   "id": "ch-m-05",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se haga millonario?"
+  },
+  {
+   "id": "ch-m-06",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se ría en el peor momento posible?"
+  },
+  {
+   "id": "ch-m-07",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que adopte diez gatos?"
+  },
+  {
+   "id": "ch-m-08",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se libre de una multa de velocidad a base de labia?"
+  },
+  {
+   "id": "ch-m-09",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que se quede dormido en una fiesta?"
+  },
+  {
+   "id": "ch-m-10",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que acabe en un reality?"
+  },
+  {
+   "id": "ch-m-11",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que llore en una boda?"
+  },
+  {
+   "id": "ch-m-12",
+   "l": "chill",
+   "k": "m",
+   "x": "¿Quién es más probable que gane un concurso de la tele?"
+  },
+  {
+   "id": "pa-n-01",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca le he hecho ghosting a alguien."
+  },
+  {
+   "id": "pa-n-02",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he cotilleado el móvil de otra persona."
+  },
+  {
+   "id": "pa-n-03",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca le he mandado un mensaje a la persona equivocada."
+  },
+  {
+   "id": "pa-n-04",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he mentido para librarme de una fiesta."
+  },
+  {
+   "id": "pa-n-05",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca me han echado de un bar o una discoteca."
+  },
+  {
+   "id": "pa-n-06",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca me he quedado de fiesta hasta el amanecer."
+  },
+  {
+   "id": "pa-n-07",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he fingido que me gustaba un regalo."
+  },
+  {
+   "id": "pa-n-08",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca me han pillado mintiendo mis padres."
+  },
+  {
+   "id": "pa-n-09",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca me he pillado por el hermano o la hermana de un amigo."
+  },
+  {
+   "id": "pa-n-10",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he hablado mal de alguien que está en esta sala."
+  },
+  {
+   "id": "pa-n-11",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he fingido estar enfermo para no ir a clase o al trabajo."
+  },
+  {
+   "id": "pa-n-12",
+   "l": "party",
+   "k": "n",
+   "x": "Yo nunca he hecho trampas en un juego para ganar."
+  },
+  {
+   "id": "pa-m-01",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que monte un drama en una fiesta?"
+  },
+  {
+   "id": "pa-m-02",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que le escriba a su ex esta noche?"
+  },
+  {
+   "id": "pa-m-03",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que se haga un tatuaje del que se arrepienta?"
+  },
+  {
+   "id": "pa-m-04",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que baile encima de una mesa?"
+  },
+  {
+   "id": "pa-m-05",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que pierda el móvil una noche de fiesta?"
+  },
+  {
+   "id": "pa-m-06",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que lo echen de una discoteca?"
+  },
+  {
+   "id": "pa-m-07",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que llegue tarde a su propia boda?"
+  },
+  {
+   "id": "pa-m-08",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que se pelee por un juego?"
+  },
+  {
+   "id": "pa-m-09",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que suelte un secreto sin querer?"
+  },
+  {
+   "id": "pa-m-10",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que se despierte en un sitio inesperado?"
+  },
+  {
+   "id": "pa-m-11",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que se haga influencer?"
+  },
+  {
+   "id": "pa-m-12",
+   "l": "party",
+   "k": "m",
+   "x": "¿Quién es más probable que se pase toda la noche hablando con desconocidos?"
+  },
+  {
+   "id": "fl-n-01",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca me he pillado por alguien de esta sala."
+  },
+  {
+   "id": "fl-n-02",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he besado a alguien en la primera cita."
+  },
+  {
+   "id": "fl-n-03",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he tenido una cita a ciegas."
+  },
+  {
+   "id": "fl-n-04",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he ligado para conseguir algo gratis."
+  },
+  {
+   "id": "fl-n-05",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca le he entrado a alguien por mensaje directo."
+  },
+  {
+   "id": "fl-n-06",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he escrito una carta de amor."
+  },
+  {
+   "id": "fl-n-07",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca me he enamorado de un amigo."
+  },
+  {
+   "id": "fl-n-08",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he besado a alguien que acababa de conocer."
+  },
+  {
+   "id": "fl-n-09",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he usado una app de ligar."
+  },
+  {
+   "id": "fl-n-10",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he estado enamorado de dos personas a la vez."
+  },
+  {
+   "id": "fl-n-11",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca me he pasado horas stalkeando el perfil de mi crush."
+  },
+  {
+   "id": "fl-n-12",
+   "l": "flirty",
+   "k": "n",
+   "x": "Yo nunca he soñado con alguien de esta sala."
+  },
+  {
+   "id": "fl-m-01",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que se enamore en vacaciones?"
+  },
+  {
+   "id": "fl-m-02",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que ligue con el camarero?"
+  },
+  {
+   "id": "fl-m-03",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga un crush secreto en esta sala?"
+  },
+  {
+   "id": "fl-m-04",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que se case primero?"
+  },
+  {
+   "id": "fl-m-05",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que mande una carta de amor?"
+  },
+  {
+   "id": "fl-m-06",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que salga con dos personas a la vez?"
+  },
+  {
+   "id": "fl-m-07",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que bese a alguien esta noche?"
+  },
+  {
+   "id": "fl-m-08",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que se enamore de un famoso?"
+  },
+  {
+   "id": "fl-m-09",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que corte por mensaje?"
+  },
+  {
+   "id": "fl-m-10",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que sea quien mejor besa aquí?"
+  },
+  {
+   "id": "fl-m-11",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que se enamore de su mejor amigo?"
+  },
+  {
+   "id": "fl-m-12",
+   "l": "flirty",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga más ex?"
+  },
+  {
+   "id": "sp-n-01",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he mandado una foto subidita de tono."
+  },
+  {
+   "id": "sp-n-02",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he tenido un rollo de una noche."
+  },
+  {
+   "id": "sp-n-03",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he besado a alguien de mi mismo género."
+  },
+  {
+   "id": "sp-n-04",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me han pillado enrollándome con alguien."
+  },
+  {
+   "id": "sp-n-05",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me he liado con un ex."
+  },
+  {
+   "id": "sp-n-06",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me he bañado desnudo."
+  },
+  {
+   "id": "sp-n-07",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he tenido un follamigo."
+  },
+  {
+   "id": "sp-n-08",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he ligado con alguien estando en pareja."
+  },
+  {
+   "id": "sp-n-09",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me he pillado por un profesor o un jefe."
+  },
+  {
+   "id": "sp-n-10",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me he enrollado con alguien en un coche."
+  },
+  {
+   "id": "sp-n-11",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca he jugado al strip póker."
+  },
+  {
+   "id": "sp-n-12",
+   "l": "spicy",
+   "k": "n",
+   "x": "Yo nunca me he despertado al lado de alguien cuyo nombre había olvidado."
+  },
+  {
+   "id": "sp-m-01",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga un lío secreto?"
+  },
+  {
+   "id": "sp-m-02",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que mande un mensaje picante esta noche?"
+  },
+  {
+   "id": "sp-m-03",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que se bañe desnudo?"
+  },
+  {
+   "id": "sp-m-04",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga el pasado más salvaje?"
+  },
+  {
+   "id": "sp-m-05",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que se líe con alguien en una boda?"
+  },
+  {
+   "id": "sp-m-06",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga lencería para ocasiones especiales?"
+  },
+  {
+   "id": "sp-m-07",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que dé el primer paso?"
+  },
+  {
+   "id": "sp-m-08",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que se pille por la pareja de otro?"
+  },
+  {
+   "id": "sp-m-09",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que bese a un desconocido en una fiesta?"
+  },
+  {
+   "id": "sp-m-10",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga un follamigo ahora mismo?"
+  },
+  {
+   "id": "sp-m-11",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que sea el más ruidoso en la cama?"
+  },
+  {
+   "id": "sp-m-12",
+   "l": "spicy",
+   "k": "m",
+   "x": "¿Quién es más probable que pruebe un juego de rol en la cama?"
+  },
+  {
+   "id": "ex-n-01",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me he liado con alguien en un lugar público."
+  },
+  {
+   "id": "ex-n-02",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca he hecho un trío."
+  },
+  {
+   "id": "ex-n-03",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me han atado."
+  },
+  {
+   "id": "ex-n-04",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me he liado con alguien de esta sala."
+  },
+  {
+   "id": "ex-n-05",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me han pillado en plena faena."
+  },
+  {
+   "id": "ex-n-06",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca lo he hecho en un avión."
+  },
+  {
+   "id": "ex-n-07",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca he grabado un momento íntimo."
+  },
+  {
+   "id": "ex-n-08",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca he usado juguetes con mi pareja."
+  },
+  {
+   "id": "ex-n-09",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me he acostado con alguien en la primera cita."
+  },
+  {
+   "id": "ex-n-10",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca me he liado con dos personas en la misma semana."
+  },
+  {
+   "id": "ex-n-11",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca he tenido una relación abierta."
+  },
+  {
+   "id": "ex-n-12",
+   "l": "extreme",
+   "k": "n",
+   "x": "Yo nunca he hecho algo en la cama que jamás contaría a mis amigos."
+  },
+  {
+   "id": "ex-m-01",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga la lista de amantes más larga?"
+  },
+  {
+   "id": "ex-m-02",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que lo haga en un avión?"
+  },
+  {
+   "id": "ex-m-03",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga un fetiche secreto?"
+  },
+  {
+   "id": "ex-m-04",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que se líe con alguien de esta sala?"
+  },
+  {
+   "id": "ex-m-05",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que haga un trío?"
+  },
+  {
+   "id": "ex-m-06",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que lo pillen en plena faena?"
+  },
+  {
+   "id": "ex-m-07",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga más juguetes?"
+  },
+  {
+   "id": "ex-m-08",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que proponga un juego de quitarse ropa esta noche?"
+  },
+  {
+   "id": "ex-m-09",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que tenga la fantasía más salvaje?"
+  },
+  {
+   "id": "ex-m-10",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que se líe con alguien en un lugar público?"
+  },
+  {
+   "id": "ex-m-11",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que mande un desnudo sin querer?"
+  },
+  {
+   "id": "ex-m-12",
+   "l": "extreme",
+   "k": "m",
+   "x": "¿Quién es más probable que sea el más guarro hablando en la cama?"
   }
  ],
  "penalties": [

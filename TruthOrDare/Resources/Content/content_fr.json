@@ -8505,6 +8505,726 @@
    "l": "spicy",
    "k": "d",
    "x": "Passez la soirée à vous murmurer vos désirs les plus intimes."
+  },
+  {
+   "id": "ch-n-01",
+   "l": "chill",
+   "k": "n",
+   "x": "Je ne me suis jamais endormi·e en cours ou au travail."
+  },
+  {
+   "id": "ch-n-02",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais fait semblant d'être au téléphone pour éviter quelqu'un."
+  },
+  {
+   "id": "ch-n-03",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais mangé quelque chose qui était tombé par terre."
+  },
+  {
+   "id": "ch-n-04",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais chanté sous la douche comme si j'étais en concert."
+  },
+  {
+   "id": "ch-n-05",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais oublié le prénom de quelqu'un juste après qu'il me l'a dit."
+  },
+  {
+   "id": "ch-n-06",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais ri au point de pleurer en public."
+  },
+  {
+   "id": "ch-n-07",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais stalké les réseaux d'une célébrité pendant des heures."
+  },
+  {
+   "id": "ch-n-08",
+   "l": "chill",
+   "k": "n",
+   "x": "Je ne me suis jamais coupé les cheveux moi-même."
+  },
+  {
+   "id": "ch-n-09",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais répondu au signe de quelqu'un qui ne me faisait pas signe."
+  },
+  {
+   "id": "ch-n-10",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais binge-watché une série entière en un week-end."
+  },
+  {
+   "id": "ch-n-11",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais menti sur mon âge."
+  },
+  {
+   "id": "ch-n-12",
+   "l": "chill",
+   "k": "n",
+   "x": "Je n'ai jamais pleuré devant un dessin animé."
+  },
+  {
+   "id": "ch-m-01",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de devenir célèbre ?"
+  },
+  {
+   "id": "ch-m-02",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se perdre dans sa propre ville ?"
+  },
+  {
+   "id": "ch-m-03",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de survivre à une apocalypse zombie ?"
+  },
+  {
+   "id": "ch-m-04",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'oublier son propre anniversaire ?"
+  },
+  {
+   "id": "ch-m-05",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de devenir millionnaire ?"
+  },
+  {
+   "id": "ch-m-06",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de rire au pire moment possible ?"
+  },
+  {
+   "id": "ch-m-07",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'adopter dix chats ?"
+  },
+  {
+   "id": "ch-m-08",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'échapper à une amende pour excès de vitesse en baratinant ?"
+  },
+  {
+   "id": "ch-m-09",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de s'endormir en soirée ?"
+  },
+  {
+   "id": "ch-m-10",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de devenir une star de téléréalité ?"
+  },
+  {
+   "id": "ch-m-11",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de pleurer à un mariage ?"
+  },
+  {
+   "id": "ch-m-12",
+   "l": "chill",
+   "k": "m",
+   "x": "Qui est le plus susceptible de gagner un jeu télé ?"
+  },
+  {
+   "id": "pa-n-01",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais ghosté quelqu'un."
+  },
+  {
+   "id": "pa-n-02",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais fouillé dans le téléphone de quelqu'un."
+  },
+  {
+   "id": "pa-n-03",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais envoyé un message à la mauvaise personne."
+  },
+  {
+   "id": "pa-n-04",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais menti pour échapper à une soirée."
+  },
+  {
+   "id": "pa-n-05",
+   "l": "party",
+   "k": "n",
+   "x": "Je ne me suis jamais fait virer d'un bar ou d'une boîte."
+  },
+  {
+   "id": "pa-n-06",
+   "l": "party",
+   "k": "n",
+   "x": "Je ne suis jamais resté·e dehors jusqu'au lever du soleil."
+  },
+  {
+   "id": "pa-n-07",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais fait semblant d'aimer un cadeau."
+  },
+  {
+   "id": "pa-n-08",
+   "l": "party",
+   "k": "n",
+   "x": "Je ne me suis jamais fait prendre en train de mentir par mes parents."
+  },
+  {
+   "id": "pa-n-09",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais craqué sur le frère ou la sœur d'un·e ami·e."
+  },
+  {
+   "id": "pa-n-10",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais dit du mal de quelqu'un dans cette pièce."
+  },
+  {
+   "id": "pa-n-11",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais fait semblant d'être malade pour sécher l'école ou le travail."
+  },
+  {
+   "id": "pa-n-12",
+   "l": "party",
+   "k": "n",
+   "x": "Je n'ai jamais triché pour gagner à un jeu."
+  },
+  {
+   "id": "pa-m-01",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de lancer un drame en soirée ?"
+  },
+  {
+   "id": "pa-m-02",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'écrire à son ex ce soir ?"
+  },
+  {
+   "id": "pa-m-03",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se faire un tatouage qu'il regrettera ?"
+  },
+  {
+   "id": "pa-m-04",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de danser sur une table ?"
+  },
+  {
+   "id": "pa-m-05",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de perdre son téléphone en soirée ?"
+  },
+  {
+   "id": "pa-m-06",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se faire virer d'une boîte ?"
+  },
+  {
+   "id": "pa-m-07",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'arriver en retard à son propre mariage ?"
+  },
+  {
+   "id": "pa-m-08",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se disputer pour un jeu ?"
+  },
+  {
+   "id": "pa-m-09",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de révéler un secret par accident ?"
+  },
+  {
+   "id": "pa-m-10",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se réveiller dans un endroit inattendu ?"
+  },
+  {
+   "id": "pa-m-11",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de devenir influenceur·se ?"
+  },
+  {
+   "id": "pa-m-12",
+   "l": "party",
+   "k": "m",
+   "x": "Qui est le plus susceptible de parler à des inconnus toute la nuit ?"
+  },
+  {
+   "id": "fl-n-01",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais eu de crush sur quelqu'un dans cette pièce."
+  },
+  {
+   "id": "fl-n-02",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais embrassé quelqu'un au premier rendez-vous."
+  },
+  {
+   "id": "fl-n-03",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais eu de rendez-vous à l'aveugle."
+  },
+  {
+   "id": "fl-n-04",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais flirté pour obtenir quelque chose gratuitement."
+  },
+  {
+   "id": "fl-n-05",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais glissé dans les DM de quelqu'un."
+  },
+  {
+   "id": "fl-n-06",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais écrit de lettre d'amour."
+  },
+  {
+   "id": "fl-n-07",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je ne suis jamais tombé·e amoureux·se d'un·e ami·e."
+  },
+  {
+   "id": "fl-n-08",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais embrassé quelqu'un que je venais de rencontrer."
+  },
+  {
+   "id": "fl-n-09",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais utilisé d'appli de rencontre."
+  },
+  {
+   "id": "fl-n-10",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais été amoureux·se de deux personnes en même temps."
+  },
+  {
+   "id": "fl-n-11",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais stalké le profil de mon crush pendant des heures."
+  },
+  {
+   "id": "fl-n-12",
+   "l": "flirty",
+   "k": "n",
+   "x": "Je n'ai jamais rêvé de quelqu'un dans cette pièce."
+  },
+  {
+   "id": "fl-m-01",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de tomber amoureux en vacances ?"
+  },
+  {
+   "id": "fl-m-02",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de draguer le serveur ?"
+  },
+  {
+   "id": "fl-m-03",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir un crush secret dans cette pièce ?"
+  },
+  {
+   "id": "fl-m-04",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se marier en premier ?"
+  },
+  {
+   "id": "fl-m-05",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'envoyer une lettre d'amour ?"
+  },
+  {
+   "id": "fl-m-06",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de sortir avec deux personnes en même temps ?"
+  },
+  {
+   "id": "fl-m-07",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'embrasser quelqu'un ce soir ?"
+  },
+  {
+   "id": "fl-m-08",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de craquer pour une célébrité ?"
+  },
+  {
+   "id": "fl-m-09",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de rompre par message ?"
+  },
+  {
+   "id": "fl-m-10",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'être le meilleur embrasseur ici ?"
+  },
+  {
+   "id": "fl-m-11",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible de tomber amoureux de son meilleur ami ?"
+  },
+  {
+   "id": "fl-m-12",
+   "l": "flirty",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir le plus d'ex ?"
+  },
+  {
+   "id": "sp-n-01",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais envoyé de photo coquine."
+  },
+  {
+   "id": "sp-n-02",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais eu de coup d'un soir."
+  },
+  {
+   "id": "sp-n-03",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais embrassé quelqu'un du même sexe."
+  },
+  {
+   "id": "sp-n-04",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je ne me suis jamais fait surprendre en train de m'embrasser avec quelqu'un."
+  },
+  {
+   "id": "sp-n-05",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais recouché avec un·e ex."
+  },
+  {
+   "id": "sp-n-06",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je ne me suis jamais baigné·e tout nu."
+  },
+  {
+   "id": "sp-n-07",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais eu de sex friend."
+  },
+  {
+   "id": "sp-n-08",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais flirté avec quelqu'un alors que j'étais en couple."
+  },
+  {
+   "id": "sp-n-09",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais eu de crush sur un·e prof ou un·e patron·ne."
+  },
+  {
+   "id": "sp-n-10",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je ne me suis jamais galoché·e avec quelqu'un dans une voiture."
+  },
+  {
+   "id": "sp-n-11",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je n'ai jamais joué au strip-poker."
+  },
+  {
+   "id": "sp-n-12",
+   "l": "spicy",
+   "k": "n",
+   "x": "Je ne me suis jamais réveillé·e à côté de quelqu'un dont j'avais oublié le prénom."
+  },
+  {
+   "id": "sp-m-01",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir une aventure secrète ?"
+  },
+  {
+   "id": "sp-m-02",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'envoyer un message coquin ce soir ?"
+  },
+  {
+   "id": "sp-m-03",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se baigner tout nu ?"
+  },
+  {
+   "id": "sp-m-04",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir le passé le plus sulfureux ?"
+  },
+  {
+   "id": "sp-m-05",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible de conclure à un mariage ?"
+  },
+  {
+   "id": "sp-m-06",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir de la lingerie pour les grandes occasions ?"
+  },
+  {
+   "id": "sp-m-07",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible de faire le premier pas ?"
+  },
+  {
+   "id": "sp-m-08",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible de craquer sur le ou la partenaire de quelqu'un ?"
+  },
+  {
+   "id": "sp-m-09",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'embrasser un·e inconnu·e en soirée ?"
+  },
+  {
+   "id": "sp-m-10",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir un sex friend en ce moment ?"
+  },
+  {
+   "id": "sp-m-11",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'être le plus bruyant au lit ?"
+  },
+  {
+   "id": "sp-m-12",
+   "l": "spicy",
+   "k": "m",
+   "x": "Qui est le plus susceptible de tester les jeux de rôle ?"
+  },
+  {
+   "id": "ex-n-01",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais couché avec quelqu'un dans un lieu public."
+  },
+  {
+   "id": "ex-n-02",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais fait de plan à trois."
+  },
+  {
+   "id": "ex-n-03",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je ne me suis jamais fait attacher."
+  },
+  {
+   "id": "ex-n-04",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais couché avec quelqu'un dans cette pièce."
+  },
+  {
+   "id": "ex-n-05",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je ne me suis jamais fait surprendre en pleine action."
+  },
+  {
+   "id": "ex-n-06",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais fait l'amour dans un avion."
+  },
+  {
+   "id": "ex-n-07",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais filmé un moment intime."
+  },
+  {
+   "id": "ex-n-08",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais utilisé de sextoys avec un·e partenaire."
+  },
+  {
+   "id": "ex-n-09",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais couché le premier soir."
+  },
+  {
+   "id": "ex-n-10",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais couché avec deux personnes différentes dans la même semaine."
+  },
+  {
+   "id": "ex-n-11",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais été en couple libre."
+  },
+  {
+   "id": "ex-n-12",
+   "l": "extreme",
+   "k": "n",
+   "x": "Je n'ai jamais fait au lit quelque chose que je ne raconterais jamais à mes potes."
+  },
+  {
+   "id": "ex-m-01",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir le plus gros body count ?"
+  },
+  {
+   "id": "ex-m-02",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de faire l'amour dans un avion ?"
+  },
+  {
+   "id": "ex-m-03",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir un fétiche secret ?"
+  },
+  {
+   "id": "ex-m-04",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de coucher avec quelqu'un dans cette pièce ?"
+  },
+  {
+   "id": "ex-m-05",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de faire un plan à trois ?"
+  },
+  {
+   "id": "ex-m-06",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de se faire surprendre en pleine action ?"
+  },
+  {
+   "id": "ex-m-07",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir le plus de sextoys ?"
+  },
+  {
+   "id": "ex-m-08",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de lancer un jeu de strip ce soir ?"
+  },
+  {
+   "id": "ex-m-09",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'avoir le fantasme le plus fou ?"
+  },
+  {
+   "id": "ex-m-10",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de coucher dans un lieu public ?"
+  },
+  {
+   "id": "ex-m-11",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible d'envoyer un nude par accident ?"
+  },
+  {
+   "id": "ex-m-12",
+   "l": "extreme",
+   "k": "m",
+   "x": "Qui est le plus susceptible de parler le plus cochon au lit ?"
   }
  ],
  "penalties": [

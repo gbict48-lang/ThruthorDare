@@ -180,3 +180,37 @@
 "custom.add" = "Karte hinzufügen";
 "custom.hint" = "Tipp: Schreib {partner} und die App setzt den Namen eines anderen Spielers ein.";
 "custom.yours" = "Deine Karten (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "Was spielen wir?";
+"kind.truthOrDare.title" = "Wahrheit oder Pflicht";
+"kind.truthOrDare.subtitle" = "Der Klassiker. Geheimnisse, Aufgaben und null Gnade.";
+"kind.neverHaveIEver.title" = "Ich hab noch nie";
+"kind.neverHaveIEver.subtitle" = "5 Finger. Wer hat am meisten erlebt?";
+"kind.mostLikely.title" = "Wer würde am ehesten";
+"kind.mostLikely.subtitle" = "3, 2, 1… alle zeigen!";
+"game.turnOf" = "Dran ist";
+"game.double" = "Doppelt oder nichts";
+"game.doubleOn" = "x2 — doppelt oder nichts!";
+"game.pass" = "Weitergeben (-%ld)";
+"verdict.title" = "DIE GRUPPE ENTSCHEIDET";
+"verdict.fail" = "Versagt";
+"verdict.pass" = "Geschafft";
+"verdict.hype" = "Hype";
+"never.whoHas" = "TIPP ALLE AN, DIE ES SCHON GETAN HABEN";
+"likely.whoWon" = "WER HAT DIE MEISTEN FINGER?";
+"likely.countdown" = "Zählt runter: 3-2-1";
+"likely.point" = "Zeigen!";
+"likely.penaltyFor" = "Strafe für %@:";
+"party.next" = "Nächste Karte";
+"award.daredevil" = "Draufgänger";
+"award.hype" = "Hype-König";
+"award.honest" = "Am ehrlichsten";
+"award.chicken" = "Größter Angsthase";
+"results.share" = "Ergebnisse teilen";
+"players.duplicate" = "Dieser Name steht schon auf der Liste.";
+"players.letsPlay" = "Los geht's!";
+"paywall.f.modes" = "Ich hab noch nie & Wer würde am ehesten — alle Stufen";
+"paywall.notNow" = "Jetzt nicht";
+"paywall.pending" = "Dein Kauf wartet auf Freigabe.";
+"paywall.unverified" = "Der Kauf konnte nicht bestätigt werden. Bitte versuch es noch mal.";

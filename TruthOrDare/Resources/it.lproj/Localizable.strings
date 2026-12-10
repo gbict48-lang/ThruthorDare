@@ -180,3 +180,37 @@
 "custom.add" = "Aggiungi carta";
 "custom.hint" = "Consiglio: scrivi {partner} e l'app inserisce il nome di un altro giocatore.";
 "custom.yours" = "Le tue carte (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "A cosa giochiamo?";
+"kind.truthOrDare.title" = "Obbligo o verità";
+"kind.truthOrDare.subtitle" = "Il classico. Segreti, obblighi e zero pietà.";
+"kind.neverHaveIEver.title" = "Non ho mai";
+"kind.neverHaveIEver.subtitle" = "5 dita. Chi ne ha fatte di più?";
+"kind.mostLikely.title" = "Chi è più probabile che…";
+"kind.mostLikely.subtitle" = "3, 2, 1… tutti indicano!";
+"game.turnOf" = "Tocca a";
+"game.double" = "Raddoppia o niente";
+"game.doubleOn" = "x2: raddoppia o niente!";
+"game.pass" = "Passala (-%ld)";
+"verdict.title" = "DECIDE IL GRUPPO";
+"verdict.fail" = "Fallito";
+"verdict.pass" = "Fatto";
+"verdict.hype" = "Epico";
+"never.whoHas" = "TOCCA CHI L'HA FATTO";
+"likely.whoWon" = "CHI È STATO INDICATO DI PIÙ?";
+"likely.countdown" = "Conto alla rovescia 3-2-1";
+"likely.point" = "Indicate!";
+"likely.penaltyFor" = "Penitenza per %@:";
+"party.next" = "Prossima carta";
+"award.daredevil" = "Temerario";
+"award.hype" = "Re dello show";
+"award.honest" = "Il più sincero";
+"award.chicken" = "Il più fifone";
+"results.share" = "Condividi i risultati";
+"players.duplicate" = "Questo nome è già nella lista.";
+"players.letsPlay" = "Giochiamo!";
+"paywall.f.modes" = "Non ho mai e Chi è più probabile che: tutti i livelli";
+"paywall.notNow" = "Non ora";
+"paywall.pending" = "Il tuo acquisto è in attesa di approvazione.";
+"paywall.unverified" = "Impossibile verificare l'acquisto. Riprova.";

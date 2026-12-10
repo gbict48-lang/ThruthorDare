@@ -180,3 +180,37 @@
 "custom.add" = "Dodaj kartę";
 "custom.hint" = "Wskazówka: wpisz {partner}, a aplikacja wstawi imię innego gracza.";
 "custom.yours" = "Twoje karty (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "W co gramy?";
+"kind.truthOrDare.title" = "Prawda czy wyzwanie";
+"kind.truthOrDare.subtitle" = "Klasyk. Sekrety, wyzwania i zero litości.";
+"kind.neverHaveIEver.title" = "Nigdy przenigdy";
+"kind.neverHaveIEver.subtitle" = "5 palców. Kto ma najwięcej na sumieniu?";
+"kind.mostLikely.title" = "Kto najprawdopodobniej";
+"kind.mostLikely.subtitle" = "3, 2, 1… wszyscy wskazują!";
+"game.turnOf" = "Teraz kolej:";
+"game.double" = "Podwójnie albo nic";
+"game.doubleOn" = "x2 — podwójnie albo nic!";
+"game.pass" = "Pasuję (-%ld)";
+"verdict.title" = "GRUPA DECYDUJE";
+"verdict.fail" = "Porażka";
+"verdict.pass" = "Zaliczone";
+"verdict.hype" = "Petarda";
+"never.whoHas" = "STUKNIJ KAŻDEGO, KTO TO ZROBIŁ";
+"likely.whoWon" = "KTO DOSTAŁ NAJWIĘCEJ WSKAZAŃ?";
+"likely.countdown" = "Odliczanie 3-2-1";
+"likely.point" = "Wskaż!";
+"likely.penaltyFor" = "Kara dla %@:";
+"party.next" = "Następna karta";
+"award.daredevil" = "Śmiałek";
+"award.hype" = "Król imprezy";
+"award.honest" = "Mistrz szczerości";
+"award.chicken" = "Największy tchórz";
+"results.share" = "Udostępnij wyniki";
+"players.duplicate" = "To imię jest już na liście.";
+"players.letsPlay" = "Gramy!";
+"paywall.f.modes" = "Nigdy przenigdy i Kto najprawdopodobniej — wszystkie poziomy";
+"paywall.notNow" = "Nie teraz";
+"paywall.pending" = "Twój zakup czeka na zatwierdzenie.";
+"paywall.unverified" = "Nie udało się zweryfikować zakupu. Spróbuj ponownie.";

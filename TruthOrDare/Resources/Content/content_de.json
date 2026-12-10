@@ -8505,6 +8505,726 @@
    "l": "spicy",
    "k": "d",
    "x": "Verbringt den Abend damit, euch gegenseitig eure intimsten Wünsche zuzuflüstern."
+  },
+  {
+   "id": "ch-n-01",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie im Unterricht oder bei der Arbeit geschlafen."
+  },
+  {
+   "id": "ch-n-02",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie so getan, als würde ich telefonieren, um jemandem aus dem Weg zu gehen."
+  },
+  {
+   "id": "ch-n-03",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie Essen gegessen, das auf den Boden gefallen ist."
+  },
+  {
+   "id": "ch-n-04",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie unter der Dusche gesungen, als wär's ein Konzert."
+  },
+  {
+   "id": "ch-n-05",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie jemandes Namen vergessen, direkt nachdem er sich vorgestellt hat."
+  },
+  {
+   "id": "ch-n-06",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie in der Öffentlichkeit so gelacht, dass ich geweint habe."
+  },
+  {
+   "id": "ch-n-07",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie stundenlang die Social Media eines Promis gestalkt."
+  },
+  {
+   "id": "ch-n-08",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab mir noch nie selbst die Haare geschnitten."
+  },
+  {
+   "id": "ch-n-09",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie jemandem zurückgewinkt, der gar nicht mir gewinkt hat."
+  },
+  {
+   "id": "ch-n-10",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie eine ganze Serie an einem Wochenende durchgesuchtet."
+  },
+  {
+   "id": "ch-n-11",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie über mein Alter gelogen."
+  },
+  {
+   "id": "ch-n-12",
+   "l": "chill",
+   "k": "n",
+   "x": "Ich hab noch nie bei einem Zeichentrickfilm geweint."
+  },
+  {
+   "id": "ch-m-01",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten berühmt werden?"
+  },
+  {
+   "id": "ch-m-02",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde sich am ehesten in der eigenen Stadt verlaufen?"
+  },
+  {
+   "id": "ch-m-03",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten eine Zombie-Apokalypse überleben?"
+  },
+  {
+   "id": "ch-m-04",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten den eigenen Geburtstag vergessen?"
+  },
+  {
+   "id": "ch-m-05",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten Millionär werden?"
+  },
+  {
+   "id": "ch-m-06",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten im schlechtesten Moment loslachen?"
+  },
+  {
+   "id": "ch-m-07",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten zehn Katzen adoptieren?"
+  },
+  {
+   "id": "ch-m-08",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde sich am ehesten aus einem Strafzettel rausreden?"
+  },
+  {
+   "id": "ch-m-09",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten auf einer Party einschlafen?"
+  },
+  {
+   "id": "ch-m-10",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten Reality-TV-Star werden?"
+  },
+  {
+   "id": "ch-m-11",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten auf einer Hochzeit weinen?"
+  },
+  {
+   "id": "ch-m-12",
+   "l": "chill",
+   "k": "m",
+   "x": "Wer würde am ehesten eine Quizshow gewinnen?"
+  },
+  {
+   "id": "pa-n-01",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie jemanden geghostet."
+  },
+  {
+   "id": "pa-n-02",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie heimlich in jemandes Handy geschnüffelt."
+  },
+  {
+   "id": "pa-n-03",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie eine Nachricht an die falsche Person geschickt."
+  },
+  {
+   "id": "pa-n-04",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab mich noch nie mit einer Lüge vor einer Party gedrückt."
+  },
+  {
+   "id": "pa-n-05",
+   "l": "party",
+   "k": "n",
+   "x": "Ich bin noch nie aus einer Bar oder einem Club geflogen."
+  },
+  {
+   "id": "pa-n-06",
+   "l": "party",
+   "k": "n",
+   "x": "Ich war noch nie bis zum Sonnenaufgang unterwegs."
+  },
+  {
+   "id": "pa-n-07",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie so getan, als würde mir ein Geschenk gefallen."
+  },
+  {
+   "id": "pa-n-08",
+   "l": "party",
+   "k": "n",
+   "x": "Ich wurde noch nie von meinen Eltern beim Lügen erwischt."
+  },
+  {
+   "id": "pa-n-09",
+   "l": "party",
+   "k": "n",
+   "x": "Ich war noch nie in die Schwester oder den Bruder eines Freundes verknallt."
+  },
+  {
+   "id": "pa-n-10",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie über jemanden in diesem Raum gelästert."
+  },
+  {
+   "id": "pa-n-11",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie krank gespielt, um Schule oder Arbeit zu schwänzen."
+  },
+  {
+   "id": "pa-n-12",
+   "l": "party",
+   "k": "n",
+   "x": "Ich hab noch nie geschummelt, um ein Spiel zu gewinnen."
+  },
+  {
+   "id": "pa-m-01",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten auf einer Party Drama anfangen?"
+  },
+  {
+   "id": "pa-m-02",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten heute Nacht dem Ex schreiben?"
+  },
+  {
+   "id": "pa-m-03",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde sich am ehesten ein Tattoo stechen lassen, das er später bereut?"
+  },
+  {
+   "id": "pa-m-04",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten auf dem Tisch tanzen?"
+  },
+  {
+   "id": "pa-m-05",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten beim Feiern sein Handy verlieren?"
+  },
+  {
+   "id": "pa-m-06",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten aus einem Club fliegen?"
+  },
+  {
+   "id": "pa-m-07",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten zu spät zur eigenen Hochzeit kommen?"
+  },
+  {
+   "id": "pa-m-08",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten wegen eines Spiels Streit anfangen?"
+  },
+  {
+   "id": "pa-m-09",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten aus Versehen ein Geheimnis ausplaudern?"
+  },
+  {
+   "id": "pa-m-10",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten an einem völlig unerwarteten Ort aufwachen?"
+  },
+  {
+   "id": "pa-m-11",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten Influencer werden?"
+  },
+  {
+   "id": "pa-m-12",
+   "l": "party",
+   "k": "m",
+   "x": "Wer würde am ehesten die ganze Nacht mit Fremden quatschen?"
+  },
+  {
+   "id": "fl-n-01",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich war noch nie in jemanden in diesem Raum verknallt."
+  },
+  {
+   "id": "fl-n-02",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie jemanden beim ersten Date geküsst."
+  },
+  {
+   "id": "fl-n-03",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hatte noch nie ein Blind Date."
+  },
+  {
+   "id": "fl-n-04",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie geflirtet, um etwas umsonst zu bekommen."
+  },
+  {
+   "id": "fl-n-05",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich bin noch nie jemandem in die DMs gerutscht."
+  },
+  {
+   "id": "fl-n-06",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie einen Liebesbrief geschrieben."
+  },
+  {
+   "id": "fl-n-07",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab mich noch nie in einen Freund oder eine Freundin verliebt."
+  },
+  {
+   "id": "fl-n-08",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie jemanden geküsst, den ich gerade erst kennengelernt hatte."
+  },
+  {
+   "id": "fl-n-09",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie eine Dating-App benutzt."
+  },
+  {
+   "id": "fl-n-10",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich war noch nie in zwei Menschen gleichzeitig verliebt."
+  },
+  {
+   "id": "fl-n-11",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie stundenlang das Profil meines Crushs gestalkt."
+  },
+  {
+   "id": "fl-n-12",
+   "l": "flirty",
+   "k": "n",
+   "x": "Ich hab noch nie von jemandem in diesem Raum geträumt."
+  },
+  {
+   "id": "fl-m-01",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde sich am ehesten im Urlaub verlieben?"
+  },
+  {
+   "id": "fl-m-02",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten mit dem Kellner flirten?"
+  },
+  {
+   "id": "fl-m-03",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten heimlich auf jemanden in diesem Raum stehen?"
+  },
+  {
+   "id": "fl-m-04",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten als Erstes heiraten?"
+  },
+  {
+   "id": "fl-m-05",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten einen Liebesbrief schicken?"
+  },
+  {
+   "id": "fl-m-06",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten zwei Leute gleichzeitig daten?"
+  },
+  {
+   "id": "fl-m-07",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten heute Nacht jemanden küssen?"
+  },
+  {
+   "id": "fl-m-08",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde sich am ehesten in einen Promi verlieben?"
+  },
+  {
+   "id": "fl-m-09",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten per Nachricht Schluss machen?"
+  },
+  {
+   "id": "fl-m-10",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten zum besten Küsser hier gekürt werden?"
+  },
+  {
+   "id": "fl-m-11",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde sich am ehesten in den besten Freund oder die beste Freundin verlieben?"
+  },
+  {
+   "id": "fl-m-12",
+   "l": "flirty",
+   "k": "m",
+   "x": "Wer würde am ehesten die meisten Exen sammeln?"
+  },
+  {
+   "id": "sp-n-01",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hab noch nie ein heißes Foto verschickt."
+  },
+  {
+   "id": "sp-n-02",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hatte noch nie einen One-Night-Stand."
+  },
+  {
+   "id": "sp-n-03",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hab noch nie jemanden vom gleichen Geschlecht geküsst."
+  },
+  {
+   "id": "sp-n-04",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich wurde noch nie beim Rummachen erwischt."
+  },
+  {
+   "id": "sp-n-05",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hatte noch nie was mit einem Ex."
+  },
+  {
+   "id": "sp-n-06",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich war noch nie nackt baden."
+  },
+  {
+   "id": "sp-n-07",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hatte noch nie eine Freundschaft plus."
+  },
+  {
+   "id": "sp-n-08",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hab noch nie mit jemandem geflirtet, während ich in einer Beziehung war."
+  },
+  {
+   "id": "sp-n-09",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich war noch nie in einen Lehrer oder Chef verknallt."
+  },
+  {
+   "id": "sp-n-10",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hab noch nie im Auto rumgemacht."
+  },
+  {
+   "id": "sp-n-11",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich hab noch nie Strip-Poker gespielt."
+  },
+  {
+   "id": "sp-n-12",
+   "l": "spicy",
+   "k": "n",
+   "x": "Ich bin noch nie neben jemandem aufgewacht, dessen Namen ich vergessen hatte."
+  },
+  {
+   "id": "sp-m-01",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten eine heimliche Affäre haben?"
+  },
+  {
+   "id": "sp-m-02",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten heute Nacht eine heiße Nachricht verschicken?"
+  },
+  {
+   "id": "sp-m-03",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten nackt baden gehen?"
+  },
+  {
+   "id": "sp-m-04",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten die wildeste Vergangenheit gestehen?"
+  },
+  {
+   "id": "sp-m-05",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten auf einer Hochzeit mit jemandem im Bett landen?"
+  },
+  {
+   "id": "sp-m-06",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten Dessous für besondere Anlässe kaufen?"
+  },
+  {
+   "id": "sp-m-07",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten den ersten Schritt machen?"
+  },
+  {
+   "id": "sp-m-08",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde sich am ehesten in den Partner von jemand anderem verknallen?"
+  },
+  {
+   "id": "sp-m-09",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten auf einer Party einen Fremden küssen?"
+  },
+  {
+   "id": "sp-m-10",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten gerade jetzt eine Freundschaft plus haben?"
+  },
+  {
+   "id": "sp-m-11",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten im Bett am lautesten sein?"
+  },
+  {
+   "id": "sp-m-12",
+   "l": "spicy",
+   "k": "m",
+   "x": "Wer würde am ehesten Rollenspiele ausprobieren?"
+  },
+  {
+   "id": "ex-n-01",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie Sex an einem öffentlichen Ort."
+  },
+  {
+   "id": "ex-n-02",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie einen Dreier."
+  },
+  {
+   "id": "ex-n-03",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich wurde noch nie gefesselt."
+  },
+  {
+   "id": "ex-n-04",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie was mit jemandem in diesem Raum."
+  },
+  {
+   "id": "ex-n-05",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich wurde noch nie in flagranti erwischt."
+  },
+  {
+   "id": "ex-n-06",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie Sex im Flugzeug."
+  },
+  {
+   "id": "ex-n-07",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hab noch nie einen intimen Moment gefilmt."
+  },
+  {
+   "id": "ex-n-08",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hab noch nie Spielzeug mit einem Partner benutzt."
+  },
+  {
+   "id": "ex-n-09",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie Sex beim ersten Date."
+  },
+  {
+   "id": "ex-n-10",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie in einer Woche was mit zwei verschiedenen Leuten."
+  },
+  {
+   "id": "ex-n-11",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hatte noch nie eine offene Beziehung."
+  },
+  {
+   "id": "ex-n-12",
+   "l": "extreme",
+   "k": "n",
+   "x": "Ich hab im Bett noch nie etwas gemacht, das ich meinen Freunden niemals erzählen würde."
+  },
+  {
+   "id": "ex-m-01",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten den höchsten Bodycount haben?"
+  },
+  {
+   "id": "ex-m-02",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten Sex im Flugzeug haben?"
+  },
+  {
+   "id": "ex-m-03",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten einen geheimen Kink haben?"
+  },
+  {
+   "id": "ex-m-04",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten was mit jemandem in diesem Raum anfangen?"
+  },
+  {
+   "id": "ex-m-05",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten einen Dreier haben?"
+  },
+  {
+   "id": "ex-m-06",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten in flagranti erwischt werden?"
+  },
+  {
+   "id": "ex-m-07",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten die größte Spielzeugsammlung besitzen?"
+  },
+  {
+   "id": "ex-m-08",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten heute Nacht ein Strip-Spiel anfangen?"
+  },
+  {
+   "id": "ex-m-09",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten die wildeste Fantasie haben?"
+  },
+  {
+   "id": "ex-m-10",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten an einem öffentlichen Ort Sex haben?"
+  },
+  {
+   "id": "ex-m-11",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten aus Versehen ein Nacktfoto verschicken?"
+  },
+  {
+   "id": "ex-m-12",
+   "l": "extreme",
+   "k": "m",
+   "x": "Wer würde am ehesten im Bett am schmutzigsten reden?"
   }
  ],
  "penalties": [

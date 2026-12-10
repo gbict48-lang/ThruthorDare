@@ -180,3 +180,37 @@
 "custom.add" = "カードを追加";
 "custom.hint" = "ヒント：{partner}と書くと、ほかのプレイヤーの名前が自動で入るよ。";
 "custom.yours" = "あなたのカード（%ld）";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "何して遊ぶ？";
+"kind.truthOrDare.title" = "本音か挑戦か";
+"kind.truthOrDare.subtitle" = "定番ゲーム。秘密と挑戦、容赦なし。";
+"kind.neverHaveIEver.title" = "したことない？ゲーム";
+"kind.neverHaveIEver.subtitle" = "指は5本。いちばんやってるのは誰？";
+"kind.mostLikely.title" = "いちばん〜しそうなのは誰？";
+"kind.mostLikely.subtitle" = "3、2、1…みんなで指さし！";
+"game.turnOf" = "次の番は";
+"game.double" = "ダブル・オア・ナッシング";
+"game.doubleOn" = "x2 — ダブル・オア・ナッシング！";
+"game.pass" = "パスする（-%ld）";
+"verdict.title" = "みんなで判定";
+"verdict.fail" = "失敗";
+"verdict.pass" = "クリア";
+"verdict.hype" = "最高！";
+"never.whoHas" = "やったことある人を全員タップ";
+"likely.whoWon" = "いちばん指さされたのは誰？";
+"likely.countdown" = "3-2-1でカウントダウン";
+"likely.point" = "指さして！";
+"likely.penaltyFor" = "%@への罰ゲーム：";
+"party.next" = "次のカード";
+"award.daredevil" = "命知らず";
+"award.hype" = "盛り上げ王";
+"award.honest" = "いちばん正直";
+"award.chicken" = "いちばんのビビり";
+"results.share" = "結果をシェア";
+"players.duplicate" = "その名前はもうリストにあるよ。";
+"players.letsPlay" = "さあ、始めよう！";
+"paywall.f.modes" = "「したことない？」＆「いちばん〜しそうなのは誰？」— 全レベル";
+"paywall.notNow" = "今はしない";
+"paywall.pending" = "購入は承認待ちです。";
+"paywall.unverified" = "購入を確認できませんでした。もう一度お試しください。";

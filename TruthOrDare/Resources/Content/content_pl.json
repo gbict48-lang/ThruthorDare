@@ -8505,6 +8505,726 @@
    "l": "spicy",
    "k": "d",
    "x": "Spędźcie wieczór, szepcząc sobie nawzajem swoje najbardziej intymne pragnienia."
+  },
+  {
+   "id": "ch-n-01",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zasnąć na lekcji ani w pracy."
+  },
+  {
+   "id": "ch-n-02",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się udawać, że rozmawiam przez telefon, żeby kogoś uniknąć."
+  },
+  {
+   "id": "ch-n-03",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zjeść czegoś, co spadło na podłogę."
+  },
+  {
+   "id": "ch-n-04",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się śpiewać pod prysznicem jak na koncercie."
+  },
+  {
+   "id": "ch-n-05",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zapomnieć czyjegoś imienia zaraz po usłyszeniu go."
+  },
+  {
+   "id": "ch-n-06",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się płakać ze śmiechu w miejscu publicznym."
+  },
+  {
+   "id": "ch-n-07",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się godzinami przeglądać social mediów jakiegoś celebryty."
+  },
+  {
+   "id": "ch-n-08",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się samodzielnie obciąć sobie włosów."
+  },
+  {
+   "id": "ch-n-09",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się odmachać komuś, kto wcale nie machał do mnie."
+  },
+  {
+   "id": "ch-n-10",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się obejrzeć całego serialu w jeden weekend."
+  },
+  {
+   "id": "ch-n-11",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się skłamać w sprawie swojego wieku."
+  },
+  {
+   "id": "ch-n-12",
+   "l": "chill",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się płakać na bajce."
+  },
+  {
+   "id": "ch-m-01",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie sławny?"
+  },
+  {
+   "id": "ch-m-02",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zgubi się we własnym mieście?"
+  },
+  {
+   "id": "ch-m-03",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej przetrwa apokalipsę zombie?"
+  },
+  {
+   "id": "ch-m-04",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zapomni o własnych urodzinach?"
+  },
+  {
+   "id": "ch-m-05",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie milionerem?"
+  },
+  {
+   "id": "ch-m-06",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wybuchnie śmiechem w najgorszym możliwym momencie?"
+  },
+  {
+   "id": "ch-m-07",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej adoptuje dziesięć kotów?"
+  },
+  {
+   "id": "ch-m-08",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wygada się z mandatu za prędkość?"
+  },
+  {
+   "id": "ch-m-09",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zaśnie na imprezie?"
+  },
+  {
+   "id": "ch-m-10",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie gwiazdą reality show?"
+  },
+  {
+   "id": "ch-m-11",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej rozpłacze się na weselu?"
+  },
+  {
+   "id": "ch-m-12",
+   "l": "chill",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wygra teleturniej?"
+  },
+  {
+   "id": "pa-n-01",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zghostować kogoś."
+  },
+  {
+   "id": "pa-n-02",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się przeglądać po kryjomu czyjegoś telefonu."
+  },
+  {
+   "id": "pa-n-03",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się wysłać SMS-a do niewłaściwej osoby."
+  },
+  {
+   "id": "pa-n-04",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się skłamać, żeby wymigać się od imprezy."
+  },
+  {
+   "id": "pa-n-05",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie wyrzucili mnie z baru ani z klubu."
+  },
+  {
+   "id": "pa-n-06",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się imprezować do wschodu słońca."
+  },
+  {
+   "id": "pa-n-07",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się udawać, że podoba mi się prezent."
+  },
+  {
+   "id": "pa-n-08",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie przyłapali mnie rodzice na kłamstwie."
+  },
+  {
+   "id": "pa-n-09",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zadurzyć się w bracie lub siostrze przyjaciela."
+  },
+  {
+   "id": "pa-n-10",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się obgadywać kogoś z tego pokoju."
+  },
+  {
+   "id": "pa-n-11",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się udawać choroby, żeby nie iść do szkoły lub pracy."
+  },
+  {
+   "id": "pa-n-12",
+   "l": "party",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się oszukiwać w grze, żeby wygrać."
+  },
+  {
+   "id": "pa-m-01",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej rozkręci dramę na imprezie?"
+  },
+  {
+   "id": "pa-m-02",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej napisze dziś w nocy do byłego lub byłej?"
+  },
+  {
+   "id": "pa-m-03",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zrobi sobie tatuaż, którego będzie żałować?"
+  },
+  {
+   "id": "pa-m-04",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zatańczy na stole?"
+  },
+  {
+   "id": "pa-m-05",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zgubi telefon podczas nocnego wyjścia?"
+  },
+  {
+   "id": "pa-m-06",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie wyrzucony z klubu?"
+  },
+  {
+   "id": "pa-m-07",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej spóźni się na własny ślub?"
+  },
+  {
+   "id": "pa-m-08",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej pokłóci się o grę?"
+  },
+  {
+   "id": "pa-m-09",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej przypadkiem wygada czyjś sekret?"
+  },
+  {
+   "id": "pa-m-10",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej obudzi się w zupełnie nieoczekiwanym miejscu?"
+  },
+  {
+   "id": "pa-m-11",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie influencerem?"
+  },
+  {
+   "id": "pa-m-12",
+   "l": "party",
+   "k": "m",
+   "x": "Kto najprawdopodobniej przegada całą noc z nieznajomymi?"
+  },
+  {
+   "id": "fl-n-01",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zadurzyć się w kimś z tego pokoju."
+  },
+  {
+   "id": "fl-n-02",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się pocałować kogoś na pierwszej randce."
+  },
+  {
+   "id": "fl-n-03",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się pójść na randkę w ciemno."
+  },
+  {
+   "id": "fl-n-04",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się flirtować, żeby dostać coś za darmo."
+  },
+  {
+   "id": "fl-n-05",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się podrywać kogoś w wiadomościach prywatnych."
+  },
+  {
+   "id": "fl-n-06",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się napisać listu miłosnego."
+  },
+  {
+   "id": "fl-n-07",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zakochać się w przyjacielu lub przyjaciółce."
+  },
+  {
+   "id": "fl-n-08",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się pocałować kogoś zaraz po poznaniu."
+  },
+  {
+   "id": "fl-n-09",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się korzystać z aplikacji randkowej."
+  },
+  {
+   "id": "fl-n-10",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zakochać się w dwóch osobach naraz."
+  },
+  {
+   "id": "fl-n-11",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się godzinami przeglądać profilu osoby, która mi się podoba."
+  },
+  {
+   "id": "fl-n-12",
+   "l": "flirty",
+   "k": "n",
+   "x": "Nigdy nie śnił mi się nikt z tego pokoju."
+  },
+  {
+   "id": "fl-m-01",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zakocha się na wakacjach?"
+  },
+  {
+   "id": "fl-m-02",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej będzie flirtować z kelnerem?"
+  },
+  {
+   "id": "fl-m-03",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma sekretną sympatię w tym pokoju?"
+  },
+  {
+   "id": "fl-m-04",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej pierwszy weźmie ślub?"
+  },
+  {
+   "id": "fl-m-05",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wyśle list miłosny?"
+  },
+  {
+   "id": "fl-m-06",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej będzie spotykać się z dwiema osobami naraz?"
+  },
+  {
+   "id": "fl-m-07",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej pocałuje dziś kogoś?"
+  },
+  {
+   "id": "fl-m-08",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zakocha się w celebrycie?"
+  },
+  {
+   "id": "fl-m-09",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zerwie z kimś przez SMS-a?"
+  },
+  {
+   "id": "fl-m-10",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej całuje tu najlepiej?"
+  },
+  {
+   "id": "fl-m-11",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zakocha się w najlepszym przyjacielu lub przyjaciółce?"
+  },
+  {
+   "id": "fl-m-12",
+   "l": "flirty",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma najwięcej byłych?"
+  },
+  {
+   "id": "sp-n-01",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się wysłać pikantnego zdjęcia."
+  },
+  {
+   "id": "sp-n-02",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się mieć przygody na jedną noc."
+  },
+  {
+   "id": "sp-n-03",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się całować się z osobą tej samej płci."
+  },
+  {
+   "id": "sp-n-04",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie przyłapano mnie na obściskiwaniu się."
+  },
+  {
+   "id": "sp-n-05",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się wylądować w łóżku z byłym albo byłą."
+  },
+  {
+   "id": "sp-n-06",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się kąpać się nago."
+  },
+  {
+   "id": "sp-n-07",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się mieć przyjaźni z bonusem."
+  },
+  {
+   "id": "sp-n-08",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się flirtować z kimś, będąc w związku."
+  },
+  {
+   "id": "sp-n-09",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zadurzyć się w nauczycielu albo szefie."
+  },
+  {
+   "id": "sp-n-10",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się obściskiwać się w samochodzie."
+  },
+  {
+   "id": "sp-n-11",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się grać w rozbieranego pokera."
+  },
+  {
+   "id": "sp-n-12",
+   "l": "spicy",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się obudzić się obok kogoś bez pojęcia, jak ma na imię."
+  },
+  {
+   "id": "sp-m-01",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej potajemnie z kimś sypia?"
+  },
+  {
+   "id": "sp-m-02",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wyśle dziś pikantnego SMS-a?"
+  },
+  {
+   "id": "sp-m-03",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wskoczy nago do wody?"
+  },
+  {
+   "id": "sp-m-04",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma najbardziej szaloną przeszłość?"
+  },
+  {
+   "id": "sp-m-05",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej prześpi się z kimś na weselu?"
+  },
+  {
+   "id": "sp-m-06",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma seksowną bieliznę na specjalne okazje?"
+  },
+  {
+   "id": "sp-m-07",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej wykona pierwszy ruch?"
+  },
+  {
+   "id": "sp-m-08",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej podkochuje się w czyimś partnerze?"
+  },
+  {
+   "id": "sp-m-09",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej pocałuje nieznajomego na imprezie?"
+  },
+  {
+   "id": "sp-m-10",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma teraz przyjaźń z bonusem?"
+  },
+  {
+   "id": "sp-m-11",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej jest najgłośniejszy w łóżku?"
+  },
+  {
+   "id": "sp-m-12",
+   "l": "spicy",
+   "k": "m",
+   "x": "Kto najprawdopodobniej spróbuje odgrywania ról w łóżku?"
+  },
+  {
+   "id": "ex-n-01",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się uprawiać seksu w miejscu publicznym."
+  },
+  {
+   "id": "ex-n-02",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się brać udziału w trójkącie."
+  },
+  {
+   "id": "ex-n-03",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nikt nie związał mnie w łóżku."
+  },
+  {
+   "id": "ex-n-04",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się przespać się z kimś z tego pokoju."
+  },
+  {
+   "id": "ex-n-05",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie przyłapano mnie w trakcie seksu."
+  },
+  {
+   "id": "ex-n-06",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się uprawiać seksu w samolocie."
+  },
+  {
+   "id": "ex-n-07",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się nagrać intymnej chwili."
+  },
+  {
+   "id": "ex-n-08",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się używać erotycznych zabawek z partnerem."
+  },
+  {
+   "id": "ex-n-09",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się pójść do łóżka na pierwszej randce."
+  },
+  {
+   "id": "ex-n-10",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się przespać się z dwiema różnymi osobami w ciągu jednego tygodnia."
+  },
+  {
+   "id": "ex-n-11",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się być w otwartym związku."
+  },
+  {
+   "id": "ex-n-12",
+   "l": "extreme",
+   "k": "n",
+   "x": "Nigdy nie zdarzyło mi się zrobić w łóżku czegoś, czego nigdy nie zdradzę znajomym."
+  },
+  {
+   "id": "ex-m-01",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma najdłuższą listę partnerów?"
+  },
+  {
+   "id": "ex-m-02",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej będzie uprawiać seks w samolocie?"
+  },
+  {
+   "id": "ex-m-03",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma sekretny fetysz?"
+  },
+  {
+   "id": "ex-m-04",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej prześpi się z kimś z tego pokoju?"
+  },
+  {
+   "id": "ex-m-05",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zaliczy trójkąt?"
+  },
+  {
+   "id": "ex-m-06",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zostanie przyłapany na seksie?"
+  },
+  {
+   "id": "ex-m-07",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma najwięcej erotycznych zabawek?"
+  },
+  {
+   "id": "ex-m-08",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej zacznie dziś rozbieraną grę?"
+  },
+  {
+   "id": "ex-m-09",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej ma najdziksze fantazje?"
+  },
+  {
+   "id": "ex-m-10",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej będzie uprawiać seks w miejscu publicznym?"
+  },
+  {
+   "id": "ex-m-11",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej przypadkiem wyśle komuś nagie zdjęcie?"
+  },
+  {
+   "id": "ex-m-12",
+   "l": "extreme",
+   "k": "m",
+   "x": "Kto najprawdopodobniej mówi najbardziej sprośne rzeczy w łóżku?"
   }
  ],
  "penalties": [

@@ -180,3 +180,37 @@
 "custom.add" = "Kart ekle";
 "custom.hint" = "İpucu: {partner} yaz, uygulama başka bir oyuncunun adını yerleştirsin.";
 "custom.yours" = "Kartların (%ld)";
+
+/* v2: game kinds, verdicts, actions, awards */
+"home.hero" = "Ne oynuyoruz?";
+"kind.truthOrDare.title" = "Doğruluk mu Cesaretlik mi";
+"kind.truthOrDare.subtitle" = "Klasik. Sırlar, görevler ve sıfır merhamet.";
+"kind.neverHaveIEver.title" = "Ben Daha Önce Hiç";
+"kind.neverHaveIEver.subtitle" = "5 parmak. En çok kim yapmış?";
+"kind.mostLikely.title" = "Kim Büyük İhtimalle";
+"kind.mostLikely.subtitle" = "3, 2, 1… herkes göstersin!";
+"game.turnOf" = "Sıra şimdi:";
+"game.double" = "Ya hep ya hiç";
+"game.doubleOn" = "x2 — ya hep ya hiç!";
+"game.pass" = "Pas geç (-%ld)";
+"verdict.title" = "GRUP KARAR VERİYOR";
+"verdict.fail" = "Başarısız";
+"verdict.pass" = "Yaptı";
+"verdict.hype" = "Efsane";
+"never.whoHas" = "YAPMIŞ OLAN HERKESE DOKUN";
+"likely.whoWon" = "EN ÇOK KİM GÖSTERİLDİ?";
+"likely.countdown" = "3-2-1 geri say";
+"likely.point" = "Göster!";
+"likely.penaltyFor" = "%@ için ceza:";
+"party.next" = "Sonraki kart";
+"award.daredevil" = "Gözü Kara";
+"award.hype" = "Ortamın Yıldızı";
+"award.honest" = "En Dürüst";
+"award.chicken" = "En Büyük Korkak";
+"results.share" = "Sonuçları paylaş";
+"players.duplicate" = "Bu isim zaten listede.";
+"players.letsPlay" = "Hadi oynayalım!";
+"paywall.f.modes" = "Ben Daha Önce Hiç ve Kim Büyük İhtimalle — tüm seviyeler";
+"paywall.notNow" = "Şimdi değil";
+"paywall.pending" = "Satın alman onay bekliyor.";
+"paywall.unverified" = "Satın alma doğrulanamadı. Lütfen tekrar dene.";
