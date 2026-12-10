@@ -12,10 +12,10 @@ Engels is de hoofdtaal. Voeg Nederlands toe via de taalknop rechtsboven op de ve
 
 | Veld | Invullen |
 |---|---|
-| Naam (EN) | `Truth or Dare??` |
-| Ondertitel (EN, max 30) | `Spicy party game for groups` |
-| Naam (NL) | `Truth or Dare??` |
-| Ondertitel (NL) | `Pikant feestspel voor groepen` |
+| Naam (EN) | `Truth or Dare?? Party Game` |
+| Ondertitel (EN, max 30) | `Spicy questions & dares 18+` |
+| Naam (NL) | `Truth or Dare?? Feestspel` |
+| Ondertitel (NL) | `Pikante vragen & opdrachten` |
 | Primaire categorie | **Games** → subcategorieën **Card** en **Casual** |
 | Secundaire categorie | **Entertainment** |
 | Content Rights | **Yes, it contains, shows, or accesses third-party content, and I have the necessary rights** (dit gaat over de Madparty-vragen; bewaar hun toestemming als e-mail of PDF) |
@@ -26,12 +26,15 @@ Het doel is **18+**.
 
 | Vraag | Antwoord |
 |---|---|
-| Parental controls / Age assurance | **Yes** (de app heeft een 18+-bevestiging voor Spicy en Extreme) |
+| Parental Controls | No |
+| Age Assurance | No (een "ik ben 18+"-knop is geen echte leeftijdscontrole) |
 | Unrestricted Web Access | No |
 | User-Generated Content | No (eigen kaarten blijven alleen op het toestel) |
 | Messaging and Chat | No |
 | Advertising | No |
 | Profanity or Crude Humor | **Frequent or Intense** |
+| Horror/Fear Themes | None |
+| Dating and Relationships | **No** (de app koppelt geen echte mensen om te daten) |
 | Mature or Suggestive Themes | **Frequent or Intense** |
 | Sexual Content or Nudity | **Frequent or Intense** |
 | Graphic Sexual Content and Nudity | **None** (alleen tekst, geen beelden) |
@@ -184,13 +187,13 @@ Spicy en Extreme bevatten inhoud voor volwassenen en zijn alleen voor spelers va
 ### Keywords (max 100 tekens, komma's, geen spaties erna)
 De woorden uit de naam en ondertitel (truth, dare, party, game) telt Apple al mee. Die staan hier dus niet nog een keer.
 
-EN (97):
+EN (96):
 ```
-never have i ever,most likely to,party games,couples,date night,spicy,questions,friends,adult,18+
+never have i ever,most likely to,game night,couples,date night,spicy,questions,friends,adult,18+
 ```
 NL (100):
 ```
-ik heb nog nooit,wie zou het eerst,feestspel,spelletjes,koppels,pikant,vragen,vrienden,uitdaging,18+
+ik heb nog nooit,wie zou het eerst,spelavond,spelletjes,koppels,pikant,vragen,vrienden,uitdaging,18+
 ```
 
 ### Overige velden
