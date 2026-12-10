@@ -163,15 +163,9 @@ enum Notifier {
         add(id: id, title: L("notif.teaser.title"), body: L("notif.teaser.body"), trigger: at(daysFromNow: 2, hour: 20))
     }
 
-    /// One day before the trial turns into a paid subscription.
+    /// Trial reminders are no longer sent; clears one scheduled by an older build.
     static func scheduleTrialReminder(endDate: Date?) {
-        let id = "trial.reminder"
-        center.removePendingNotificationRequests(withIdentifiers: [id])
-        guard let end = endDate else { return }
-        let fire = end.addingTimeInterval(-24 * 3600)
-        guard fire > Date() else { return }
-        add(id: id, title: L("notif.trial.title"), body: L("notif.trial.body"),
-            trigger: UNTimeIntervalNotificationTrigger(timeInterval: fire.timeIntervalSinceNow, repeats: false))
+        center.removePendingNotificationRequests(withIdentifiers: ["trial.reminder"])
     }
 
     static func cancelAll() { center.removeAllPendingNotificationRequests() }

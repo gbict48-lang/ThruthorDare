@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 أسئلة غزل جديدة جاهزة للّيلة.";
 "notif.paywall.title" = "🌶️ لسه فضولي على الحار؟";
 "notif.paywall.body" = "جرّب كل المستويات مجانًا 3 أيام. الغِ متى ما تبي من الإعدادات.";
+
+/* v4 */
+"paywall.headline.onboarding" = "ابدأ مع فتح كل شيء";
+"paywall.subtitle.players" = "%@: الأسئلة التي تثير فضولكم جميعًا سرًا خلف هذا القفل.";
+"paywall.locked.title" = "ما زال مقفلًا لك";
+"paywall.locked.cards" = "%ld بطاقة";
+"paywall.tl.day2Detail" = "العبوا Spicy وExtreme مع أصدقائك. ليس لك؟ ألغِ من الإعدادات في 10 ثوانٍ.";
+"paywall.noPaymentNow" = "✓ لا دفع اليوم   ✓ إلغاء في أي وقت";
+"paywall.free.button" = "المتابعة بالنسخة المجانية";
+"paywall.free.detail" = "مجاني دائمًا: Chill وParty + 3 بطاقات Flirty يوميًا";

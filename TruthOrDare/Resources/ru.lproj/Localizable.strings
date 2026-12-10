@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 новых флиртовых вопроса ждут тебя сегодня вечером.";
 "notif.paywall.title" = "🌶️ Всё ещё интересно, что в Пикантно?";
 "notif.paywall.body" = "Попробуй все уровни бесплатно 3 дня. Отменить можно в любой момент в Настройках.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Начни со всем открытым";
+"paywall.subtitle.players" = "%@: вопросы, которые вам всем втайне интересны, — за этим замком.";
+"paywall.locked.title" = "Пока закрыто для тебя";
+"paywall.locked.cards" = "Карт: %ld";
+"paywall.tl.day2Detail" = "Играйте в Spicy и Extreme компанией. Не твоё? Отмени в Настройках за 10 секунд.";
+"paywall.noPaymentNow" = "✓ Сегодня без оплаты   ✓ Отмена в любой момент";
+"paywall.free.button" = "Продолжить с бесплатной версией";
+"paywall.free.detail" = "Всегда бесплатно: Chill и Party + 3 карты Flirty в день";

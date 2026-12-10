@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 nieuwe flirty vragen liggen klaar voor vanavond.";
 "notif.paywall.title" = "🌶️ Nog steeds benieuwd naar Spicy?";
 "notif.paywall.body" = "Probeer alle levels 3 dagen gratis. Altijd opzegbaar in Instellingen.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Begin met alles ontgrendeld";
+"paywall.subtitle.players" = "%@: de vragen waar jullie stiekem allemaal benieuwd naar zijn, zitten achter dit slot.";
+"paywall.locked.title" = "Nog op slot voor jou";
+"paywall.locked.cards" = "%ld kaarten";
+"paywall.tl.day2Detail" = "Speel Spicy & Extreme met je vrienden. Niks voor jou? Opzeggen in Instellingen in 10 seconden.";
+"paywall.noPaymentNow" = "✓ Vandaag niets betalen   ✓ Altijd opzegbaar";
+"paywall.free.button" = "Doorgaan met de gratis versie";
+"paywall.free.detail" = "Altijd gratis: Chill & Party + 3 Flirty-kaarten per dag";

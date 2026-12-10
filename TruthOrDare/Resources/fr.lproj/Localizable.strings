@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 nouvelles questions flirty t'attendent pour ce soir.";
 "notif.paywall.title" = "🌶️ Toujours curieux de Spicy ?";
 "notif.paywall.body" = "Essaie tous les niveaux gratuitement pendant 3 jours. Résiliable à tout moment dans Réglages.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Commence avec tout débloqué";
+"paywall.subtitle.players" = "%@ : les questions qui vous intriguent tous en secret sont derrière ce cadenas.";
+"paywall.locked.title" = "Encore verrouillé pour toi";
+"paywall.locked.cards" = "%ld cartes";
+"paywall.tl.day2Detail" = "Joue Spicy & Extreme avec ta bande. Pas pour toi ? Résilie dans Réglages en 10 secondes.";
+"paywall.noPaymentNow" = "✓ Rien à payer aujourd'hui   ✓ Résiliable à tout moment";
+"paywall.free.button" = "Continuer avec la version gratuite";
+"paywall.free.detail" = "Toujours gratuit : Chill & Party + 3 cartes Flirty par jour";

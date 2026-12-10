@@ -2,8 +2,16 @@ import SwiftUI
 
 @main
 struct TruthOrDareApp: App {
-    @State private var app = AppState()
+    @State private var app: AppState
     @State private var store = Store()
+
+    init() {
+        let state = AppState()
+#if DEBUG
+        if ScreenshotMode.shot != nil { ScreenshotMode.prepare(state) }
+#endif
+        _app = State(initialValue: state)
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -23,11 +31,21 @@ struct RootView: View {
     var body: some View {
         @Bindable var app = app
         Group {
+#if DEBUG
+            if let shot = ScreenshotMode.shot {
+                ScreenshotRoot(shot: shot)
+            } else if app.hasOnboarded {
+                HomeView().transition(.opacity)
+            } else {
+                OnboardingView().transition(.opacity)
+            }
+#else
             if app.hasOnboarded {
                 HomeView().transition(.opacity)
             } else {
                 OnboardingView().transition(.opacity)
             }
+#endif
         }
         .animation(.easeInOut(duration: 0.35), value: app.hasOnboarded)
         .fullScreenCover(item: $app.paywallSource) { source in

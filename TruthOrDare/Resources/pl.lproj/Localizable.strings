@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 nowe flirciarskie pytania czekają na dzisiejszy wieczór.";
 "notif.paywall.title" = "🌶️ Wciąż ciekawi cię Pikantnie?";
 "notif.paywall.body" = "Wypróbuj wszystkie poziomy za darmo przez 3 dni. Anuluj kiedy chcesz w Ustawieniach.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Zacznij z wszystkim odblokowanym";
+"paywall.subtitle.players" = "%@: pytania, które wszystkich was po cichu ciekawią, są za tą kłódką.";
+"paywall.locked.title" = "Wciąż zablokowane dla ciebie";
+"paywall.locked.cards" = "%ld kart";
+"paywall.tl.day2Detail" = "Grajcie w Spicy i Extreme ze swoją ekipą. Nie dla ciebie? Anuluj w Ustawieniach w 10 sekund.";
+"paywall.noPaymentNow" = "✓ Dziś bez płatności   ✓ Anuluj w każdej chwili";
+"paywall.free.button" = "Kontynuuj z darmową wersją";
+"paywall.free.detail" = "Zawsze za darmo: Chill i Party + 3 karty Flirty dziennie";

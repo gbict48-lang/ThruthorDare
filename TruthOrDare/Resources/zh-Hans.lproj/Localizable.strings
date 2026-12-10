@@ -293,3 +293,13 @@
 "notif.flirty.body" = "今晚的 3 个全新暧昧问题已就位。";
 "notif.paywall.title" = "🌶️ 还在好奇火辣级？";
 "notif.paywall.body" = "所有等级免费试玩 3 天，随时可在设置中取消。";
+
+/* v4 */
+"paywall.headline.onboarding" = "解锁全部内容开始";
+"paywall.subtitle.players" = "%@：你们都偷偷好奇的问题，就在这把锁后面。";
+"paywall.locked.title" = "仍为你锁定";
+"paywall.locked.cards" = "%ld 张卡牌";
+"paywall.tl.day2Detail" = "和朋友一起玩 Spicy 和 Extreme。不喜欢？10 秒内在设置中取消。";
+"paywall.noPaymentNow" = "✓ 今天无需付款   ✓ 随时取消";
+"paywall.free.button" = "继续使用免费版";
+"paywall.free.detail" = "永久免费：Chill 和 Party + 每天 3 张 Flirty 卡牌";

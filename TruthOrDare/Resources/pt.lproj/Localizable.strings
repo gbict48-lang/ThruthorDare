@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 novas perguntas de paquera prontas pra hoje à noite.";
 "notif.paywall.title" = "🌶️ Ainda curioso pelo Picante?";
 "notif.paywall.body" = "Teste todos os níveis grátis por 3 dias. Cancele quando quiser nos Ajustes.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Começa com tudo desbloqueado";
+"paywall.subtitle.players" = "%@: as perguntas que todos estão secretamente curiosos estão atrás deste cadeado.";
+"paywall.locked.title" = "Ainda bloqueado para ti";
+"paywall.locked.cards" = "%ld cartas";
+"paywall.tl.day2Detail" = "Joguem Spicy e Extreme com o grupo. Não é para ti? Cancela nos Ajustes em 10 segundos.";
+"paywall.noPaymentNow" = "✓ Nada a pagar hoje   ✓ Cancela quando quiseres";
+"paywall.free.button" = "Continuar com a versão grátis";
+"paywall.free.detail" = "Sempre grátis: Chill e Party + 3 cartas Flirty por dia";

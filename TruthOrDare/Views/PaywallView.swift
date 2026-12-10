@@ -5,11 +5,15 @@ import StoreKit
 ///  • Curiosity gap: a real Spicy question, blurred.
 ///  • Anchoring: yearly as a tiny weekly price + "save X%".
 ///  • Default effect: best available plan pre-selected.
-///  • Risk removal: 3-day trial with a clear timeline + reminder before billing.
+///  • Risk removal: 3-day trial with a clear timeline, "no payment today".
 ///  • Decoy: lifetime one-time purchase makes yearly look cheap.
+///  • Personalisation: the group's own names in the subtitle.
+///  • Loss aversion: real counts of the cards still locked for them.
+///  • Autonomy: on first launch a clear "continue free" path (no dark pattern).
 struct PaywallView: View {
     let source: PaywallSource
     @Environment(Store.self) private var store
+    @Environment(AppState.self) private var app
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
     @State private var selectedID: String?
@@ -33,6 +37,7 @@ struct PaywallView: View {
                 VStack(spacing: 18) {
                     hero
                     teaserCard
+                    lockedCounts
                     features
                     plans
                     if selectedProduct.flatMap({ store.trialDays(of: $0) }) != nil { timeline }
@@ -92,7 +97,7 @@ struct PaywallView: View {
                 .foregroundStyle(Neon.text)
                 .multilineTextAlignment(.center)
                 .minimumScaleFactor(0.7)
-            Text(L("paywall.subtitle"))
+            Text(subtitle)
                 .font(AppFont.body(15))
                 .foregroundStyle(Neon.muted)
                 .multilineTextAlignment(.center)
@@ -102,11 +107,55 @@ struct PaywallView: View {
 
     private var headline: String {
         switch source {
+        case .onboarding: return L("paywall.headline.onboarding")
         case .heatingUp: return L("paywall.headline.heating")
         case .flirtyLimit: return L("paywall.headline.flirty")
         case .lockedLevel: return L("paywall.headline.locked")
         default: return L("paywall.headline")
         }
+    }
+
+    private var subtitle: String {
+        let names = app.players.prefix(4).map(\.name)
+        guard names.count >= 2 else { return L("paywall.subtitle") }
+        return LF("paywall.subtitle.players", ListFormatter.localizedString(byJoining: names))
+    }
+
+    /// Real numbers of what's behind the lock (loss aversion, never invented).
+    private var lockedCounts: some View {
+        let cards = ContentStore.shared.cards
+        let levels: [Level] = [.flirty, .spicy, .extreme]
+        return VStack(alignment: .leading, spacing: 10) {
+            Text(L("paywall.locked.title"))
+                .font(AppFont.bold(13))
+                .foregroundStyle(Neon.muted)
+            HStack(spacing: 8) {
+                ForEach(levels) { level in
+                    let n = cards.filter { $0.level == level }.count
+                    VStack(spacing: 4) {
+                        Text(level.emoji).font(.system(size: 22))
+                        Text(level.title)
+                            .font(AppFont.display(12))
+                            .foregroundStyle(Neon.text)
+                            .lineLimit(1).minimumScaleFactor(0.6)
+                        Text(LF("paywall.locked.cards", n))
+                            .font(AppFont.bold(12))
+                            .foregroundStyle(level.accent)
+                            .lineLimit(1).minimumScaleFactor(0.6)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 12)
+                    .background(Neon.surface, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    .overlay(alignment: .topTrailing) {
+                        Image(systemName: "lock.fill")
+                            .font(.system(size: 10, weight: .bold))
+                            .foregroundStyle(Neon.muted)
+                            .padding(8)
+                    }
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     private var teaserCard: some View {
@@ -225,7 +274,7 @@ struct PaywallView: View {
     private var timeline: some View {
         VStack(alignment: .leading, spacing: 14) {
             timelineRow("lock.open.fill", L("paywall.tl.today"), L("paywall.tl.todayDetail"), color: Neon.green)
-            timelineRow("bell.fill", L("paywall.tl.reminder"), L("paywall.tl.reminderDetail"), color: Neon.yellow)
+            timelineRow("flame.fill", L("paywall.tl.reminder"), L("paywall.tl.day2Detail"), color: Neon.yellow)
             timelineRow("star.fill", L("paywall.tl.end"), L("paywall.tl.endDetail"), color: Neon.magenta)
         }
         .padding(16)
@@ -266,11 +315,30 @@ struct PaywallView: View {
             .disabled(store.purchaseInFlight)
             .id(ctaTitle) // new view per title: no cross-fade glitches
 
+            if selectedProduct.flatMap({ store.trialDays(of: $0) }) != nil {
+                Text(L("paywall.noPaymentNow"))
+                    .font(AppFont.bold(13))
+                    .foregroundStyle(Neon.green)
+                    .multilineTextAlignment(.center)
+            }
+
             Text(ctaSubtitle)
                 .font(AppFont.medium(12))
                 .foregroundStyle(Neon.muted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
+
+            if source == .onboarding {
+                Button { dismiss() } label: {
+                    VStack(spacing: 2) {
+                        Text(L("paywall.free.button"))
+                        Text(L("paywall.free.detail"))
+                            .font(AppFont.medium(11))
+                            .foregroundStyle(Neon.muted)
+                    }
+                }
+                .buttonStyle(NeonButtonStyle(kind: .secondary, height: 54, fontSize: 14))
+            }
 
             HStack(spacing: 16) {
                 Button(L("paywall.notNow")) { dismiss() }

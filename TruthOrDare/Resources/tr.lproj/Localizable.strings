@@ -293,3 +293,13 @@
 "notif.flirty.body" = "Bu gece için 3 yeni flörtöz soru hazır.";
 "notif.paywall.title" = "🌶️ Ateşli'yi hâlâ merak ediyor musun?";
 "notif.paywall.body" = "Tüm seviyeleri 3 gün ücretsiz dene. Ayarlar'dan istediğin zaman iptal et.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Her şey açık olarak başla";
+"paywall.subtitle.players" = "%@: hepinizin gizlice merak ettiği sorular bu kilidin arkasında.";
+"paywall.locked.title" = "Senin için hâlâ kilitli";
+"paywall.locked.cards" = "%ld kart";
+"paywall.tl.day2Detail" = "Spicy ve Extreme'i ekibinle oyna. Sana göre değil mi? Ayarlar'dan 10 saniyede iptal et.";
+"paywall.noPaymentNow" = "✓ Bugün ödeme yok   ✓ İstediğin zaman iptal";
+"paywall.free.button" = "Ücretsiz sürümle devam et";
+"paywall.free.detail" = "Her zaman ücretsiz: Chill ve Party + günde 3 Flirty kartı";

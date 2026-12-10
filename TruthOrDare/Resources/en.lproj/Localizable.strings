@@ -293,3 +293,13 @@
 "notif.flirty.body" = "3 new flirty questions are ready for tonight.";
 "notif.paywall.title" = "🌶️ Still curious about Spicy?";
 "notif.paywall.body" = "Try every level free for 3 days. Cancel anytime in Settings.";
+
+/* v4 */
+"paywall.headline.onboarding" = "Start with everything unlocked";
+"paywall.subtitle.players" = "%@: the questions you're all secretly curious about are behind this lock.";
+"paywall.locked.title" = "Still locked for you";
+"paywall.locked.cards" = "%ld cards";
+"paywall.tl.day2Detail" = "Play Spicy & Extreme with your crew. Not for you? Cancel in Settings in 10 seconds.";
+"paywall.noPaymentNow" = "✓ No payment today   ✓ Cancel anytime";
+"paywall.free.button" = "Continue with the free version";
+"paywall.free.detail" = "Always free: Chill & Party + 3 Flirty cards a day";

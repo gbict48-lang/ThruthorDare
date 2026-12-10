@@ -145,6 +145,19 @@ final class GameEngine {
         return true
     }
 
+#if DEBUG
+    /// Screenshot mode: show a fixed card mid-game.
+    func demoShow(_ card: Card, player: Player, partner: Player?, lucky: Bool) {
+        let demo = [24, 19, 15, 9]
+        for (i, p) in players.enumerated() { scores[p.id] = demo[i % demo.count] }
+        current = player
+        cardsDealt = 7
+        round = 8
+        phase = .card(DealtCard(card: card, player: player, partner: partner,
+                                text: Self.resolve(card.text, partner: partner), lucky: lucky))
+    }
+#endif
+
     @discardableResult
     func chooseRandom() -> Bool { choose(mustDare || Bool.random() ? .dare : .truth) }
 

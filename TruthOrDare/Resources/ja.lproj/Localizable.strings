@@ -293,3 +293,13 @@
 "notif.flirty.body" = "今夜用のドキドキ質問が3つ届いたよ。";
 "notif.paywall.title" = "🌶️ スパイシー、まだ気になる？";
 "notif.paywall.body" = "全レベル3日間無料でお試し。設定からいつでも解約OK。";
+
+/* v4 */
+"paywall.headline.onboarding" = "すべて解放された状態で始めよう";
+"paywall.subtitle.players" = "%@：みんながこっそり気になっている質問は、このロックの向こうに。";
+"paywall.locked.title" = "まだロック中";
+"paywall.locked.cards" = "%ld枚";
+"paywall.tl.day2Detail" = "仲間とSpicyとExtremeをプレイ。合わなければ設定から10秒で解約。";
+"paywall.noPaymentNow" = "✓ 今日のお支払いなし   ✓ いつでも解約OK";
+"paywall.free.button" = "無料版で続ける";
+"paywall.free.detail" = "ずっと無料：Chill＆Party＋1日3枚のFlirtyカード";
