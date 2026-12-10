@@ -80,7 +80,7 @@ Per product (`tod.premium.weekly`, `tod.premium.yearly`, `tod.premium.lifetime`)
 ## 5. Versiepagina "1.0 Prepare for Submission" (iOS App → 1.0)
 
 ### Screenshots (iPhone 6,9")
-Upload de afbeeldingen uit de map `appstore/en` (Engels) en `appstore/nl` (Nederlands) uit de screenshot-download, op volgorde 1 t/m 6.
+Upload de afbeeldingen uit `appstore/screenshots/en` (Engels) en `appstore/screenshots/nl` (Nederlands) in deze repo, op volgorde 1 t/m 6.
 Ze zijn 1320 × 2868, precies wat Apple vraagt voor het 6,9"-scherm. Apple maakt de kleinere maten zelf.
 Geen iPad nodig: de app is alleen voor iPhone.
 
