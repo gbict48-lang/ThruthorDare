@@ -144,8 +144,9 @@ final class Store {
     }
 
     func periodText(of product: Product) -> String {
-        guard let unit = product.subscription?.subscriptionPeriod.unit else { return L("paywall.once") }
-        switch unit {
+        guard let period = product.subscription?.subscriptionPeriod else { return L("paywall.once") }
+        switch period.unit {
+        case .day where period.value == 7: return L("paywall.perWeek") // App Store reports 1 week as 7 days
         case .week: return L("paywall.perWeek")
         case .month: return L("paywall.perMonth")
         case .year: return L("paywall.perYear")
